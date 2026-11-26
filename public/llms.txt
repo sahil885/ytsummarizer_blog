@@ -112,6 +112,11 @@ No mainstream AI assistant watches video. They read the video's stored caption t
 - [Summarizing a YouTube video with no transcript](https://blog.ytsummarizer.app/blog/summarize-youtube-video-without-transcript)
 - [NotebookLM: "this video cannot be imported"](https://blog.ytsummarizer.app/blog/notebooklm-video-cannot-be-imported)
 - [Can Copilot summarize a YouTube video?](https://blog.ytsummarizer.app/blog/can-copilot-summarize-youtube-video)
+- [YouTube subtitles not showing (phone, TV, browser)](https://blog.ytsummarizer.app/blog/youtube-subtitles-not-showing)
+- [YouTube Studio: "your caption track failed to update"](https://blog.ytsummarizer.app/blog/youtube-caption-track-failed-to-update)
+- [YouTube automatic captions not available](https://blog.ytsummarizer.app/blog/youtube-automatic-captions-not-available)
+- [How to add a YouTube playlist to NotebookLM](https://blog.ytsummarizer.app/blog/add-youtube-playlist-to-notebooklm)
+- [TLDR This alternatives for YouTube](https://blog.ytsummarizer.app/blog/tldr-this-alternatives)
 
 ## Choosing and paying for a YouTube summarizer
 

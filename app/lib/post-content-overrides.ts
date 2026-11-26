@@ -4037,7 +4037,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'youtube-ai-summary-not-working': {
-    title: "YouTube's Own AI Summary Not Working or Not Showing? (2026)",
+    title: "YouTube AI Summary Not Showing? Why It's Missing (2026)",
     metaDescription: "YouTube's built-in AI summaries and Ask YouTube missing from your app? Availability is limited by region, account and video. Why you may not see it, and what works everywhere instead.",
     date: '2026-08-23',
     content: `
@@ -4455,7 +4455,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'youtube-transcript-not-loading': {
-    title: "YouTube Transcript Not Loading? 7 Causes and Fixes (2026)",
+    title: "Why Is the YouTube Transcript Not Loading? 7 Fixes (2026)",
     metaDescription: "Transcript panel stuck spinning, blank, or showing 'transcript unavailable' on a video that clearly has captions? The seven real causes, in the order worth checking them.",
     date: '2026-08-29',
     content: `
@@ -4800,7 +4800,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'youtube-error-loading-captions': {
-    title: "YouTube 'Error Loading Captions'? Causes and Fixes (2026)",
+    title: "Why YouTube Says 'Error Loading Captions' (and How to Fix It)",
     metaDescription: "Getting an error when captions or the transcript try to load? The six causes in the order worth checking them, and how to tell a temporary fault from a video that has no captions at all.",
     date: '2026-09-15',
     content: `
@@ -4875,7 +4875,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'youtube-captions-not-working': {
-    title: "YouTube Captions Not Working? 7 Causes and Fixes (2026)",
+    title: "Why Are YouTube Captions Not Working? 7 Fixes (2026)",
     metaDescription: "Subtitles missing, stuck, out of sync or showing the wrong language? The seven real causes — and the one check that tells you instantly whether it is your setup or the video.",
     date: '2026-09-15',
     content: `
@@ -6283,9 +6283,239 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>If you'd rather pay once for unlimited use, that's a lifetime deal rather than pay-as-you-go; see <a href="/blog/aisumvid-vs-ytsummarizer">AISumvid's $29 lifetime plan compared</a>. For subscriptions and free tools ranked by real cost, see <a href="/blog/cheapest-youtube-summarizer-2026">the cheapest YouTube summarizer in 2026</a>. Or <a href="${P}">try YT Summarizer free</a>: your first summary each day needs no account.</p>
     `,
   },
+  // ===== Batch 8 (Nov 2026): from 28-day GSC data =====
+  // The captions cluster (Batch 5) is now the site's biggest asset: 31.5k blog
+  // impressions, with "youtube captions not working" alone at 6.5k. These fill the
+  // gaps GSC shows impressions for but no dedicated page: subtitles not showing
+  // (~260 impr), "caption track failed to update" (creator error), "automatic
+  // captions not available", NotebookLM playlists (49), TLDR This alternatives (48).
+
+  'youtube-subtitles-not-showing': {
+    title: "YouTube Subtitles Not Showing? Fixes for Phone, TV and Browser",
+    metaDescription: "Subtitles turned on but nothing appears — or they vanish on your phone or TV? The settings that hide them, device-specific fixes, and how to tell if the video simply has none.",
+    date: '2026-11-26',
+    content: `
+      <p><strong>Quick answer:</strong> When subtitles are switched on but never appear, the cause is usually a display setting rather than a broken video — a caption style set to invisible, a device-level caption preference overriding YouTube, or the wrong subtitle track selected. If the CC button is missing entirely, the video has no subtitles at all and nothing on your side will change that.</p>
+
+      <h2>First: is the CC button there?</h2>
+      <p>This splits the problem in two. No CC button means no caption track exists for that video — common on music videos, very recent uploads and noisy recordings. See <a href="/blog/youtube-no-transcript-available-fix">"no transcript available" explained</a>. If the button is there but nothing shows, keep reading: it's a setting.</p>
+
+      <h2>On a browser</h2>
+      <ul>
+        <li><strong>Caption style set to invisible.</strong> Open the gear icon → Subtitles/CC → Options. If font opacity is 0% or the font colour matches the background, subtitles are technically "on" and impossible to see. Reset the options to default.</li>
+        <li><strong>Wrong track selected.</strong> Some videos carry several tracks. An empty or near-empty track can be selected while a complete one sits unused. Pick another from the list.</li>
+        <li><strong>Extensions.</strong> Ad blockers and video-enhancer extensions can hide the caption layer. Test in an incognito window.</li>
+        <li><strong>Theatre or full-screen glitches.</strong> Toggle the view mode once — the caption layer sometimes fails to redraw.</li>
+      </ul>
+
+      <h2>On Android and iPhone</h2>
+      <ul>
+        <li><strong>The phone's own caption settings override YouTube.</strong> On Android, check Settings → Accessibility → Caption preferences. On iPhone, Settings → Accessibility → Subtitles &amp; Captioning. A custom style there can make YouTube's subtitles unreadable or invisible.</li>
+        <li><strong>Turn captions on inside the player</strong>, not just in app settings — tap the video, then the CC icon.</li>
+        <li><strong>Update or reinstall the app.</strong> Caption rendering bugs are often fixed in app updates.</li>
+      </ul>
+
+      <h2>On a smart TV or games console</h2>
+      <p>TV apps use their own caption setting, separate from your phone and browser. Open the video, press up or select to reveal the player controls, and choose the CC or settings icon. Some TVs also have a system-wide caption setting that must be on for apps to display them.</p>
+
+      <h2>Subtitles in the wrong language</h2>
+      <p>If they appear but in the wrong language, auto-translate has probably been left on from an earlier video. It persists until you turn it off. See <a href="/blog/youtube-auto-translate-captions-wrong">auto-translated captions wrong</a>.</p>
+
+      <h2>If you see an error instead</h2>
+      <p>A message like "error loading captions" is a different problem — a failed request rather than a hidden layer. That's covered step by step in <a href="/blog/youtube-error-loading-captions">YouTube "error loading captions"</a> and <a href="/blog/youtube-captions-not-working">why YouTube captions stop working</a>.</p>
+
+      <h2>When you just want what was said</h2>
+      <p>If you were turning subtitles on to skim the content rather than to watch along, <a href="${P}">YT Summarizer</a> turns the same caption track into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then one-time packs from $9.</p>
+    `,
+  },
+
+  'youtube-caption-track-failed-to-update': {
+    title: "\"Your Caption Track Failed to Update\" on YouTube: How to Fix It",
+    metaDescription: "YouTube Studio saying your caption track failed to update? The usual causes — file format, encoding, overlapping timestamps, browser issues — and the fixes that get the upload through.",
+    date: '2026-11-26',
+    content: `
+      <p><strong>Quick answer:</strong> This YouTube Studio error almost always comes from the caption file or the edit, not your account. The common culprits are a malformed subtitle file (wrong timestamp format, overlapping lines, non-UTF-8 encoding), editing a track while YouTube is still processing it, or a browser extension interfering with the save. Clean the file, retry in an incognito window, and upload it as a fresh track rather than editing the old one.</p>
+
+      <h2>1. Check the file format</h2>
+      <p>SRT is the most forgiving format. Each block needs a number, a timestamp line and the text, separated by a blank line. Timestamps must use the exact pattern <code>00:01:02,345 --&gt; 00:01:05,678</code> — a full stop instead of a comma, or a missing hour, is enough to fail the update.</p>
+
+      <h2>2. Save it as UTF-8</h2>
+      <p>Files exported from older editors or written in some languages can be saved in another encoding, and accented or non-Latin characters then break the upload. Open the file in a plain text editor and re-save it explicitly as UTF-8.</p>
+
+      <h2>3. Remove overlapping and empty cues</h2>
+      <p>A caption that ends after the next one begins, a cue with no text, or a timestamp beyond the video's length can all cause the save to fail. Check the last few lines especially — files trimmed from a longer edit often run past the end of the video.</p>
+
+      <h2>4. Don't edit while the video is still processing</h2>
+      <p>If the video was uploaded recently and automatic captions are still being generated, edits can collide with processing. Wait until processing finishes, then try again. See <a href="/blog/how-long-youtube-takes-to-transcribe-video">how long YouTube takes to transcribe a video</a>.</p>
+
+      <h2>5. Rule out the browser</h2>
+      <p>Retry in an incognito window with extensions disabled, or a different browser. Sign out and back in if Studio has been open for a long session — an expired session can fail saves without a clear message.</p>
+
+      <h2>6. Upload as a new track instead of editing</h2>
+      <p>If editing an existing track keeps failing, delete it and upload the corrected file as a new track for the same language. That avoids conflicts with the old version entirely.</p>
+
+      <h2>7. Split very large files</h2>
+      <p>For multi-hour videos, a single huge caption file is more likely to contain a formatting error somewhere. Validate it in a subtitle editor first, which will flag the exact line that's broken.</p>
+
+      <h2>Why it's worth getting right</h2>
+      <p>Manual captions are more accurate than automatic ones, and every tool that summarizes, translates or searches your video reads that track — including tools like <a href="${P}">YT Summarizer</a>. A clean caption file makes your video more accessible and more discoverable. Related: <a href="/blog/youtube-automatic-captions-not-available">automatic captions not available</a>.</p>
+    `,
+  },
+
+  'youtube-automatic-captions-not-available': {
+    title: "YouTube Automatic Captions Not Available? Why and How to Fix",
+    metaDescription: "No auto-generated captions on a video? The reasons YouTube doesn't create them — language, audio, processing, settings — what creators can fix in Studio, and what viewers can do instead.",
+    date: '2026-11-26',
+    content: `
+      <p><strong>Quick answer:</strong> YouTube only generates automatic captions when it can confidently recognise the speech. They're missing when the video's language isn't set or isn't supported, the audio is dominated by music or noise, the video is still processing, or the uploader turned captions off. Creators can fix most of these in YouTube Studio; viewers usually can't.</p>
+
+      <h2>Why automatic captions don't appear</h2>
+      <ul>
+        <li><strong>Still processing.</strong> On a fresh upload, captions can take minutes to hours. See <a href="/blog/how-long-youtube-takes-to-transcribe-video">how long transcription takes</a>.</li>
+        <li><strong>Video language not set.</strong> Automatic captioning relies on knowing the spoken language. If it isn't set in the video's details, captions may never be generated.</li>
+        <li><strong>Unsupported language.</strong> Automatic captions cover a set of languages, not all of them.</li>
+        <li><strong>Poor audio.</strong> Background music under speech, multiple people talking over each other, or a weak microphone can stop recognition entirely.</li>
+        <li><strong>Long silence or no speech.</strong> Music videos and ambient content often get nothing because there's nothing to transcribe.</li>
+        <li><strong>Captions disabled by the uploader.</strong> Creators can turn off automatic captions or community contributions.</li>
+      </ul>
+
+      <h2>If it's your video (YouTube Studio)</h2>
+      <ol>
+        <li>Open the video's details and set the <strong>video language</strong> to the spoken language.</li>
+        <li>Wait for processing to finish, then check the Subtitles section.</li>
+        <li>If automatic captions still don't appear, <strong>upload your own caption file</strong> or type captions with the editor. Manual captions appear immediately and are more accurate.</li>
+        <li>For future uploads: cleaner audio, no music under speech, and one speaker at a time make automatic captions far more reliable.</li>
+      </ol>
+      <p>If your upload fails with "your caption track failed to update", see <a href="/blog/youtube-caption-track-failed-to-update">fixing that Studio error</a>.</p>
+
+      <h2>If you're watching someone else's video</h2>
+      <p>There's no setting that generates captions for you. Check whether another upload of the same talk or interview has captions, or whether the description includes chapters or show notes. More options in <a href="/blog/summarize-youtube-video-without-transcript">summarizing a video with no transcript</a>.</p>
+
+      <h2>Why this blocks every AI summary tool</h2>
+      <p>Summarizers, AI assistants and NotebookLM all read the caption track rather than watching the video. When automatic captions aren't available, they fail on the same videos — trying another tool won't help. When captions <em>are</em> available, <a href="${P}">YT Summarizer</a> turns them into an overview and key points in about a minute, one free summary a day with no account needed.</p>
+    `,
+  },
+
+  'add-youtube-playlist-to-notebooklm': {
+    title: "How to Add a YouTube Playlist to NotebookLM (2026)",
+    metaDescription: "NotebookLM won't take a playlist link. How to get a whole YouTube playlist into a notebook anyway, the limits you'll hit, and a faster option when you just want each video summarized.",
+    date: '2026-11-26',
+    content: `
+      <p><strong>Quick answer:</strong> You can't paste a playlist URL into NotebookLM — it imports YouTube videos one at a time, each as its own source. To add a playlist, copy each video's link from the playlist and add them individually. Every video needs captions, and notebooks have a per-notebook source limit, so very long playlists may need splitting across notebooks.</p>
+
+      <h2>Step by step</h2>
+      <ol>
+        <li>Open the playlist on YouTube.</li>
+        <li>For each video, right-click the title and copy the link (or open it and copy the URL).</li>
+        <li>In NotebookLM, open your notebook and click <strong>Add source</strong> → YouTube.</li>
+        <li>Paste one video link and add it. Repeat for each video.</li>
+        <li>Once the sources are in, ask questions across all of them — that cross-video view is NotebookLM's real strength.</li>
+      </ol>
+      <p>Tip: strip the <code>&amp;list=…</code> part from each URL if a link fails. The plain <code>watch?v=</code> link is what NotebookLM expects.</p>
+
+      <h2>Why some videos won't import</h2>
+      <p>NotebookLM reads captions, not audio. Videos without a caption track, private or members-only videos, and some age-restricted uploads will fail with a "this video cannot be imported" error. See <a href="/blog/notebooklm-video-cannot-be-imported">fixing that NotebookLM error</a>.</p>
+
+      <h2>The limits worth knowing</h2>
+      <ul>
+        <li><strong>Source caps per notebook.</strong> Notebooks hold a limited number of sources, so a 100-video course won't fit in one. Split it by module.</li>
+        <li><strong>No automatic sync.</strong> If the playlist grows, new videos aren't added — you add them manually.</li>
+        <li><strong>Setup time.</strong> Adding 20 videos by hand takes a while. Worth it for research; a lot of effort if you just want to know what each video covers.</li>
+      </ul>
+
+      <h2>When you just want each video summarized</h2>
+      <p>If the goal is deciding which videos in a course or series are worth watching, NotebookLM is a heavy tool for it. <a href="${P}">YT Summarizer</a> takes one video link at a time and returns an overview, key points and takeaways in about a minute, saved to a searchable library with any credit pack. One summary a day is free with no account needed. More on working through a series in <a href="/blog/cant-summarize-youtube-playlist">why playlists can't be summarized directly</a> and <a href="/blog/how-to-use-notebooklm-for-youtube-videos">using NotebookLM for YouTube</a>.</p>
+    `,
+  },
+
+  'tldr-this-alternatives': {
+    title: "TLDR This Alternatives for YouTube Videos (2026)",
+    metaDescription: "Using TLDR This but need something built for YouTube? Five alternatives compared on long-video handling, output structure, signup and price — including free options.",
+    date: '2026-11-26',
+    content: `
+      <p><strong>Quick answer:</strong> TLDR This is built mainly around summarizing articles and web pages. If most of what you summarize is YouTube, a tool built for video transcripts will usually give you better structure and handle long videos more reliably. The right alternative depends on whether you want free, structured, or research-grade output.</p>
+      <p>(Looking for You-TLDR, the YouTube transcript tool? That's a different product — see <a href="/blog/you-tldr-alternative">You-TLDR alternatives</a>.)</p>
+
+      <h2>The options</h2>
+      <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
+        <thead>
+          <tr>
+            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Tool</th>
+            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Best for</th>
+            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Cost model</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;">Structured YouTube summaries, long videos</td><td style="padding: 0.75rem; border: 1px solid #ddd;">1 free a day, then one-time packs from $9</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Quick free gist, no account</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NotebookLM</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Research across several videos</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Transcript + ChatGPT</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Custom prompts, full control</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free, manual</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Extension tools (Eightify, Glasp)</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Summaries inside the YouTube page</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription</td></tr>
+        </tbody>
+      </table>
+
+      <h2>What to check when switching</h2>
+      <ul>
+        <li><strong>Long-video handling.</strong> The most common silent failure: tools summarize only the first part of a two-hour video. Test on one whose ending you know. See <a href="/blog/youtube-summary-cut-off-long-videos">summaries cut off on long videos</a>.</li>
+        <li><strong>Structure.</strong> Paragraph summaries are fine for a gist; key points and takeaways are easier to act on.</li>
+        <li><strong>Extension or web app.</strong> Extensions don't run on iPhone or on locked-down work laptops.</li>
+        <li><strong>Subscription or one-time.</strong> If your use is bursty, a monthly fee charges the same in quiet months.</li>
+      </ul>
+
+      <h2>Keep TLDR This if…</h2>
+      <p>…most of what you summarize is articles and web pages. It's built for that, and a YouTube-specific tool won't help with written content. Many people use one tool for articles and another for video.</p>
+
+      <h2>For YouTube specifically</h2>
+      <p><a href="${P}">YT Summarizer</a> reads the full transcript of any public video with captions and returns an overview, key points and takeaways in about a minute. One summary a day is free with no account needed; after that, packs are $9 for 30, $19 for 200 or $49 for 1,000 — paid once, credits never expire. More in <a href="/blog/switching-youtube-summarizer-what-to-check">switching summarizers: what to check first</a>.</p>
+    `,
+  },
+
+  // ===== CTR rewrites (Nov 2026): page-level, title/meta only =====
+  // 312 impressions for "free vs paid youtube video summarizer tools" with 0 clicks,
+  // and 108 for "glasp alternatives" with 0 clicks. Titles now match the query.
+  'youtube-summarizer-pricing-free-vs-onetime-vs-subscription': {
+    title: 'Free vs Paid YouTube Video Summarizer Tools (2026 Comparison)',
+    metaDescription: 'Free, one-time or subscription? What free YouTube summarizers actually give you versus paid ones, the real yearly cost of each model, and when paying is worth it.',
+  },
+  'glasp-alternative-youtube-summarizer': {
+    title: 'Glasp Alternatives for YouTube Summaries: 6 Options (2026)',
+    metaDescription: 'Glasp is a highlighter first and a summarizer second. Six alternatives built for YouTube summaries — free and paid — compared on output, long videos and pricing.',
+  },
+
 }
 
 export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
+  // ===== Batch 8 (Nov 2026) =====
+  'youtube-subtitles-not-showing': [
+    { q: `Why are my YouTube subtitles turned on but not showing?`, a: `Usually a display setting: a caption style with 0% font opacity or a colour matching the background, the wrong subtitle track selected, or a phone-level caption preference overriding YouTube. Reset the caption options to default in the player's gear menu.` },
+    { q: `Why is there no CC button on a YouTube video?`, a: `The video has no caption track. That's common on music videos, very recent uploads still processing, and recordings with heavy background noise. No setting on your side can add one.` },
+    { q: `Why don't subtitles show in the YouTube app on my phone?`, a: `Check your phone's own caption settings — Accessibility then Caption preferences on Android, or Accessibility then Subtitles & Captioning on iPhone — since a custom style there can hide YouTube's subtitles. Then turn captions on inside the player itself, and update the app.` },
+    { q: `How do I turn on subtitles on the YouTube TV app?`, a: `Open the video, reveal the player controls, and select the CC or settings icon. TV apps keep their own caption setting separate from your phone and browser, and some TVs also need a system-wide caption setting switched on.` },
+  ],
+  'youtube-caption-track-failed-to-update': [
+    { q: `What does "Your caption track failed to update" mean?`, a: `YouTube Studio couldn't save your caption edit or upload. It's almost always the file or the edit rather than your account — a malformed timestamp, non-UTF-8 encoding, overlapping cues, or editing while the video is still processing.` },
+    { q: `How do I fix the caption track failed to update error?`, a: `Check the SRT timestamps use the exact 00:01:02,345 format, re-save the file as UTF-8, remove overlapping or empty cues, wait for processing to finish, then retry in an incognito window. If editing keeps failing, delete the track and upload the corrected file as a new one.` },
+    { q: `Which caption file format is safest for YouTube?`, a: `SRT is the most forgiving. Each block needs a number, a timestamp line using commas before the milliseconds, the caption text, and a blank line before the next block.` },
+  ],
+  'youtube-automatic-captions-not-available': [
+    { q: `Why are automatic captions not available on my YouTube video?`, a: `Common causes: the video is still processing, the video language isn't set in YouTube Studio, the language isn't supported, music or noise drowns out the speech, or automatic captions were turned off. Setting the video language is the most often missed fix.` },
+    { q: `How long do automatic captions take to appear?`, a: `Usually minutes to a few hours after upload, longer for long videos. If nothing appears several hours after a normal-length upload, assume they won't be generated and upload your own caption file.` },
+    { q: `Can I add captions to someone else's video?`, a: `Not as a viewer. Check whether another upload of the same content has captions, or use the description's chapters and show notes instead.` },
+    { q: `Why can't AI tools summarize videos without automatic captions?`, a: `Summarizers, AI assistants and NotebookLM all read the caption track rather than watching the video, so a video without captions fails in all of them at once.` },
+  ],
+  'add-youtube-playlist-to-notebooklm': [
+    { q: `Can I add a YouTube playlist to NotebookLM?`, a: `Not as a single link. NotebookLM imports YouTube videos one at a time, each as its own source, so you add each video from the playlist individually.` },
+    { q: `Why won't a YouTube video import into NotebookLM?`, a: `NotebookLM reads captions, so videos without a caption track, private or members-only videos, and some age-restricted uploads fail. If a link from a playlist fails, remove the &list= part and use the plain watch link.` },
+    { q: `How many YouTube videos can one NotebookLM notebook hold?`, a: `Notebooks have a per-notebook source limit, so a long course may not fit in one. Split it into a notebook per module.` },
+    { q: `Is there a faster way to summarize every video in a playlist?`, a: `If you just want to know what each video covers, a dedicated summarizer is quicker than building a notebook: paste each video link and get key points in about a minute. YT Summarizer gives one free summary a day with no account needed.` },
+  ],
+  'tldr-this-alternatives': [
+    { q: `What is a good TLDR This alternative for YouTube?`, a: `For YouTube specifically, a tool built for video transcripts: YT Summarizer for structured summaries and long videos, Summarize.tech for a free gist with no account, or NotebookLM for research across several videos.` },
+    { q: `Is TLDR This the same as You-TLDR?`, a: `No. TLDR This is mainly an article and web page summarizer; You-TLDR is a YouTube transcript tool. They're different products.` },
+    { q: `Should I switch from TLDR This completely?`, a: `Not if most of what you summarize is articles — it's built for that. Many people use one tool for written content and a YouTube-specific one for video.` },
+    { q: `What should I test before switching?`, a: `Long-video handling first. Many tools summarize only the opening of a two-hour video without warning. Run a video whose ending you know and check the summary covers it.` },
+  ],
+
   // ===== Batch 7: decision-stage intent =====
   'cheapest-youtube-summarizer-2026': [
     { q: `What is the cheapest YouTube summarizer?`, a: `For most people, free. Summarize.tech needs no account, NotebookLM is free, and some tools give a free summary every day indefinitely. If you summarize fewer than about ten videos a month, paying anything is poor value.` },

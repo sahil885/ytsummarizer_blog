@@ -6,6 +6,14 @@ export type PostListEntry = {
 }
 
 export const allPosts: PostListEntry[] = [
+  // Batch 8 (Nov 2026): gaps from 28-day GSC data around the captions cluster,
+  // which now carries most of the blog's 31.5k impressions.
+  { slug: 'youtube-subtitles-not-showing', title: "YouTube Subtitles Not Showing? Fixes for Phone, TV and Browser", description: "Subtitles turned on but nothing appears — or they vanish on your phone or TV? The settings that hide them, device-specific fixes, and how to tell if the video simply has none.", date: '2026-11-26' },
+  { slug: 'youtube-caption-track-failed-to-update', title: "\"Your Caption Track Failed to Update\" on YouTube: How to Fix It", description: "YouTube Studio saying your caption track failed to update? The usual causes — file format, encoding, overlapping timestamps, browser issues — and the fixes that get the upload through.", date: '2026-11-26' },
+  { slug: 'youtube-automatic-captions-not-available', title: "YouTube Automatic Captions Not Available? Why and How to Fix", description: "No auto-generated captions on a video? The reasons YouTube doesn't create them, what creators can fix in Studio, and what viewers can do instead.", date: '2026-11-26' },
+  { slug: 'add-youtube-playlist-to-notebooklm', title: "How to Add a YouTube Playlist to NotebookLM (2026)", description: "NotebookLM won't take a playlist link. How to get a whole YouTube playlist into a notebook anyway, the limits you'll hit, and a faster option for summaries.", date: '2026-11-26' },
+  { slug: 'tldr-this-alternatives', title: "TLDR This Alternatives for YouTube Videos (2026)", description: "Using TLDR This but need something built for YouTube? Five alternatives compared on long-video handling, output structure, signup and price.", date: '2026-11-26' },
+
   // Nov 2026: pay-as-you-go roundup for the ChatGPT question 'pay-as-you-go YouTube summarizer that
   // uses credits instead of a subscription' (AI Takeaway, Condensr, Bite and YT Summarizer by cost per video).
   { slug: 'pay-as-you-go-youtube-summarizers', title: "Pay-As-You-Go YouTube Summarizers: Cost per Video (2026)", description: "YouTube summarizers that sell credits, not subscriptions: YT Summarizer, AI Takeaway, Condensr and Bite compared by real cost per video and per hour, Nov 2026.", date: '2026-11-08' },
@@ -72,9 +80,9 @@ export const allPosts: PostListEntry[] = [
   { slug: 'did-youtube-remove-ai-summary', title: "Did YouTube Remove the AI Summary? What Actually Happened", description: "The AI summary was on your videos and now it is gone. Whether YouTube removed it, why it disappears for some accounts and not others, and how to get summaries regardless.", date: '2026-09-15' },
   { slug: 'how-long-youtube-takes-to-transcribe-video', title: "How Long Does YouTube Take to Transcribe a Video? (2026)", description: "Waiting on automatic captions that have not appeared? Typical processing times, what makes them slower, and how to tell 'still processing' from 'never coming'.", date: '2026-09-15' },
   { slug: 'did-youtube-remove-transcripts', title: "Did YouTube Remove Transcripts? No — Here's Where It Went", description: "Can't find 'Show transcript' any more? YouTube did not remove transcripts, but it has moved the button more than once and it does not appear on every video.", date: '2026-09-15' },
-  { slug: 'youtube-error-loading-captions', title: "YouTube 'Error Loading Captions'? Causes and Fixes (2026)", description: "Getting an error when captions or the transcript try to load? The six causes in the order worth checking, and how to tell a temporary fault from a video with no captions.", date: '2026-09-15' },
+  { slug: 'youtube-error-loading-captions', title: "Why YouTube Says 'Error Loading Captions' (and How to Fix It)", description: "Getting an error when captions or the transcript try to load? The six causes in the order worth checking, and how to tell a temporary fault from a video with no captions.", date: '2026-09-15' },
   { slug: 'notebooklm-video-cannot-be-imported', title: "NotebookLM: 'This Video Cannot Be Imported' — Why and What to Do", description: "NotebookLM refusing a YouTube link with 'transcript not available'? What that error means, why it happens on videos you can watch, and three ways around it.", date: '2026-09-15' },
-  { slug: 'youtube-captions-not-working', title: "YouTube Captions Not Working? 7 Causes and Fixes (2026)", description: "Subtitles missing, stuck, out of sync or in the wrong language? The seven real causes — and the one check that tells you instantly whether it is your setup or the video.", date: '2026-09-15' },
+  { slug: 'youtube-captions-not-working', title: "Why Are YouTube Captions Not Working? 7 Fixes (2026)", description: "Subtitles missing, stuck, out of sync or in the wrong language? The seven real causes — and the one check that tells you instantly whether it is your setup or the video.", date: '2026-09-15' },
   { slug: 'can-copilot-summarize-youtube-video', title: "Can Copilot Summarize a YouTube Video? Yes, With Conditions", description: "Microsoft Copilot can summarize YouTube — but only on one surface, and only for some videos. What works where, and how to spot a summary that never read the video.", date: '2026-09-15' },
   { slug: 'youtube-transcript-search-not-working', title: "YouTube Transcript Search Not Working? Here's What to Do", description: "Trying to search inside a YouTube transcript and finding nothing? Why the panel has no search box, the browser shortcut that does work, and how to find a moment fast.", date: '2026-09-15' },
   { slug: 'summarize-youtube-video-without-transcript', title: "How to Summarize a YouTube Video With No Transcript (2026)", description: "Video has no captions, so every summarizer fails? Why that happens, the audio-transcription route that does work, and how to decide whether it is worth the effort.", date: '2026-09-15' },
@@ -92,7 +100,7 @@ export const allPosts: PostListEntry[] = [
   { slug: 'harpa-ai-not-working-youtube', title: "HARPA AI Not Working on YouTube? Causes and Fixes (2026)", description: "HARPA AI failing to summarize YouTube, sidebar not opening, or stuck on 'reading page'? The common causes — page injection, model configuration, quotas, missing captions — with fixes for each.", date: '2026-08-29' },
   { slug: 'tactiq-not-working', title: "Tactiq Not Working on YouTube? Causes and Fixes (2026)", description: "Tactiq not capturing a YouTube transcript, extension missing, or summary failing? What Tactiq is actually built for, why YouTube behaves differently from meetings, and what to use instead.", date: '2026-08-29' },
   { slug: 'merlin-ai-youtube-not-working', title: "Merlin AI Not Summarizing YouTube? Causes and Fixes (2026)", description: "Merlin's YouTube summary failing, button missing, or queries exhausted? The common causes — daily query limits, page injection, missing captions, long videos — and how to fix each one.", date: '2026-08-29' },
-  { slug: 'youtube-transcript-not-loading', title: "YouTube Transcript Not Loading? 7 Causes and Fixes (2026)", description: "Transcript panel stuck spinning, blank, or showing 'transcript unavailable' on a video that clearly has captions? The seven real causes, in the order worth checking them.", date: '2026-08-29' },
+  { slug: 'youtube-transcript-not-loading', title: "Why Is the YouTube Transcript Not Loading? 7 Fixes (2026)", description: "Transcript panel stuck spinning, blank, or showing 'transcript unavailable' on a video that clearly has captions? The seven real causes, in the order worth checking them.", date: '2026-08-29' },
   { slug: 'youtube-summarizer-not-working-android', title: "YouTube Summarizer Not Working on Android? Causes and Fixes (2026)", description: "Summarizer extension missing on Android, or the YouTube app giving you no way to share a link to it? Why mobile behaves differently, which browsers support extensions, and what works reliably.", date: '2026-08-29' },
   { slug: 'youtube-summarizer-blocked-at-school-or-work', title: "YouTube Summarizer Blocked at Work or School? What Actually Works", description: "Extension store locked down, sidebar disabled by policy, or the tool blocked by the network? Which restriction you have hit, how to tell, and the workflows that still work on a managed device.", date: '2026-08-29' },
   { slug: 'youtube-summarizer-extension-removed-chrome', title: "Your YouTube Summarizer Extension Disappeared From Chrome? Why", description: "Extension gone, greyed out, or marked 'no longer available'? The three reasons summarizer extensions vanish — platform deprecation, store removal, abandonment — and how to get your workflow back.", date: '2026-08-29' },
@@ -111,7 +119,7 @@ export const allPosts: PostListEntry[] = [
   { slug: 'glarity-not-working', title: "Glarity Not Working on YouTube? Causes and Fixes (2026)", description: "Glarity summary not appearing on YouTube, stuck loading, or asking for an API key? The common causes — extension conflicts, YouTube updates, key configuration — and how to fix each.", date: '2026-08-23' },
   { slug: 'notebooklm-youtube-not-working', title: "NotebookLM Not Working With YouTube? Why Your Link Won't Import", description: "NotebookLM rejecting a YouTube URL or importing nothing? What NotebookLM actually needs from a video, which links fail, and the workaround when the import will not go through.", date: '2026-08-23' },
   { slug: 'sider-not-working', title: "Sider Not Working on YouTube? Causes and Fixes (2026)", description: "Sider sidebar not summarizing YouTube, missing on the page, or out of credits? The usual causes — daily credit allowance, extension conflicts, YouTube layout changes — with fixes.", date: '2026-08-23' },
-  { slug: 'youtube-ai-summary-not-working', title: "YouTube's Own AI Summary Not Working or Not Showing? (2026)", description: "YouTube's built-in AI summaries and Ask YouTube missing from your app? Availability is limited by region, account and video. Why you may not see it, and what works everywhere instead.", date: '2026-08-23' },
+  { slug: 'youtube-ai-summary-not-working', title: "YouTube AI Summary Not Showing? Why It's Missing (2026)", description: "YouTube's built-in AI summaries and Ask YouTube missing from your app? Availability is limited by region, account and video. Why you may not see it, and what works everywhere instead.", date: '2026-08-23' },
   { slug: 'out-of-free-summaries-what-next', title: "Out of Free Summaries? What Your Options Actually Are (2026)", description: "Hit the free limit on your YouTube summarizer? A clear comparison of what each tool charges next, which tools are genuinely free, and how to work out what your usage is really worth.", date: '2026-08-23' },
 
   // Batch 2 (Aug 2026): competitor-brand cluster. Keyword Planner (US):
@@ -167,7 +175,7 @@ export const allPosts: PostListEntry[] = [
   { slug: 'eightify-vs-summarize-tech', title: "Eightify vs Summarize.tech (2026): Which Free-ish YouTube Summarizer Wins?", description: "Eightify is a polished paid extension; Summarize.tech is free and minimal. We compare both head-to-head — and where a pay-once option beats them both.", date: '2026-06-07' },
   {
     slug: 'glasp-alternative-youtube-summarizer',
-    title: 'Best Glasp Alternative for YouTube Summarization in 2026',
+    title: "Glasp Alternatives for YouTube Summaries: 6 Options (2026)",
     description: "Glasp highlights YouTube transcripts manually — it doesn't auto-summarize. If you want AI-generated summaries without the reading work, here's what to use instead.",
     date: '2026-07-03',
   },
@@ -365,7 +373,7 @@ export const allPosts: PostListEntry[] = [
   },
   {
     slug: 'youtube-summarizer-pricing-free-vs-onetime-vs-subscription',
-    title: 'YouTube Summarizer Pricing Compared: Free, One-Time, and Subscription Tools in 2026',
+    title: "Free vs Paid YouTube Video Summarizer Tools (2026 Comparison)",
     description: 'Compare YouTube summarizer pricing: completely free tools, one-time credit packs from $9, and $8-15/month subscriptions. Full cost breakdown and what you get at each price.',
     date: '2026-05-01',
   },
@@ -818,7 +826,7 @@ const CTA_VARIANTS: Array<{ test: RegExp; copy: CtaCopy }> = [
   {
     // Caption / transcript mechanics. Reader wants the text to work; the bridge is
     // that having the text still leaves them 9,000 words to read.
-    test: /(caption|transcript|timestamps|no-transcript|error-loading|not-loading|doesnt-match|only-showing-partial|copy-youtube)/,
+    test: /(caption|subtitle|transcript|timestamps|no-transcript|error-loading|not-loading|doesnt-match|only-showing-partial|copy-youtube)/,
     copy: {
       topHeadline: 'Got the transcript? That is still 9,000 words to read',
       topSub: 'Turn any video into key points in about a minute · Free every day · No subscription',
