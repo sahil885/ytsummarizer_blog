@@ -7312,7 +7312,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Is the free tier really free forever?`, a: `Yes. The daily allowance refreshes every day and does not expire — 1 summary a day, no account needed. No card is required and there is no trial period that ends.` },
     { q: `Which pack is the best value?`, a: `Pro, clearly. At $19 for 200 summaries it works out to 9.5 cents each, against 30 cents each on the $9 Starter pack. Starter is a low-commitment way in rather than good value — above roughly 45 summaries, Pro is cheaper in absolute terms too. Power is 4.9 cents each.` },
     { q: `Do I need to pay if I only watch a couple of videos a day?`, a: `No. One summary a day is exactly what the free allowance covers. The case paid credits solve is bursty usage — nothing for a week, then twelve in an afternoon — because the daily allowance does not bank.` },
-    { q: `Do credits expire, and is there a refund?`, a: `Credits never expire — use them today or next year. There's a 30-day money-back guarantee as long as you've used fewer than 10 summaries.` },
+    { q: `Do credits expire, and is there a refund?`, a: `Credits never expire — use them today or next year. There's a 30-day money-back guarantee as long as you've used fewer than 3 summaries.` },
   ],
   'youtube-summarizer-vs-summarize-tech': [
     { q: `Is Summarize.tech free?`, a: `Yes, Summarize.tech is free — paste a URL and get a simple section-by-section summary. There's no library and the output is basic, but it costs nothing for an occasional gist.` },
