@@ -16,14 +16,14 @@ export const allPosts: PostListEntry[] = [
 
   // Nov 2026: pay-as-you-go roundup for the ChatGPT question 'pay-as-you-go YouTube summarizer that
   // uses credits instead of a subscription' (AI Takeaway, Condensr, Bite and YT Summarizer by cost per video).
-  { slug: 'pay-as-you-go-youtube-summarizers', title: "Pay-As-You-Go YouTube Summarizers: Cost per Video (2026)", description: "YouTube summarizers that sell credits, not subscriptions: YT Summarizer, AI Takeaway, Condensr and Bite compared by real cost per video and per hour, Nov 2026.", date: '2026-11-08' },
+  { slug: 'pay-as-you-go-youtube-summarizers', title: "Pay-As-You-Go YouTube Summarizers: Cost per Video (2026)", description: "AI Takeaway, Condensr and Bite sell credits, not subscriptions. Real cost per video compared, plus YT Summarizer's $29 one-time alternative. Dec 2026.", date: '2026-11-08' },
 
   // Nov 2026: head-to-heads with the pay-once tools ChatGPT lists next to YT Summarizer
   // for "YouTube summarizer I can pay for once" (AISumvid, TubeOnAI, Strawberry, and the
   // two extensions named YouTube Summary with ChatGPT & Claude). Built for follow-up questions.
-  { slug: 'aisumvid-vs-ytsummarizer', title: "AISumvid vs YT Summarizer (2026): $29 Lifetime Deal or Pay-Once Credits?", description: "AISumvid sells a $29 lifetime plan with 3 free videos a day. YT Summarizer sells credit packs from $9 that never expire. Which costs less for how you use it.", date: '2026-11-07' },
-  { slug: 'tubeonai-vs-ytsummarizer', title: "TubeOnAI vs YT Summarizer (2026): Lifetime Deal, Subscription or Pay-Once?", description: "TubeOnAI's $59 AppSumo lifetime deal is sold out, so it now costs $9 to $29 a month. YT Summarizer is pay-once from $9. Which fits, and when TubeOnAI wins.", date: '2026-11-07' },
-  { slug: 'strawberry-vs-ytsummarizer', title: "Strawberry vs YT Summarizer (2026): $199 Lifetime Extension or Pay-Once Credits?", description: "Strawberry is a YouTube Chrome extension with hover summaries, $5 to $12 a month or $199 lifetime. YT Summarizer is a web app with packs from $9. Which to pick.", date: '2026-11-07' },
+  { slug: 'aisumvid-vs-ytsummarizer', title: "AISumvid vs YT Summarizer (2026): Two $29 Lifetime Deals Compared", description: "Both sell a $29 lifetime plan. AISumvid: 3 free videos a day, no daily cap. YT Summarizer: 20 a day, a refund policy and a known maker. Which to pick.", date: '2026-11-07' },
+  { slug: 'tubeonai-vs-ytsummarizer', title: "TubeOnAI vs YT Summarizer (2026): Subscription or a $29 Lifetime Deal?", description: "TubeOnAI's $59 AppSumo lifetime deal is sold out, so it now costs $9 to $29 a month. YT Summarizer is $29 once for lifetime access. When each one wins.", date: '2026-11-07' },
+  { slug: 'strawberry-vs-ytsummarizer', title: "Strawberry vs YT Summarizer (2026): A $199 or a $29 Lifetime Deal?", description: "Strawberry is a YouTube Chrome extension with hover summaries, $5 to $12 a month or $199 lifetime. YT Summarizer is a web app at $29 lifetime. Which to pick.", date: '2026-11-07' },
   { slug: 'youtube-summary-with-chatgpt-and-claude-vs-ytsummarizer', title: "YouTube Summary with ChatGPT & Claude vs YT Summarizer (2026)", description: "Two Chrome extensions share the name YouTube Summary with ChatGPT & Claude. What each does, what the $19.99 lifetime unlocks, and when YT Summarizer is simpler.", date: '2026-11-07' },
 
   // Batch 7 (Oct 2026): decision-stage intent. Troubleshooting wins clicks but
@@ -154,20 +154,20 @@ export const allPosts: PostListEntry[] = [
 
   { slug: 'can-grok-summarize-youtube-videos', title: "Can Grok Summarize YouTube Videos? What Actually Works in 2026", description: "Grok returns a summary from a YouTube URL, but xAI's own model card lists text and image inputs only - no video. What that means in practice, the workflow that does work, and the honest alternatives.", date: '2026-08-11' },
   { slug: 'ai-browsers-vs-youtube-summarizers-atlas-comet', title: "Do AI Browsers Replace YouTube Summarizers? Atlas vs Comet vs Dedicated Tools (2026)", description: "ChatGPT Atlas and Perplexity Comet both summarize YouTube in-page. Here is what they cost, where they fall short, and when a dedicated summarizer still wins in 2026.", date: '2026-08-10' },
-  { slug: 'youtube-summarizer-vs-recall', title: "YT Summarizer vs Recall: Fast Video Summaries or a Lifelong Knowledge Base? (2026)", description: "Recall turns YouTube videos into a connected, quiz-able knowledge base for $10 a month. YT Summarizer gets you the key points in one paste for a one-time $19. An honest 2026 comparison.", date: '2026-08-10' },
+  { slug: 'youtube-summarizer-vs-recall', title: "YT Summarizer vs Recall: Fast Video Summaries or a Lifelong Knowledge Base? (2026)", description: "Recall turns YouTube videos into a connected, quiz-able knowledge base for $10 a month. YT Summarizer gets you the key points in one paste for a one-time $29. An honest 2026 comparison.", date: '2026-08-10' },
   { slug: 'how-to-remove-timestamps-from-youtube-transcript', title: "Remove Timestamps From a YouTube Transcript in 2 Clicks", description: "YouTube has a hidden toggle that strips timestamps before you copy. Most people never find it and delete hundreds of lines by hand. Here is where it is, plus 3 backups.", date: '2026-07-28' },
   { slug: 'how-to-summarize-youtube-videos', title: 'How to Summarize a YouTube Video: Every Method Tested (2026 Guide)', description: 'How to summarize a YouTube video in 2026: the one-minute URL method, the free ChatGPT workflow, Gemini, NotebookLM, and extensions — tested, timed, and honestly compared.', date: '2026-07-12' },
   { slug: 'best-free-youtube-summarizer-tool', title: 'Best Free YouTube Summarizer in 2026: 7 Real Free Options Tested', description: 'The best free YouTube summarizers in 2026, tested: what each free tier really includes, hidden quotas and caps, and which free option fits your use — before you pay anything.', date: '2026-07-12' },
   { slug: 'youtube-summarizer-vs-youtube-built-in-ai', title: "YT Summarizer vs YouTube's Built-In AI: Does YouTube Summarize Videos Now? (2026)", description: "YouTube shipped its own AI summaries in 2026, and Ask YouTube expanded beyond Premium on July 6. Does that make a dedicated summarizer redundant? The honest 2026 comparison on coverage, output, and price.", date: '2026-07-21' },
   { slug: 'youtube-summarizer-vs-copilot', title: "Can Microsoft Copilot Summarize YouTube Videos? Limits & Best Alternative (2026)", description: "Microsoft Copilot summarizes YouTube videos free inside the Edge sidebar, but only in Edge and only with captions. YT Summarizer is a pay-once web app that works in any browser. The honest 2026 head-to-head.", date: '2026-07-06' },
-  { slug: 'best-notegpt-alternative-2026', title: "Best NoteGPT Alternative in 2026 (No Hidden Quotas, No Subscription)", description: "NoteGPT's 'unlimited' plans have quota limits that frustrate paying users. Here are the best NoteGPT alternatives for YouTube summaries in 2026 — including a pay-once option with credits that never expire.", date: '2026-07-03' },
-  { slug: 'how-much-do-youtube-summarizers-cost-2026', title: "How Much Do YouTube Summarizers Cost in 2026? Free to $49, Compared", description: "Real prices for 8 YouTube summarizers: Eightify, NoteGPT, Mindgrasp, Notta, Glarity, Summarize.tech and more. Yearly cost, free tiers, and cost per summary.", date: '2026-07-03' },
+  { slug: 'best-notegpt-alternative-2026', title: "Best NoteGPT Alternative in 2026 (No Hidden Quotas, No Subscription)", description: "NoteGPT's 'unlimited' plans have quota limits that frustrate paying users. Here are the best NoteGPT alternatives for YouTube summaries in 2026 — including a $29 pay-once option with its limit stated up front.", date: '2026-07-03' },
+  { slug: 'how-much-do-youtube-summarizers-cost-2026', title: "How Much Do YouTube Summarizers Cost in 2026? 8 Tools Compared", description: "Real prices for 8 YouTube summarizers: Eightify, NoteGPT, Mindgrasp, Notta, Glarity, Summarize.tech and more. Yearly cost, free tiers, and cost per summary.", date: '2026-07-03' },
   { slug: 'youtube-summarizer-vs-sider', title: "Sider YouTube Summary Review (2026): Extension Limits & the Pay-Once Alternative", description: "Sider is a popular all-in-one AI sidebar that summarizes YouTube via a browser extension; YT Summarizer is a pay-once web app built only for that job. The honest 2026 comparison on speed, output, and price.", date: '2026-06-29' },
   { slug: 'youtube-summarizer-vs-perplexity', title: "Can Perplexity Summarize YouTube Videos? What Works & What Fails (2026)", description: "Perplexity is a powerful AI answer engine that can summarize a YouTube video from its URL; YT Summarizer is a pay-once tool built only for that job. The honest 2026 head-to-head.", date: '2026-06-24' },
   { slug: 'how-to-use-notebooklm-for-youtube-videos', title: "How to Use NotebookLM to Summarize YouTube Videos (2026 Guide)", description: "Step-by-step: add a YouTube link as a source in NotebookLM, generate summaries and study guides, and know its limits — plus when a dedicated tool is faster.", date: '2026-06-07' },
   { slug: 'youtube-summarizer-vs-notebooklm', title: "NotebookLM for YouTube Summaries: Strengths, Limits & Faster Alternative (2026)", description: "NotebookLM is a free research powerhouse; YT Summarizer is a one-paste tool for quick video summaries. Here is the honest head-to-head on speed, output, and price.", date: '2026-06-07' },
   { slug: 'yt-summarizer-review', title: "YT Summarizer Review (2026): Honest Pros, Cons & Verdict", description: "A hands-on YT Summarizer review — what it does well, where it falls short, who it is for, and the pay-once pricing. Is it worth it? Our honest take.", date: '2026-06-07' },
-  { slug: 'ytsummarizer-pricing-is-it-worth-it', title: "YT Summarizer Pricing: Is It Worth It in 2026?", description: "YT Summarizer uses one-time summary packs, not a subscription. We break down the free tier, the $19/$49 packs, the value math vs monthly tools, and who should buy which.", date: '2026-06-07' },
+  { slug: 'ytsummarizer-pricing-is-it-worth-it', title: "YT Summarizer Pricing: Is It Worth It in 2026?", description: "YT Summarizer is free once a day, then $29 one-time for lifetime access. What you get, the 20-a-day limit, the value math, and who should buy it.", date: '2026-06-07' },
   { slug: 'youtube-summarizer-vs-summarize-tech', title: "Summarize.tech Review (2026): Is the Free YouTube Summarizer Good Enough?", description: "Summarize.tech is free and bare-bones; YT Summarizer is a pay-once tool with structured output and a library. Here is which to use, and when free is enough.", date: '2026-06-07' },
   { slug: 'youtube-summarizer-vs-notta', title: "Notta for YouTube Summaries (2026): Where It Fits & the Pay-Once Alternative", description: "Notta is a meeting-transcription subscription; YT Summarizer is a pay-once YouTube summarizer. We compare them honestly for the YouTube use case.", date: '2026-06-07' },
   { slug: 'youtube-summarizer-vs-mindgrasp', title: "Mindgrasp Review for YouTube Summaries (2026): Pricing, Limits & Alternative", description: "Mindgrasp is a broad study subscription ($5.99–$10.99/mo, no free tier); YT Summarizer is YouTube-focused and pay-once. Here is the honest comparison.", date: '2026-06-07' },
@@ -308,7 +308,7 @@ export const allPosts: PostListEntry[] = [
   {
     slug: 'best-youtube-summarizers-for-students-2026-free-paid',
     title: 'Best YouTube Summarizers for Students in 2026 (Free and Paid)',
-    description: 'Compare the best YouTube summarizers for students in 2026 — genuine free tiers, one-time credit packs, and subscription tools. Includes options for tight budgets and heavy exam-season use.',
+    description: 'Compare the best YouTube summarizers for students in 2026 — genuine free tiers, one-time lifetime deals, and subscription tools. Includes options for tight budgets and heavy exam-season use.',
     date: '2026-05-04',
   },
   {
@@ -374,7 +374,7 @@ export const allPosts: PostListEntry[] = [
   {
     slug: 'youtube-summarizer-pricing-free-vs-onetime-vs-subscription',
     title: "Free vs Paid YouTube Video Summarizer Tools (2026 Comparison)",
-    description: 'Compare YouTube summarizer pricing: completely free tools, one-time credit packs from $9, and $8-15/month subscriptions. Full cost breakdown and what you get at each price.',
+    description: 'Compare YouTube summarizer pricing: completely free tools, one-time lifetime deals like YT Summarizer at $29, and $8-15/month subscriptions. Full cost breakdown and what you get at each price.',
     date: '2026-05-01',
   },
   {
@@ -815,7 +815,7 @@ export type CtaCopy = {
 
 const CTA_DEFAULT: CtaCopy = {
   topHeadline: 'Summarize any YouTube video in about a minute',
-  topSub: 'A free summary every day · One-time packs from $9 · No subscription',
+  topSub: 'A free summary every day · $29 lifetime access · No subscription',
   topButton: 'Try Free →',
   bottomHeadline: 'Ready to try YT Summarizer?',
   bottomBody: 'Paste a YouTube URL and get structured key points in about a minute.',
@@ -847,7 +847,7 @@ const CTA_VARIANTS: Array<{ test: RegExp; copy: CtaCopy }> = [
       topButton: 'Try Free →',
       bottomHeadline: 'A summary that does not depend on a rollout',
       bottomBody:
-        'No waiting for a feature to reach your account, your country or your device. Paste any public YouTube URL and get an overview, key points and takeaways in about a minute — saved to a library you can search later.',
+        'No waiting for a feature to reach your account, your country or your device. Paste any public YouTube URL and get an overview, key points and takeaways in about a minute — and with lifetime access, every summary is saved to a library you can search later.',
       bottomButton: 'Try it free →',
     },
   },
@@ -860,7 +860,7 @@ const CTA_VARIANTS: Array<{ test: RegExp; copy: CtaCopy }> = [
       topButton: 'Try Free →',
       bottomHeadline: 'Nothing to install, nothing to break',
       bottomBody:
-        'No extension to be disabled, no page to inject into when YouTube changes its layout, and no daily quota to run out mid-session. Paste a URL in whatever browser you already use.',
+        'No extension to be disabled and no page to inject into when YouTube changes its layout. Paste a URL in whatever browser you already use.',
       bottomButton: 'Try it free →',
     },
   },
@@ -879,14 +879,14 @@ const CTA_VARIANTS: Array<{ test: RegExp; copy: CtaCopy }> = [
   },
   {
     // Commercial / pricing intent. Lead with the terms, since that is what they came for.
-    test: /(pricing|cost|price|worth-it|subscription|free-vs|alternative|vs-|review|out-of-free|no-sign-up|cheapest|trial-ended|how-many|switching|heavy-users|need-to-pay|is-notegpt-safe)/,
+    test: /(pricing|cost|price|worth-it|subscription|free-vs|alternative|vs-|review|out-of-free|no-sign-up|cheapest|trial-ended|how-many|switching|heavy-users|need-to-pay|is-notegpt-safe|pay-as-you-go|lifetime|one-time)/,
     copy: {
-      topHeadline: 'Free every day, then one-time packs from $9',
-      topSub: 'Credits never expire · No subscription · 30-day money-back guarantee',
+      topHeadline: 'Free every day, or $29 once for lifetime access',
+      topSub: 'Up to 20 summaries a day, forever · No subscription · 30-day money-back guarantee',
       topButton: 'Try Free →',
       bottomHeadline: 'Pay once, or do not pay at all',
       bottomBody:
-        'A free summary every day, no account needed. Credit packs from $9 when you need more, and they never expire. No subscription to cancel later.',
+        'A free summary every day, no account needed. When you need more, lifetime access is $29 once: up to 20 summaries a day, forever. No subscription to cancel later.',
       bottomButton: 'Try it free →',
     },
   },

@@ -81,7 +81,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Paste URL into a dedicated summarizer</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">~1 min</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">Free tier, then from $9 one-time</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">Free tier, then $29 one-time for lifetime</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Regular use, long videos</td>
           </tr>
           <tr>
@@ -124,7 +124,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <li><strong>Paste it into the summarizer</strong> and hit summarize. The tool pulls the transcript, chunks it so long videos are not truncated, and runs the summarization.</li>
         <li><strong>Read the structured output</strong> — overview, key points, and takeaways — and jump back into the video only if a point needs the visuals.</li>
       </ol>
-      <p><a href="${P}">Try it on YT Summarizer</a> — one summary a day is free with no account needed, and paid packs are one-time from $9 with no subscription. Because the pipeline is automated, it is also the method that survives long videos: a 2-hour podcast summarizes as reliably as a 10-minute tutorial (here is <a href="/blog/how-to-summarize-a-2-hour-youtube-video-in-under-5-minutes">the 2-hour video workflow</a>). It works the same on a phone — no extension needed (see <a href="/blog/how-to-summarize-youtube-videos-on-iphone">the iPhone guide</a> and <a href="/blog/summarize-youtube-video-without-extension">why no-install beats extensions</a>).</p>
+      <p><a href="${P}">Try it on YT Summarizer</a> — one summary a day is free with no account needed, and lifetime access is $29 one-time with no subscription. Because the pipeline is automated, it is also the method that survives long videos: a 2-hour podcast summarizes as reliably as a 10-minute tutorial (here is <a href="/blog/how-to-summarize-a-2-hour-youtube-video-in-under-5-minutes">the 2-hour video workflow</a>). It works the same on a phone — no extension needed (see <a href="/blog/how-to-summarize-youtube-videos-on-iphone">the iPhone guide</a> and <a href="/blog/summarize-youtube-video-without-extension">why no-install beats extensions</a>).</p>
 
       <h2>Method 2: Copy the transcript into ChatGPT (most flexible)</h2>
       <p>ChatGPT cannot open YouTube links, but it summarizes well once you hand it the text. Click "…more" under the video, then "Show transcript", copy everything, and paste it into ChatGPT with a prompt asking for an overview, key points, and takeaways. Budget 4–6 minutes per video, and expect trouble on videos over roughly an hour — long transcripts overflow the context window and get silently truncated.</p>
@@ -152,7 +152,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Whichever you choose, know the limits: AI summaries are reliable on structure and argument, weaker on exact numbers and quotes. We measured this in the <a href="/blog/youtube-summarizer-accuracy-test-2026">accuracy test</a> — verify anything you plan to act on.</p>
 
       <h2>Start with the one-minute method</h2>
-      <p>Paste the URL of the last video you saved "for later" into <a href="${P}">YT Summarizer</a> — one free summary a day with no account needed, one-time credits from $9 after that, no subscription. If you prefer the manual route, the <a href="/blog/can-chatgpt-summarize-youtube-videos">ChatGPT workflow</a> is free and works today. Either way, stop watching 40 minutes to find 4 minutes of signal.</p>
+      <p>Paste the URL of the last video you saved "for later" into <a href="${P}">YT Summarizer</a> — one free summary a day with no account needed, $29 once for lifetime access after that, no subscription. If you prefer the manual route, the <a href="/blog/can-chatgpt-summarize-youtube-videos">ChatGPT workflow</a> is free and works today. Either way, stop watching 40 minutes to find 4 minutes of signal.</p>
     `,
   },
   'best-free-youtube-summarizer-tool': {
@@ -191,7 +191,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
             <td style="padding: 0.75rem; border: 1px solid #ddd;">YT Summarizer</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">1 structured summary a day</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">No</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">Then one-time packs from $9 (no subscription)</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">Then $29 once for lifetime access (no subscription)</td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Glarity</td>
@@ -230,7 +230,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>The best genuinely free option. Paste a URL, get a section-by-section summary, no account ever. The output is a plain overview rather than structured key points, and long or technical videos lose detail — but for a quick "is this video worth my time" check, it is unbeatable at $0. Full breakdown: <a href="/blog/youtube-summarizer-vs-summarize-tech">Summarize.tech review</a>.</p>
 
       <h2>Free tiers worth using: YT Summarizer and NoteGPT</h2>
-      <p><a href="${P}">YT Summarizer</a> gives one free structured summary a day, no account needed — overview, key points, and takeaways, with full-length handling of long videos. After that, it is one-time credit packs from $9 that never expire, not a subscription. NoteGPT's free quota is usable too, but note the pattern users report: quota ceilings persist even on paid "unlimited" plans (details: <a href="/blog/best-notegpt-alternative-2026">NoteGPT alternatives</a>).</p>
+      <p><a href="${P}">YT Summarizer</a> gives one free structured summary a day, no account needed — overview, key points, and takeaways, with full-length handling of long videos. After that, it is $29 once for lifetime access, not a subscription. NoteGPT's free quota is usable too, but note the pattern users report: quota ceilings persist even on paid "unlimited" plans (details: <a href="/blog/best-notegpt-alternative-2026">NoteGPT alternatives</a>).</p>
 
       <h2>Free extensions: Glarity and Eightify trials</h2>
       <p>Glarity is the strongest free extension — summaries appear right on the YouTube page. The costs are indirect: broad page permissions, desktop-only, and breakage whenever YouTube changes its interface (<a href="/blog/youtube-summarizer-vs-glarity">extension vs web app tradeoffs</a>). Eightify is polished but effectively a paid product after a few trial summaries — if you were considering it, see the <a href="/blog/eightify-alternative-best-youtube-summarizers-without-subscription">Eightify alternatives without a subscription</a>.</p>
@@ -239,10 +239,10 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Copying the transcript into ChatGPT or Claude is free and endlessly flexible — you control the output format completely. It costs 4–6 minutes per video and breaks on long content. Gemini can sometimes take the URL directly; NotebookLM is excellent for multi-video research. All four workflows are covered in <a href="/blog/can-chatgpt-summarize-youtube-videos">the ChatGPT guide</a>, <a href="/blog/youtube-summarizer-vs-gemini-which-saves-more-time">the Gemini breakdown</a>, and <a href="/blog/how-to-use-notebooklm-for-youtube-videos">the NotebookLM guide</a>. For every method side by side, start with the <a href="/blog/how-to-summarize-youtube-videos">complete how-to-summarize guide</a>.</p>
 
       <h2>When free is enough — and when it stops being free</h2>
-      <p>Free is enough if you summarize a couple of videos a week and a rough overview does the job: use Summarize.tech, no account needed. Free stops making sense when the manual minutes pile up — a student working a lecture backlog or a researcher processing ten videos spends more time copying transcripts than a $19 one-time pack costs. The math on subscriptions is worse: typical summarizer subscriptions run $5–15/month whether you use them or not (full numbers: <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers cost in 2026</a>).</p>
+      <p>Free is enough if you summarize a couple of videos a week and a rough overview does the job: use Summarize.tech, no account needed. Free stops making sense when the manual minutes pile up — a student working a lecture backlog or a researcher processing ten videos spends more time copying transcripts than a $29 one-time price is worth. The math on subscriptions is worse: typical summarizer subscriptions run $5–15/month whether you use them or not (full numbers: <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers cost in 2026</a>).</p>
 
       <h2>Bottom line</h2>
-      <p><strong>Best fully free:</strong> Summarize.tech — instant, no account, basic output. <strong>Best free tier:</strong> <a href="${P}">YT Summarizer</a> — free structured summaries every day, then pay once from $9, never a subscription. <strong>Best free-with-effort:</strong> ChatGPT with a pasted transcript. Start free, and only pay when your time says so.</p>
+      <p><strong>Best fully free:</strong> Summarize.tech — instant, no account, basic output. <strong>Best free tier:</strong> <a href="${P}">YT Summarizer</a> — free structured summaries every day, then $29 once for lifetime access, never a subscription. <strong>Best free-with-effort:</strong> ChatGPT with a pasted transcript. Start free, and only pay when your time says so.</p>
     `,
   },
   'youtube-summarizer-for-doctors-and-medical-professionals': {
@@ -1589,14 +1589,14 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><td>Account needed</td><td>Google account</td><td>None to try</td></tr>
         <tr><td>Output</td><td>Summary, study guide, audio overview, Q&amp;A</td><td>Structured key points + takeaways</td></tr>
         <tr><td>Multiple sources at once</td><td>Yes (its superpower)</td><td>One video at a time</td></tr>
-        <tr><td>Price</td><td>Free</td><td>1 free a day, then one-time packs</td></tr>
+        <tr><td>Price</td><td>Free</td><td>1 free a day, then $29 lifetime</td></tr>
       </table>
       <h2>When NotebookLM wins</h2>
       <p>If you're researching a topic from several videos and documents, want study guides and quizzes, or love the audio-overview feature, NotebookLM is the better — and free — choice. For a student working through a whole course, it's excellent. We walk through it in <a href="/blog/how-to-use-notebooklm-for-youtube-videos">how to use NotebookLM for YouTube</a>.</p>
       <h2>When YT Summarizer wins</h2>
       <p>If you just want to paste one video and get the key points fast — repeatedly, throughout the day — the focused flow wins. No notebook to create, no Google sign-in, structured output every time, and a searchable library of everything you've summarized. It's the difference between a research workspace and a quick-answer tool.</p>
       <h2>On price</h2>
-      <p>NotebookLM is free, which is a real point in its favor. YT Summarizer has a free tier (1 summary a day, no account needed) and then <strong>one-time packs</strong> — 200 for $19, 1,000 for $49 — that never expire, with no subscription. So the question isn't "free vs paid," it's "free research workspace vs a fast, structured, pay-once tool." Many people use both: NotebookLM for deep dives, YT Summarizer for quick hits. See our <a href="/blog/best-ai-youtube-summarizers-2026-8-tools-compared">full tool comparison</a> for the wider landscape.</p>
+      <p>NotebookLM is free, which is a real point in its favor. YT Summarizer has a free tier (1 summary a day, no account needed) and then <strong>lifetime access for $29 once</strong>, with up to 20 summaries a day and no subscription. So the question isn't "free vs paid," it's "free research workspace vs a fast, structured, pay-once tool." Many people use both: NotebookLM for deep dives, YT Summarizer for quick hits. See our <a href="/blog/best-ai-youtube-summarizers-2026-8-tools-compared">full tool comparison</a> for the wider landscape.</p>
       <h2>Getting started</h2>
       <p>Try NotebookLM free for research, and <a href="${P}">try YT Summarizer free</a> for fast single-video summaries — one free summary a day, no subscription — then keep whichever matches how you actually work.</p>
     `,
@@ -1606,28 +1606,28 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     date: '2026-06-07',
     metaDescription: "A hands-on YT Summarizer review — what it does well, where it falls short, who it is for, and the pay-once pricing. Is it worth it? Our honest take.",
     content: `
-      <p>YT Summarizer is a web app that turns any YouTube video into a structured summary in seconds. This review covers what it does well, where it falls short, the pricing, and who should (and shouldn't) use it — written to be useful, not just promotional.</p>
+      <p>YT Summarizer is a web app that turns any YouTube video into a structured summary in about a minute. This review covers what it does well, where it falls short, the pricing, and who should (and shouldn't) use it — written to be useful, not just promotional.</p>
       <h2>What it is and how it works</h2>
-      <p>You paste a YouTube URL, and it reads the video's transcript and returns a summary with an overview, key points and takeaways. There's no browser extension to install and no login required to try it. Summaries are saved to a personal library so you can search them later. It works on any public video that has captions — podcasts, lectures, tutorials, long talks.</p>
+      <p>You paste a YouTube URL, and it reads the video's transcript and returns a summary with an overview, key points and takeaways. There's no browser extension to install and no login required to try it. Summaries are saved to a personal library so you can search them later (2 with a free account, every summary with lifetime access). It works on any public video that has captions — podcasts, lectures, tutorials, long talks.</p>
       <h2>The pros</h2>
       <ul>
         <li><strong>Fast and frictionless:</strong> one paste, no extension, no account to start.</li>
         <li><strong>Structured output:</strong> an overview, bullet-point key points and takeaways, which is far more usable than a wall of text.</li>
         <li><strong>Handles long videos</strong> well — 2-hour podcasts and lectures included.</li>
-        <li><strong>Pay-once, no subscription:</strong> you buy a pack of summaries and they never expire (more on price below).</li>
+        <li><strong>Pay once, no subscription:</strong> $29 buys lifetime access, with up to 20 summaries a day (more on price below).</li>
         <li><strong>Personal library</strong> so past summaries are searchable.</li>
       </ul>
       <h2>The cons (the honest part)</h2>
       <ul>
-        <li><strong>It's credit-based,</strong> so heavy daily users will work through a pack and need to top up — great value if you summarize in bursts, less ideal if you want truly unlimited use.</li>
+        <li><strong>It has a daily limit:</strong> lifetime access covers up to 20 summaries a day. That is far more than most people use, but if you need to process dozens of videos in a single day, it will slow you down.</li>
         <li><strong>It depends on captions:</strong> a video with no transcript and poor audio won't summarize well — a limitation shared by every tool of this kind.</li>
         <li><strong>It's a web app,</strong> not an in-browser extension that overlays the YouTube page, which some people prefer.</li>
         <li><strong>AI summaries aren't perfect</strong> — verify anything critical against the source, as we cover in our <a href="/blog/youtube-summarizer-accuracy-test-2026">accuracy test</a>.</li>
       </ul>
       <h2>Pricing</h2>
-      <p>There's a free tier (a summary a day) and then one-time packs: 200 for $19 (the recommended pack), and 1,000 for $49. Credits never expire, there's no subscription, and there's a 30-day money-back guarantee. We dig into whether that's good value in <a href="/blog/ytsummarizer-pricing-is-it-worth-it">is YT Summarizer worth it?</a></p>
+      <p>There's a free tier (1 summary a day, no account needed) and one paid option: lifetime access for $29 one-time, with up to 20 summaries a day, forever, and every summary saved to a searchable library. There's no subscription, and there's a 30-day money-back guarantee if you've used fewer than 3 summaries. We dig into whether that's good value in <a href="/blog/ytsummarizer-pricing-is-it-worth-it">is YT Summarizer worth it?</a></p>
       <h2>Who it's for</h2>
-      <p>It's a strong fit if you summarize videos regularly but in bursts, want structured output, and hate subscriptions. It's less ideal if you need unlimited free use forever (a free tool like NotebookLM or Glarity may suit you better) — and that's a fair trade to weigh.</p>
+      <p>It's a strong fit if you summarize videos regularly, want structured output, and hate subscriptions. It's less ideal if you want more than one summary a day without paying anything (a free tool like NotebookLM or Glarity may suit you better), or if you need dozens of summaries in a single day — and those are fair trades to weigh.</p>
       <h2>Verdict</h2>
       <p>For most people who want fast, structured YouTube summaries without a monthly bill, YT Summarizer is an easy recommendation — the pay-once model is genuinely refreshing in a sea of subscriptions. <a href="${P}">Try it free</a> (a free summary a day, no card) and judge the output yourself.</p>
     `,
@@ -1635,33 +1635,33 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   'ytsummarizer-pricing-is-it-worth-it': {
     title: "YT Summarizer Pricing: Is It Worth It in 2026?",
     date: '2026-06-07',
-    metaDescription: "YT Summarizer is free every day and uses one-time packs, not a subscription. The free daily allowance, the $9/$19/$49 packs, the value math, and which to buy.",
+    metaDescription: "YT Summarizer is free once a day, then $29 one-time for lifetime access. What you get, the 20-a-day limit, the value math, and who should buy it.",
     content: `
-      <p>Most AI summarizers charge a monthly subscription. YT Summarizer doesn't — it gives you summaries free every day, and sells one-time packs of credits that never expire. Here's exactly what you get at each tier, the value math, and who should buy which.</p>
-      <h2>The tiers</h2>
+      <p>Most AI summarizers charge a monthly subscription. YT Summarizer doesn't. You get one summary free every day, and if you need more, there is one paid option: lifetime access for $29, paid once. Here's exactly what you get, the value math, and who should (and shouldn't) buy it. <em>Updated December 2026, when lifetime access replaced the old credit packs.</em></p>
+      <h2>What it costs</h2>
       <ul>
-        <li><strong>Free — $0:</strong> 1 summary a day, no account needed. It refreshes every day, forever, with no card required.</li>
-        <li><strong>Starter — $9 one-time:</strong> 30 summaries — 30 cents per summary.</li>
-        <li><strong>Pro — $19 one-time:</strong> 200 summaries (the recommended pack) — 9.5 cents per summary.</li>
-        <li><strong>Power — $49 one-time:</strong> 1,000 summaries — 4.9 cents per summary.</li>
+        <li><strong>Free — $0:</strong> 1 summary a day, no account needed. It refreshes every day, forever, with no card required. A free account also saves 2 summaries to your library.</li>
+        <li><strong>Lifetime access — $29 one-time:</strong> up to 20 summaries a day, forever, with every summary saved to a searchable library. No subscription, and nothing renews.</li>
       </ul>
-      <p><strong>Worth being blunt about the Starter pack:</strong> at 30 cents per summary it is more than three times the per-summary cost of Pro. It exists as a low-commitment way in, not as good value. If you are reasonably sure you'll use more than about 45 summaries, Pro is cheaper in absolute terms as well as per summary.</p>
-      <p>Every pack includes all AI features, the personal library, and credits that <strong>never expire</strong>. There's no subscription and a 30-day money-back guarantee. One credit equals one AI summary of one video, any length. (These are founding-member prices; they're set to rise later.)</p>
+      <p>That's the whole price list. "Lifetime" means for as long as YT Summarizer runs, with no further payments. Every video counts as one summary whatever its length, so a three-hour podcast uses the same allowance as a five-minute clip. There's a 30-day money-back guarantee if you've used fewer than 3 summaries.</p>
+      <p>If you bought a credit pack before December 2026, those credits still work and never expire.</p>
+      <h2>Why there's a daily limit</h2>
+      <p>Lifetime access includes up to 20 summaries a day, and the allowance resets every day. Twenty a day is about 600 a month, which is far more than most people summarize: a student working through a lecture backlog or a researcher clearing a reading list rarely gets close. The limit exists to stop automated or shared-account use, which would otherwise make a one-time price impossible to keep. If you hit it, your allowance is back the next day.</p>
       <h2>The value math vs subscriptions</h2>
-      <p>Typical subscription summarizers run $9–15/month — that's $108–180 every year, forever. YT Summarizer's Pro pack is $19 once for 200 summaries. If you summarize a few videos a week, 200 credits can last most of a year, and you've paid roughly what a subscription charges in two months — with nothing to renew. The cheaper a subscription looks monthly, the more it adds up; pay-once removes that drift entirely.</p>
-      <h2>Who should buy which</h2>
+      <p>Typical subscription summarizers run $9–15 a month, which is $108–180 a year, every year. Lifetime access is $29 once: about what two or three months of a subscription costs. If you'd use a summarizer for more than three months, the one-time price wins, and the gap grows every month after that. The cheaper a subscription looks monthly, the more it adds up; paying once removes that drift entirely.</p>
+      <h2>Who should buy it, and who shouldn't</h2>
       <ul>
-        <li><strong>Just testing?</strong> Stay on Free. A summary a day is genuinely enough to evaluate the output on your own videos, and it never runs out.</li>
-        <li><strong>One video a day?</strong> Also stay on Free — that is exactly what the daily allowance covers. Don't pay for something you are already getting.</li>
-        <li><strong>Two or three a day?</strong> The free allowance won't stretch that far, because it's one a day and doesn't bank. Starter ($9 / 30) covers a couple of weeks at that pace; Pro ($19 / 200) covers months.</li>
-        <li><strong>Bursty use</strong> (nothing for a week, then twelve in an afternoon): this is the case the free tier does <em>not</em> cover, because the allowance is daily rather than banked. Starter ($9 / 30) or Pro ($19 / 200) fixes it.</li>
-        <li><strong>Regular use</strong> (several a week, consistently): Pro ($19 / 200) is the sweet spot — hence "recommended."</li>
-        <li><strong>Heavy use</strong> or a team: Power ($49 / 1,000) at 4.9 cents each is the lowest cost per summary by a wide margin.</li>
+        <li><strong>Just testing?</strong> Stay on Free. A summary a day is enough to judge the output on your own videos, and it never runs out.</li>
+        <li><strong>One video a day?</strong> Also stay on Free — that's exactly what the daily allowance covers. Don't pay for something you're already getting.</li>
+        <li><strong>Two or more a day,</strong> even occasionally: this is where lifetime access pays off. The free allowance is one a day and doesn't bank, so a day with three videos needs more than it gives.</li>
+        <li><strong>Bursty use</strong> (nothing for a week, then twelve in an afternoon): lifetime access covers it, as long as the burst stays under 20 in a day.</li>
+        <li><strong>Regular use</strong> (several a week, every week): lifetime access is the clear fit — $29 once against $100 or more a year for a subscription.</li>
+        <li><strong>Dozens a day, every day,</strong> or a whole team on one account: the 20-a-day limit will get in your way. A tool with team plans or an API is a better fit.</li>
       </ul>
       <h2>Where it might not be worth it</h2>
-      <p>If you need genuinely unlimited summaries and don't mind a free tool's rougher output, a free option like NotebookLM or Glarity could serve you for $0 — that's an honest alternative. The pay-once packs are best when you value structured output and a no-subscription model and summarize in bursts rather than thousands per month.</p>
+      <p>If one summary a day is enough, you don't need to pay at all. And if you want more summaries without paying and don't mind rougher output or more setup, a free option like NotebookLM or Glarity could serve you for $0 — that's an honest alternative. Lifetime access is best when you value structured output and a saved library, summarize more than once a day at least some of the time, and don't want another subscription.</p>
       <h2>Is it worth it?</h2>
-      <p>For most regular users who dislike subscriptions, yes — pay once, own the credits, no renewals. Check the live tiers on the <a href="https://ytsummarizer.app/Pricing?utm_source=blog&utm_medium=referral&utm_campaign=pricing">pricing page</a>, read our full <a href="/blog/yt-summarizer-review">YT Summarizer review</a>, or just <a href="${P}">try the free tier</a> and see the output before you decide. Also see <a href="/blog/best-free-youtube-summarizers-no-subscription-2026">the best no-subscription summarizers</a> for context.</p>
+      <p>For most regular users who dislike subscriptions, yes: pay $29 once, keep access, no renewals. Check the live details on the <a href="https://ytsummarizer.app/Pricing?utm_source=blog&utm_medium=referral&utm_campaign=pricing">pricing page</a>, read our full <a href="/blog/yt-summarizer-review">YT Summarizer review</a>, or just <a href="${P}">try the free summary</a> and see the output before you decide. Also see <a href="/blog/best-free-youtube-summarizers-no-subscription-2026">the best no-subscription summarizers</a> for context.</p>
     `,
   },
   'youtube-summarizer-vs-summarize-tech': {
@@ -1671,11 +1671,11 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     content: `
       <p>Summarize.tech and YT Summarizer both summarize YouTube videos from a pasted URL, but they sit at opposite ends of the spectrum: one is free and minimal, the other is pay-once and structured. Here's the honest comparison.</p>
       <h2>What each one is</h2>
-      <p><strong>Summarize.tech</strong> is a long-running free tool: paste a URL and it returns a time-stamped, section-by-section summary. It's dead simple and costs nothing. <strong>YT Summarizer</strong> is a web app that returns a cleaner, structured summary (key points plus takeaways), saves it to a personal library, and runs on a pay-once credit model rather than ads or limits.</p>
+      <p><strong>Summarize.tech</strong> is a long-running free tool: paste a URL and it returns a time-stamped, section-by-section summary. It's dead simple and costs nothing. <strong>YT Summarizer</strong> is a web app that returns a cleaner, structured summary (key points plus takeaways), saves it to a personal library, and costs $29 once for lifetime access rather than a subscription.</p>
       <h2>Side by side</h2>
       <table>
         <tr><th>Factor</th><th>Summarize.tech</th><th>YT Summarizer</th></tr>
-        <tr><td>Price</td><td>Free</td><td>1 free a day, then one-time packs</td></tr>
+        <tr><td>Price</td><td>Free</td><td>1 free a day, then $29 lifetime</td></tr>
         <tr><td>Output</td><td>Simple section summary</td><td>Structured key points + takeaways</td></tr>
         <tr><td>Saved library</td><td>No</td><td>Yes</td></tr>
         <tr><td>Best for</td><td>A quick free gist</td><td>Cleaner, reusable summaries</td></tr>
@@ -1683,9 +1683,9 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>When Summarize.tech is enough</h2>
       <p>If you want a fast, free gist of a video once in a while and don't care about formatting or saving it, Summarize.tech does the job at zero cost. For occasional, throwaway use, free is genuinely hard to argue with — and we list it among other <a href="/blog/best-free-youtube-summarizers-no-subscription-2026">free no-subscription options</a>.</p>
       <h2>When YT Summarizer wins</h2>
-      <p>If you summarize videos regularly and want output you'll actually reuse — structured key points, clear takeaways, and a searchable library of everything you've processed — the dedicated tool is the better experience. The pay-once model (no subscription, credits never expire) means you're not renting access month after month either.</p>
+      <p>If you summarize videos regularly and want output you'll actually reuse — structured key points, clear takeaways, and a searchable library of everything you've processed — the dedicated tool is the better experience. The pay-once model ($29 once for lifetime access, no subscription) means you're not renting access month after month either.</p>
       <h2>On price</h2>
-      <p>Summarize.tech is free; YT Summarizer has a free tier (1 summary a day, no account needed) then one-time packs from $9 (30) to $49 (1,000). So it's "free and basic" versus "pay-once and polished." If you only need the occasional gist, save your money. If you rely on summaries and want them clean and saved, the small one-time cost pays for itself in usability.</p>
+      <p>Summarize.tech is free; YT Summarizer has a free tier (1 summary a day, no account needed) then $29 once for lifetime access. So it's "free and basic" versus "pay-once and polished." If you only need the occasional gist, save your money. If you rely on summaries and want them clean and saved, the small one-time cost pays for itself in usability.</p>
       <h2>Getting started</h2>
       <p>Try Summarize.tech for a free gist, and <a href="${P}">try YT Summarizer free</a> (a summary a day) to compare the output quality. If you're weighing paid extensions too, see <a href="/blog/eightify-vs-summarize-tech">Eightify vs Summarize.tech</a>.</p>
     `,
@@ -1697,22 +1697,22 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     content: `
       <p>Notta and YT Summarizer get compared a lot, but they're built for different jobs. Notta is primarily a meeting-transcription tool; YT Summarizer is a YouTube summarizer. If your goal is specifically summarizing YouTube videos, here's the honest comparison.</p>
       <h2>What each one is</h2>
-      <p><strong>Notta</strong> records and transcribes audio — meetings, calls, voice notes — with AI summaries on top, across multiple languages. It's a capable transcription platform on a subscription. <strong>YT Summarizer</strong> is focused on YouTube: paste a URL, get a structured summary of key points and takeaways, pay once for a pack of summaries.</p>
+      <p><strong>Notta</strong> records and transcribes audio — meetings, calls, voice notes — with AI summaries on top, across multiple languages. It's a capable transcription platform on a subscription. <strong>YT Summarizer</strong> is focused on YouTube: paste a URL, get a structured summary of key points and takeaways, pay $29 once for lifetime access.</p>
       <h2>Side by side</h2>
       <table>
         <tr><th>Factor</th><th>Notta</th><th>YT Summarizer</th></tr>
         <tr><td>Primary job</td><td>Transcribe your meetings/audio</td><td>Summarize YouTube videos</td></tr>
         <tr><td>Output</td><td>Full transcript + summary</td><td>Structured summary + takeaways</td></tr>
-        <tr><td>Pricing model</td><td>Subscription</td><td>Pay-once packs</td></tr>
-        <tr><td>Free tier</td><td>120 min + 10 summaries/mo</td><td>a summary a day, then packs</td></tr>
-        <tr><td>Paid</td><td>Pro ~$13.99/mo</td><td>$19 / $49 one-time</td></tr>
+        <tr><td>Pricing model</td><td>Subscription</td><td>Pay once: $29 lifetime access</td></tr>
+        <tr><td>Free tier</td><td>120 min + 10 summaries/mo</td><td>a summary a day, then $29 lifetime</td></tr>
+        <tr><td>Paid</td><td>Pro ~$13.99/mo</td><td>$29 once, lifetime access</td></tr>
       </table>
       <h2>When Notta wins</h2>
       <p>If your real need is transcribing your own meetings, interviews, or recordings — especially across languages — Notta is the better tool, and YouTube summarizing is just a bonus feature. For meeting-heavy workflows, it earns its subscription. (If that's your use case, see our guide to <a href="/blog/youtube-summarizer-for-meeting-recordings">summarizing meeting recordings</a>.)</p>
       <h2>When YT Summarizer wins</h2>
-      <p>If you specifically want to summarize YouTube videos — and you'd rather have a clean summary than a full transcript — YT Summarizer is more direct and far cheaper over time. Notta's free tier caps summaries at 10/month and its paid tier is a recurring ~$13.99/mo; YT Summarizer's packs are one-time and never expire. For the YouTube job, pay-once beats a transcription subscription.</p>
+      <p>If you specifically want to summarize YouTube videos — and you'd rather have a clean summary than a full transcript — YT Summarizer is more direct and far cheaper over time. Notta's free tier caps summaries at 10/month and its paid tier is a recurring ~$13.99/mo; YT Summarizer's lifetime access is a one-time $29. For the YouTube job, pay-once beats a transcription subscription.</p>
       <h2>The bottom line</h2>
-      <p>Pick by your primary need: <strong>Notta for transcribing your own audio</strong>, <strong>YT Summarizer for summarizing YouTube</strong>. If you do both occasionally, YT Summarizer's free tier plus a one-time pack is the cheaper way to cover the YouTube side. For the transcript-vs-summary distinction, see <a href="/blog/youtube-video-to-text-transcription-summarization-2026">YouTube video to text</a>.</p>
+      <p>Pick by your primary need: <strong>Notta for transcribing your own audio</strong>, <strong>YT Summarizer for summarizing YouTube</strong>. If you do both occasionally, YT Summarizer's free tier, or its $29 lifetime access, is the cheaper way to cover the YouTube side. For the transcript-vs-summary distinction, see <a href="/blog/youtube-video-to-text-transcription-summarization-2026">YouTube video to text</a>.</p>
       <h2>Getting started</h2>
       <p><a href="${P}">Try YT Summarizer free</a> on a YouTube video (a free summary a day, no subscription) and see if a focused summarizer beats a transcription subscription for your needs.</p>
     `,
@@ -1724,19 +1724,19 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     content: `
       <p>Mindgrasp and YT Summarizer both summarize videos, but Mindgrasp is a broad study assistant on a subscription, while YT Summarizer is a focused YouTube tool you pay for once. Here's how they compare, honestly.</p>
       <h2>What each one is</h2>
-      <p><strong>Mindgrasp</strong> is an all-in-one study tool: feed it videos, PDFs, documents, or live lectures and it generates notes, summaries, flashcards, and quizzes. It's aimed at students and runs on a monthly subscription. <strong>YT Summarizer</strong> does one thing — summarize YouTube videos into structured key points and takeaways — and sells one-time credit packs instead of a subscription.</p>
+      <p><strong>Mindgrasp</strong> is an all-in-one study tool: feed it videos, PDFs, documents, or live lectures and it generates notes, summaries, flashcards, and quizzes. It's aimed at students and runs on a monthly subscription. <strong>YT Summarizer</strong> does one thing — summarize YouTube videos into structured key points and takeaways — and sells lifetime access for $29 once instead of a subscription.</p>
       <h2>Side by side</h2>
       <table>
         <tr><th>Factor</th><th>Mindgrasp</th><th>YT Summarizer</th></tr>
         <tr><td>Scope</td><td>Videos, PDFs, docs, quizzes, flashcards</td><td>YouTube summaries</td></tr>
-        <tr><td>Pricing</td><td>$5.99–$10.99/mo subscription</td><td>Pay-once packs</td></tr>
+        <tr><td>Pricing</td><td>$5.99–$10.99/mo subscription</td><td>Pay once: $29 lifetime access</td></tr>
         <tr><td>Free tier</td><td>No (4-day trial, card required)</td><td>Yes (a summary a day, no card)</td></tr>
         <tr><td>Best for</td><td>All-in-one studying</td><td>Fast YouTube summaries</td></tr>
       </table>
       <h2>When Mindgrasp wins</h2>
       <p>If you're a student who wants one tool for everything — summarizing lecture videos and PDFs, then generating flashcards and quizzes to revise — Mindgrasp's breadth is the draw, and the quizzes/flashcards are genuinely useful for exam prep. If you'll use that whole toolkit regularly, the subscription can be worth it. Our <a href="/blog/best-youtube-summarizers-for-students-2026-free-paid">best summarizers for students</a> guide covers study tools in depth.</p>
       <h2>When YT Summarizer wins</h2>
-      <p>If you mainly summarize YouTube videos and don't need the full study suite, paying $5.99–$10.99 every month is hard to justify — especially with no permanent free tier and a trial that requires a card. YT Summarizer lets you test free (no card) and then pay once: $19 for 200 summaries that never expire. For the YouTube-specific job, pay-once is the better deal.</p>
+      <p>If you mainly summarize YouTube videos and don't need the full study suite, paying $5.99–$10.99 every month is hard to justify — especially with no permanent free tier and a trial that requires a card. YT Summarizer lets you test free (no card) and then pay once: $29 for lifetime access, with up to 20 summaries a day. For the YouTube-specific job, pay-once is the better deal.</p>
       <h2>The bottom line</h2>
       <p>Choose by scope: <strong>Mindgrasp if you want an all-in-one study subscription</strong>, <strong>YT Summarizer if you want focused YouTube summaries without a recurring bill</strong>. Students who only need video summaries will find the pay-once model cheaper over a school year — see the <a href="/blog/youtube-summarizer-for-university-students">university-student workflow</a>.</p>
       <h2>Getting started</h2>
@@ -1756,7 +1756,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><th>Factor</th><th>Glarity</th><th>YT Summarizer</th></tr>
         <tr><td>Form</td><td>Browser extension (on-page)</td><td>Web app (paste a URL)</td></tr>
         <tr><td>Install</td><td>Extension + permissions</td><td>Nothing to install</td></tr>
-        <tr><td>Price</td><td>Free (optional Plus)</td><td>1 free a day, then packs</td></tr>
+        <tr><td>Price</td><td>Free (optional Plus)</td><td>1 free a day, then $29 lifetime</td></tr>
         <tr><td>Output &amp; library</td><td>On-page summary</td><td>Structured + saved library</td></tr>
       </table>
       <h2>When Glarity wins</h2>
@@ -1764,7 +1764,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>When YT Summarizer wins</h2>
       <p>If you'd rather not install a browser extension (or can't, on a managed or mobile device), prefer cleaner structured output, and want a searchable library of your summaries, the web app fits better. It works from any browser including phones, with no permissions to grant — see <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a> and our take on <a href="/blog/chrome-extension-to-summarize-youtube-videos">summarizer extensions</a>.</p>
       <h2>On price</h2>
-      <p>Glarity is free, which is a genuine advantage. YT Summarizer has a free tier (1 summary a day, no account needed) then one-time packs from $9 — no subscription, credits never expire. The trade is "free extension you install" versus "pay-once web app you don't." If extensions aren't your thing or you want polished, saved output, the small one-time cost is worth it.</p>
+      <p>Glarity is free, which is a genuine advantage. YT Summarizer has a free tier (1 summary a day, no account needed) then $29 once for lifetime access — no subscription. The trade is "free extension you install" versus "pay-once web app you don't." If extensions aren't your thing or you want polished, saved output, the small one-time cost is worth it.</p>
       <h2>Getting started</h2>
       <p>Install Glarity if you want a free on-page summary, or <a href="${P}">try YT Summarizer free</a> (a summary a day, no install) if you'd rather paste a URL and keep a library.</p>
     `,
@@ -1790,7 +1790,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>Which wins?</h2>
       <p>For a free occasional gist, Summarize.tech wins on price. For polished, frequent, in-browser summaries, Eightify is nicer — if you accept the subscription. The frustration is that neither is ideal if you want <em>both</em> polished output <em>and</em> no recurring bill.</p>
       <h2>The honest third option</h2>
-      <p>That gap is exactly where a pay-once tool fits. <a href="${P}">YT Summarizer</a> gives you Eightify-style structured summaries and a saved library, but on a one-time model — a free tier (1 summary a day, no account needed), then packs from $9 (30) to $49 (1,000) that never expire, with no subscription and no extension to install. It's more capable than Summarize.tech's bare output and cheaper over time than Eightify's monthly fee. Compare directly in <a href="/blog/youtube-summarizer-vs-summarize-tech">YT Summarizer vs Summarize.tech</a>.</p>
+      <p>That gap is exactly where a pay-once tool fits. <a href="${P}">YT Summarizer</a> gives you Eightify-style structured summaries and a saved library, but on a one-time model — a free tier (1 summary a day, no account needed), then lifetime access for $29, with no subscription and no extension to install. It's more capable than Summarize.tech's bare output and cheaper over time than Eightify's monthly fee. Compare directly in <a href="/blog/youtube-summarizer-vs-summarize-tech">YT Summarizer vs Summarize.tech</a>.</p>
       <h2>Getting started</h2>
       <p>Try Summarize.tech for free, weigh Eightify's trial, and <a href="${P}">try YT Summarizer free</a> (a free summary a day, no subscription) to see if pay-once beats both for how you actually use summaries.</p>
     `,
@@ -1803,7 +1803,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Perplexity has become one of the most popular AI tools of 2026, and it can absolutely summarize a YouTube video — paste the link, ask for a summary, and it pulls the transcript and writes one up. So is a dedicated tool like YT Summarizer still worth it? The honest answer depends on whether summarizing YouTube is an occasional task inside your broader research, or something you do often enough to want a tool built only for it. Here's the head-to-head.</p>
 
       <h2>What each one is</h2>
-      <p><strong>Perplexity</strong> is an AI answer engine — a search-and-research tool that cites its sources. Summarizing a YouTube video is one of a thousand things it can do: you give it a URL, it fetches the transcript, and it returns a summary you can then interrogate with follow-up questions. <strong>YT Summarizer</strong> does exactly one thing: paste a YouTube URL and it returns a structured summary of key points and takeaways, saved to a personal library, on a pay-once credit model.</p>
+      <p><strong>Perplexity</strong> is an AI answer engine — a search-and-research tool that cites its sources. Summarizing a YouTube video is one of a thousand things it can do: you give it a URL, it fetches the transcript, and it returns a summary you can then interrogate with follow-up questions. <strong>YT Summarizer</strong> does exactly one thing: paste a YouTube URL and it returns a structured summary of key points and takeaways, saved to a personal library, for a one-time $29.</p>
 
       <h2>Side by side</h2>
       <table>
@@ -1813,7 +1813,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><td>Output</td><td>Prose answer you refine</td><td>Structured key points + takeaways</td></tr>
         <tr><td>Follow-up Q&amp;A</td><td>Yes, excellent</td><td>Summary-focused</td></tr>
         <tr><td>Saved library</td><td>Thread history</td><td>Yes, searchable</td></tr>
-        <tr><td>Pricing</td><td>Free (limited), Pro $20/mo</td><td>1 free a day, then pay-once packs</td></tr>
+        <tr><td>Pricing</td><td>Free (limited), Pro $20/mo</td><td>1 free a day, then $29 once for lifetime</td></tr>
       </table>
 
       <h2>How they actually summarize a video</h2>
@@ -1828,12 +1828,12 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <ul>
         <li><strong>No prompt, same format every time.</strong> You never think about how to ask; the structured output is identical whether it's video one or video fifty.</li>
         <li><strong>Reliability on the YouTube-specific task.</strong> Perplexity depends on fetching a transcript, and users have reported stretches where its YouTube summarizing simply failed or returned a "can't access this video" message. A dedicated transcript pipeline is built around that one job.</li>
-        <li><strong>No subscription and no daily caps.</strong> Perplexity's free tier limits your stronger-model queries per day; YT Summarizer's free tier is 1 summary a day (no account needed), then one-time packs with no recurring bill and no daily throttle.</li>
+        <li><strong>No subscription, and a daily limit stated up front.</strong> Perplexity's free tier limits your stronger-model queries per day; YT Summarizer's free tier is 1 summary a day (no account needed), then $29 once for lifetime access, with no recurring bill and up to 20 summaries a day.</li>
       </ul>
       <p>One thing both share: AI summaries can misstate names, numbers, and technical terms when the transcript is messy. Whichever you use, verify the specifics — we measured exactly where that slips in our <a href="/blog/youtube-summarizer-accuracy-test-2026">summarizer accuracy test</a>.</p>
 
       <h2>On price</h2>
-      <p>This is the starkest contrast. Perplexity Pro is $20 a month — roughly $240 a year — and that buys the whole research engine, not just YouTube summaries. YT Summarizer is pay-once: a free tier (1 summary a day, no account needed), then packs at $9 (30 summaries), $19 (200, the popular pick) or $49 (1,000). Credits never expire, there's no subscription, and there's a 30-day money-back guarantee. If you want a do-everything AI assistant, $20/mo for Perplexity is reasonable value. If you specifically want YouTube summaries without a recurring bill, a one-time $19 pack is hard to beat — see our full <a href="/blog/ytsummarizer-pricing-is-it-worth-it">pricing breakdown</a>.</p>
+      <p>This is the starkest contrast. Perplexity Pro is $20 a month — roughly $240 a year — and that buys the whole research engine, not just YouTube summaries. YT Summarizer is pay-once: a free tier (1 summary a day, no account needed), then $29 once for lifetime access, with up to 20 summaries a day. There's no subscription, and there's a 30-day money-back guarantee. If you want a do-everything AI assistant, $20/mo for Perplexity is reasonable value. If you specifically want YouTube summaries without a recurring bill, a one-time $29 is hard to beat — see our full <a href="/blog/ytsummarizer-pricing-is-it-worth-it">pricing breakdown</a>.</p>
 
       <h2>The bottom line</h2>
       <p>Choose by how central summarizing is to what you're doing. <strong>Perplexity</strong> if you want one subscription that researches, fact-checks, and answers across the whole web, with video summaries as a bonus. <strong>YT Summarizer</strong> if you summarize YouTube often and want consistent structured output and a saved library without paying monthly. Plenty of people use both — Perplexity for deep research when a claim really matters, and a dedicated tool for the daily summarizing.</p>
@@ -1861,7 +1861,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><td>Account to try</td><td>Install / sign-up</td><td>None to try</td></tr>
         <tr><td>Models</td><td>Multiple (GPT, Claude, Gemini, Grok)</td><td>Built-in, tuned for video summaries</td></tr>
         <tr><td>Output</td><td>Key points + timestamps + follow-up chat</td><td>Structured key points + takeaways + saved library</td></tr>
-        <tr><td>Pricing model</td><td>Subscription; free tier with daily credit limits</td><td>Pay-once packs; 1 free summary a day, credits never expire</td></tr>
+        <tr><td>Pricing model</td><td>Subscription; free tier with daily credit limits</td><td>Pay once: $29 lifetime; 1 free summary a day</td></tr>
         <tr><td>Best for</td><td>One AI assistant for everything</td><td>Summarizing YouTube often</td></tr>
       </table>
 
@@ -1869,11 +1869,11 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Give Sider real credit. If you want a single AI assistant that follows you across every website — not just YouTube — it's hard to beat. The same sidebar that summarizes a video will also summarize the article you read next, draft a reply, translate a page, or answer a quick question, all without leaving the tab. The multi-model access is a real advantage: you can compare how GPT and Claude summarize the same talk, or switch models when one struggles with a messy transcript. And because it lives on the YouTube page itself, the summarize-then-chat loop is fast and contextual — you never copy a URL anywhere. For heavy AI users who already pay for the sidebar, the YouTube summary is effectively free.</p>
 
       <h2>Where YT Summarizer wins</h2>
-      <p>YT Summarizer does one thing, and that focus is the advantage. There's nothing to install — paste a YouTube URL into the web app in any browser, including a phone or a locked-down work laptop where extensions are blocked, and you get a structured summary in about a minute, with no account required to try it. If installing an extension is a non-starter for you, see <a href="/blog/summarize-youtube-video-without-extension">summarizing YouTube without an extension</a> and our <a href="/blog/youtube-summarizer-vs-glarity">web app vs browser extension comparison</a>. Every summary lands in the same clean format (an overview, key points and takeaways), and everything you run is saved to a searchable library — so the two-hour podcast you summarized last month (a Lex Fridman or Huberman Lab episode, say) is still there when you need it. There are also no daily credit caps to bump into halfway through a research session.</p>
+      <p>YT Summarizer does one thing, and that focus is the advantage. There's nothing to install — paste a YouTube URL into the web app in any browser, including a phone or a locked-down work laptop where extensions are blocked, and you get a structured summary in about a minute, with no account required to try it. If installing an extension is a non-starter for you, see <a href="/blog/summarize-youtube-video-without-extension">summarizing YouTube without an extension</a> and our <a href="/blog/youtube-summarizer-vs-glarity">web app vs browser extension comparison</a>. Every summary lands in the same clean format (an overview, key points and takeaways), and everything you run is saved to a searchable library — so the two-hour podcast you summarized last month (a Lex Fridman or Huberman Lab episode, say) is still there when you need it. The paid plan's limit is 20 summaries a day, stated up front, which is more than most research sessions need.</p>
 
       <h2>On price: subscription vs pay-once</h2>
       <p>This is the cleanest dividing line between the two. Sider is a subscription: a free tier with a daily credit allowance, then recurring monthly or annual plans for heavier use and the advanced models. That's fair value if you lean on the whole assistant every day. But if you mostly want YouTube summaries, you're renting an entire AI suite to get them, and the meter resets every month whether you used it or not.</p>
-      <p>YT Summarizer is <strong>pay-once</strong>. The free tier gives you a summary a day, no account needed — and after that you buy a credit pack — 200 for $19 (the popular pick), or 1,000 for $49 — and the credits never expire. One credit summarizes one video of any length, there's no subscription, and there's a 30-day money-back guarantee. Summarize a few videos a week and a single $19 pack can last most of a year; on a subscription you'd have paid every month in between. If avoiding recurring fees is the whole point for you, here's <a href="/blog/youtube-summarizer-no-subscription-no-weekly-limits">why no-subscription, no-weekly-limit summarizing matters</a>.</p>
+      <p>YT Summarizer is <strong>pay-once</strong>. The free tier gives you a summary a day, no account needed — and after that, lifetime access is $29 once, with up to 20 summaries a day. Every video of any length counts as one summary, there's no subscription, and there's a 30-day money-back guarantee. Summarize a few videos a week and $29 covers you for good; on a subscription you'd have paid every month. If avoiding recurring fees is the whole point for you, here's <a href="/blog/youtube-summarizer-no-subscription-no-weekly-limits">why no-subscription, no-weekly-limit summarizing matters</a>.</p>
 
       <h2>Which should you choose?</h2>
       <p>Choose by how central video summarizing is to your day. Pick <strong>Sider</strong> if you want one AI assistant living in your browser for everything — research, writing, translation — with YouTube summaries as a bonus, and you're comfortable on a subscription. Pick <strong>YT Summarizer</strong> if you summarize YouTube often, want consistent structured output and a saved library, can't or won't install an extension, and prefer to pay once rather than monthly. Plenty of people use both: a general sidebar for everyday browsing, and a dedicated tool for the video summarizing they do in volume. For the wider field, our <a href="/blog/best-ai-youtube-summarizers-2026-8-tools-compared">comparison of the best YouTube summarizers in 2026</a> puts both in context.</p>
@@ -1958,7 +1958,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer (paste URL)</strong></td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>~1 min</strong></td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>Yes, full transcript</strong></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>free every day, then from $9 once</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>free every day, then $29 once for lifetime</strong></td>
           </tr>
         </tbody>
       </table>
@@ -1968,7 +1968,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>For everything else — study sessions, research sprints, working through a backlog — the copy-paste tax adds up fast. We counted the real cost in <a href="/blog/copying-youtube-transcript-to-chatgpt-wastes-time">why copying transcripts to ChatGPT wastes more time than you think</a>.</p>
 
       <h2>The bottom line</h2>
-      <p>ChatGPT summarizes YouTube videos well <em>once you hand it a clean transcript</em> — that's the part that costs you time. YT Summarizer is a YouTube summarizer with one-time pricing: paste the URL, get a structured summary with key points in about a minute, a free summary every day, then credit packs from $9 that never expire — no subscription. <a href="${P}">Try it on the next video you were going to send to ChatGPT</a> and compare the two outputs yourself.</p>
+      <p>ChatGPT summarizes YouTube videos well <em>once you hand it a clean transcript</em> — that's the part that costs you time. YT Summarizer is a YouTube summarizer with one-time pricing: paste the URL, get a structured summary with key points in about a minute, a free summary every day, then lifetime access for $29 — no subscription. <a href="${P}">Try it on the next video you were going to send to ChatGPT</a> and compare the two outputs yourself.</p>
 
       <p>See also: <a href="/blog/best-free-youtube-summarizers-no-subscription-2026">best free YouTube summarizers without a subscription</a>, <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers cost in 2026</a>, and <a href="/blog/youtube-transcript-tools-that-still-work-in-2026">transcript tools that still work in 2026</a>.</p>
     `,
@@ -1989,7 +1989,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p><strong>Use it when:</strong> you want the raw text — to read, search, quote, translate, or paste into ChatGPT or Claude with your own prompt. (That workflow is covered step-by-step in <a href="/blog/can-chatgpt-summarize-youtube-videos">can ChatGPT summarize YouTube videos</a>.)</p>
 
       <h2>Method 3: A summarizer that handles the transcript for you</h2>
-      <p>If the transcript is just a means to an end — you actually want the key points — skip the copy-paste entirely. <a href="${P}">YT Summarizer</a> takes the video URL and returns a structured summary: overview, key points, and takeaways. Like YT Transcript, it's web-based and kept working through the 2025–2026 changes. One summary a day is free, no account needed; after that, credit packs start at $9 one-time with no subscription, and credits never expire.</p>
+      <p>If the transcript is just a means to an end — you actually want the key points — skip the copy-paste entirely. <a href="${P}">YT Summarizer</a> takes the video URL and returns a structured summary: overview, key points, and takeaways. Like YT Transcript, it's web-based and kept working through the 2025–2026 changes. One summary a day is free, no account needed; after that, lifetime access is $29 one-time with no subscription.</p>
       <p><strong>Use it when:</strong> you're triaging long videos, studying, or working through a backlog and want the insights rather than the raw text.</p>
 
       <h2>What changed with YouTube transcripts in 2025–2026</h2>
@@ -2031,7 +2031,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">The key points, without reading anything</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><a href="${P}">YT Summarizer</a></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">free every day, then from $9 once</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">free every day, then $29 once for lifetime</td>
           </tr>
         </tbody>
       </table>
@@ -2047,7 +2047,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     metaDescription: 'We tested 8 AI YouTube summarizers on the same videos in 2026 — Eightify, NoteGPT, Glarity, NotebookLM and more. Accuracy, long-video handling, and what each really costs per year.',
     date: '2026-07-22',
     content: `
-      <p><strong>Short version:</strong> <a href="${P}">YT Summarizer</a> gives the best value if you summarize YouTube regularly — one-time credits from $9 that never expire, no subscription. <strong>NotebookLM</strong> is the best genuinely free option for research. <strong>Summarize.tech</strong> is the fastest zero-setup free tool. Everything else is a monthly subscription, and most of them meter you anyway.</p>
+      <p><strong>Short version:</strong> <a href="${P}">YT Summarizer</a> gives the best value if you summarize YouTube regularly — $29 once for lifetime access, no subscription. <strong>NotebookLM</strong> is the best genuinely free option for research. <strong>Summarize.tech</strong> is the fastest zero-setup free tool. Everything else is a monthly subscription, and most of them meter you anyway.</p>
 
       <p>We ran the same set of YouTube videos — a 12-minute tutorial, a 48-minute lecture, and a 2h 10m podcast — through eight AI YouTube summarizers in 2026 and compared output quality, long-video handling, and what each actually costs over a year.</p>
 
@@ -2065,8 +2065,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tbody>
           <tr style="background: #fff8f9;">
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time credits</strong></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$19–$49 once</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time lifetime access</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once</strong></td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Yes</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Regular YouTube use, no subscription</td>
           </tr>
@@ -2135,14 +2135,14 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The pricing model is the real decision</h2>
       <p>Most tools here charge $5–15/month, which is $60–180/year whether you summarize three videos or three hundred. That works if you use the tool every month. It doesn't if your usage is bursty — exam season, a research sprint, then quiet months.</p>
-      <p>One-time credits invert that: YT Summarizer's $19 pack is 200 summaries at under 10¢ each, and unused credits never expire. Full breakdown in <a href="/blog/how-much-do-youtube-summarizers-cost-2026">how much YouTube summarizers cost in 2026</a>.</p>
+      <p>A one-time price inverts that: YT Summarizer's lifetime access is $29 once, with up to 20 summaries a day, and nothing renews. Full breakdown in <a href="/blog/how-much-do-youtube-summarizers-cost-2026">how much YouTube summarizers cost in 2026</a>.</p>
 
       <h2>Best AI summariser tools 2026: the short answer</h2>
       <p>Whether you spell it summariser or summarizer, the shortlist is the same. For YouTube specifically, the decision comes down to three tools: a pay-once option if you summarise regularly and dislike subscriptions, a genuinely free option if you only need the occasional rough overview, and a general AI assistant if you want full control over the output format and don't mind the manual transcript step. Everything else in the table below is a variation on those three shapes.</p>
 
       <h2>Which should you pick?</h2>
       <ul>
-        <li><strong>You summarize YouTube weekly and hate subscriptions</strong> → <a href="${P}">YT Summarizer</a> (free every day, then from $9 once)</li>
+        <li><strong>You summarize YouTube weekly and hate subscriptions</strong> → <a href="${P}">YT Summarizer</a> (free every day, then $29 once for lifetime)</li>
         <li><strong>You need free and you're doing research</strong> → NotebookLM</li>
         <li><strong>You want a gist in 15 seconds with no account</strong> → Summarize.tech</li>
         <li><strong>You need PDFs and slides in the same tool</strong> → NoteGPT (watch the quotas — see <a href="/blog/best-notegpt-alternative-2026">NoteGPT alternatives</a>)</li>
@@ -2154,7 +2154,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
   'best-notegpt-alternative-2026': {
     title: 'Best NoteGPT Alternative in 2026 (No Hidden Quotas, No Subscription)',
-    metaDescription: "NoteGPT's 'unlimited' plans have quota limits that frustrate paying users. Here are the best NoteGPT alternatives for YouTube summaries in 2026 — including a pay-once option with credits that never expire.",
+    metaDescription: "NoteGPT's 'unlimited' plans have quota limits that frustrate paying users. Here are the best NoteGPT alternatives for YouTube summaries in 2026 — including a $29 pay-once option with its limit stated up front.",
     date: '2026-07-03',
     content: `
       <p>NoteGPT is one of the most popular AI summarizers around — it handles YouTube videos, PDFs, and slides, and its free tier is a common starting point. But search for a NoteGPT alternative and you'll find the same complaint repeated across review sites: users who paid for an "unlimited" plan and then hit a quota anyway. If a paid plan can still tell you "insufficient quota," the word unlimited is doing a lot of work.</p>
@@ -2167,8 +2167,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <li><strong>Breadth over depth:</strong> NoteGPT covers many content types; users who only summarize YouTube pay for features they never open</li>
       </ul>
 
-      <h2>1. YT Summarizer — best for YouTube, pay once, no quota games</h2>
-      <p><a href="${P}">YT Summarizer</a> is a YouTube summarizer with one-time pricing: credits from $9 that never expire, no subscription. The model is deliberately simple — 1 credit = 1 video summary, of any length. You get free daily summaries to test it, then packs: 200 for $19, or 1,000 for $49. There is no monthly reset, no "fair use" asterisk, and no renewal. If you buy 200 credits, you have 200 summaries, this month or next year.</p>
+      <h2>1. YT Summarizer — best for YouTube, pay once, limit stated up front</h2>
+      <p><a href="${P}">YT Summarizer</a> is a YouTube summarizer you pay for once: $29 for lifetime access, no subscription. The model is deliberately simple — up to 20 summaries a day, with each video counted as one summary whatever its length. You get a free summary every day to test it first. The limit is printed next to the price rather than buried in the terms, it resets every day, and nothing renews.</p>
       <p>Output is structured — overview, key points, takeaways — with a personal library of everything you've summarized. It's web-based (no extension), so it works on any browser, on managed work laptops, and on your phone. There's a 30-day money-back guarantee. The tradeoff: it only does YouTube. If you need PDF and slide summarization in the same tool, it isn't trying to be that.</p>
 
       <h2>2. NotebookLM — best free option for deep research</h2>
@@ -2196,8 +2196,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tbody>
           <tr style="background: #fff8f9;">
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time packs ($19/$49)</strong></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>Credits never expire, no reset</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once, lifetime access</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>20 a day, stated up front</strong></td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">YouTube-focused users done with subscriptions</td>
           </tr>
           <tr>
@@ -2234,7 +2234,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <h2>The bottom line</h2>
-      <p>If the thing pushing you off NoteGPT is paying monthly for "unlimited" that isn't, switching to another subscription just relocates the problem. A pay-once model removes it: with <a href="${P}">YT Summarizer</a>, $19 buys 200 summaries that are yours until you use them — no renewal, no quota, no counting. Try the free daily summaries first and see if the output fits how you take notes. For the full pricing landscape, see <a href="/blog/how-much-do-youtube-summarizers-cost-2026">how much YouTube summarizers cost in 2026</a>.</p>
+      <p>If the thing pushing you off NoteGPT is paying monthly for "unlimited" that isn't, switching to another subscription just relocates the problem. A pay-once model with an honest limit removes it: with <a href="${P}">YT Summarizer</a>, $29 buys lifetime access to up to 20 summaries a day — no renewal, and the limit is on the pricing page rather than in the fine print. Try the free daily summaries first and see if the output fits how you take notes. For the full pricing landscape, see <a href="/blog/how-much-do-youtube-summarizers-cost-2026">how much YouTube summarizers cost in 2026</a>.</p>
     `,
   },
   // ---- CTR tuning for posts already ranking on page 1 (title/meta only, no content change) ----
@@ -2247,11 +2247,11 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     metaDescription: 'AI summaries are 10x faster; handwritten notes win on recall. What the research says, when each one wins, and the hybrid workflow that gets you both.',
   },
   'how-much-do-youtube-summarizers-cost-2026': {
-    title: 'How Much Do YouTube Summarizers Cost in 2026? Free to $49, Compared',
+    title: 'How Much Do YouTube Summarizers Cost in 2026? 8 Tools Compared',
     metaDescription: 'Real prices for 8 YouTube summarizers: Eightify, NoteGPT, Mindgrasp, Notta, Glarity, Summarize.tech and more. Yearly cost, free tiers, and cost per summary.',
     date: '2026-07-03',
     content: `
-      <p>Most AI YouTube summarizers charge a monthly subscription between $5 and $15, which works out to $60–$180 per year whether you summarize three videos or three hundred. A few are free with limits, and at least one — YT Summarizer — uses one-time credit packs from $9 that never expire, with no subscription. Here's the full pricing picture for 2026, so you can do the math for your own usage before picking a tool.</p>
+      <p>Most AI YouTube summarizers charge a monthly subscription between $5 and $15, which works out to $60–$180 per year whether you summarize three videos or three hundred. A few are free with limits, and at least one — YT Summarizer — sells lifetime access for $29 once, with no subscription. Here's the full pricing picture for 2026, so you can do the math for your own usage before picking a tool.</p>
 
       <h2>YouTube summarizer pricing at a glance (2026)</h2>
       <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
@@ -2267,8 +2267,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr style="background: #fff8f9;">
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">1 a day, no account</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time:</strong> $9 (30), $19 (200), $49 (1,000)</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$9–$49 total, once</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time:</strong> $29 lifetime, up to 20 a day</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 total, once</strong></td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Eightify</td>
@@ -2323,14 +2323,14 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h3>2. Subscriptions (Eightify, NoteGPT, Mindgrasp, Notta, Sider)</h3>
       <p>The subscription math only works if you use the tool <em>every month</em>. $9/month sounds small; $108/year is what it is. And most subscriptions still meter you — weekly caps on free tiers, quotas on "unlimited" plans. You're paying for access, not for summaries.</p>
 
-      <h3>3. One-time credits (YT Summarizer)</h3>
-      <p>YT Summarizer is a YouTube summarizer with one-time pricing — credits from $9 that never expire, no subscription. 1 credit = 1 video of any length. The $19 pack (200 summaries) costs less than three months of a typical subscription and, at even 4 videos a week, lasts about a year. If your usage is bursty — exam season, a research sprint, then quiet months — credits that don't expire fit the way you actually work. Full breakdown: <a href="/blog/ytsummarizer-pricing-is-it-worth-it">YT Summarizer pricing: is it worth it?</a></p>
+      <h3>3. One-time lifetime access (YT Summarizer)</h3>
+      <p>YT Summarizer sells lifetime access for $29, paid once, with no subscription: up to 20 summaries a day, forever, and every video counts as one summary whatever its length. That's about what two or three months of a typical subscription costs, and every month after that costs nothing. If your usage is bursty — exam season, a research sprint, then quiet months — a one-time price fits the way you actually work, because the quiet months are free. Full breakdown: <a href="/blog/ytsummarizer-pricing-is-it-worth-it">YT Summarizer pricing: is it worth it?</a></p>
 
       <h2>The real question: cost per summary</h2>
-      <p>A $9/month subscription used for 10 videos a month costs 90¢ per summary. The same subscription during a slow month where you summarize twice costs $4.50 per summary. One-time credits are fixed: the $19 pack is 9.5¢ per summary, whenever you use them. That's the arithmetic driving the shift away from subscriptions in this category — the meter model punishes exactly the irregular usage patterns that real learning has.</p>
+      <p>A $9/month subscription used for 10 videos a month costs 90¢ per summary. The same subscription during a slow month where you summarize twice costs $4.50 per summary. A one-time price works the other way: the longer you use it, the less each summary costs. $29 spread over a year of 10 videos a month is about 24¢ a summary, and it keeps falling every month after that. That's the arithmetic driving the shift away from subscriptions in this category — the meter model punishes exactly the irregular usage patterns that real learning has.</p>
 
       <h2>Bottom line</h2>
-      <p>For occasional gists, use a free tool. For a full workspace you'll use daily across meetings and documents, a subscription can earn its fee. For YouTube summarization specifically, one-time credits are the cheapest option over any horizon longer than two months. <a href="${P}">Try YT Summarizer free (a summary a day)</a> and check the output quality before spending anything — and if you're comparing against a specific tool, see our head-to-heads with <a href="/blog/eightify-vs-ytsummarizer-which-youtube-summarizer-is-worth-it">Eightify</a>, <a href="/blog/notegpt-vs-ytsummarizer-honest-comparison-2026">NoteGPT</a>, and <a href="/blog/youtube-summarizer-vs-summarize-tech">Summarize.tech</a>.</p>
+      <p>For occasional gists, use a free tool. For a full workspace you'll use daily across meetings and documents, a subscription can earn its fee. For YouTube summarization specifically, a one-time price is the cheapest option over any horizon longer than about three months. <a href="${P}">Try YT Summarizer free (a summary a day)</a> and check the output quality before spending anything — and if you're comparing against a specific tool, see our head-to-heads with <a href="/blog/eightify-vs-ytsummarizer-which-youtube-summarizer-is-worth-it">Eightify</a>, <a href="/blog/notegpt-vs-ytsummarizer-honest-comparison-2026">NoteGPT</a>, and <a href="/blog/youtube-summarizer-vs-summarize-tech">Summarize.tech</a>.</p>
     `,
   },
   'youtube-summarizer-vs-copilot': {
@@ -2348,8 +2348,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <table>
         <tr><th>Factor</th><th>Microsoft Copilot</th><th>YT Summarizer</th></tr>
         <tr><td>Where it runs</td><td>Edge browser only (desktop + Edge mobile)</td><td>Any browser, any device</td></tr>
-        <tr><td>Cost to summarize</td><td>Free with a Microsoft account</td><td>1 free a day, then one-time packs from $9</td></tr>
-        <tr><td>Pricing model</td><td>Free, with a Copilot Pro upsell</td><td>Pay-once credits, no subscription</td></tr>
+        <tr><td>Cost to summarize</td><td>Free with a Microsoft account</td><td>1 free a day, then $29 once for lifetime access</td></tr>
+        <tr><td>Pricing model</td><td>Free, with a Copilot Pro upsell</td><td>$29 once for lifetime access, no subscription</td></tr>
         <tr><td>Needs captions</td><td>Yes — fails or degrades without them</td><td>Built around the transcript pipeline</td></tr>
         <tr><td>Output</td><td>Conversational summary in the sidebar</td><td>Structured key points + takeaways</td></tr>
         <tr><td>Saved history</td><td>No dedicated library</td><td>Searchable library of every summary</td></tr>
@@ -2372,7 +2372,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>This is the limitation most "Copilot summarizes YouTube" articles gloss over. Because Copilot works off the caption track, its accuracy is tied to caption quality. Independent testing in 2026 put Copilot above 90% on subtitled videos but at just 60–75% on the details for videos without a clean transcript. That is the difference between a summary you can trust and one that quietly invents a statistic. No summarizer is immune to this — we cover it in depth in our <a href="/blog/youtube-summarizer-accuracy-test-2026">YouTube summarizer accuracy test</a> — but a tool built solely around the transcript pipeline has more room to handle auto-generated or missing captions gracefully than a general assistant bolted onto a browser.</p>
 
       <h2>Pricing, honestly</h2>
-      <p>On raw price, Copilot wins: it is free. But "free" assumes you live in Edge and only summarize occasionally. YT Summarizer is not a subscription either — it uses pay-once credit packs that never expire. The free tier gives you a summary a day, no account needed, to test output quality. After that, the recommended Pro pack is $19 for 200, and the Power pack is $49 for 1,000. One credit summarizes one video of any length, credits never expire, and there is a 30-day money-back guarantee — so a burst of exam-season or research use doesn't reset every month the way a subscription meter does. For the full landscape, our <a href="/blog/how-much-do-youtube-summarizers-cost-2026">cost comparison of eight tools</a> lays out subscription versus one-time math.</p>
+      <p>On raw price, Copilot wins: it is free. But "free" assumes you live in Edge and only summarize occasionally. YT Summarizer is not a subscription either — you pay once. The free tier gives you a summary a day, no account needed, to test output quality. After that, lifetime access is $29 once, with up to 20 summaries a day. Every video of any length counts as one summary, and there is a 30-day money-back guarantee — so a burst of exam-season or research use costs nothing extra, unlike a subscription meter. For the full landscape, our <a href="/blog/how-much-do-youtube-summarizers-cost-2026">cost comparison of eight tools</a> lays out subscription versus one-time math.</p>
 
       <h2>Which should you use?</h2>
       <p>Use Microsoft Copilot if you already work in Edge, summarize videos only now and then, and mostly watch English content with captions — free and built in is the right call there. Choose YT Summarizer if you use any other browser, want structured summaries you can save and search, or simply don't want your summarizing habit tied to one browser and one company's account. <a href="${P}">Try YT Summarizer free</a> on your next video — a free summary a day, no login, no subscription — and compare the output against Copilot's before you decide.</p>
@@ -2409,7 +2409,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><td>Shorts</td><td>Not supported</td><td>Supported</td></tr>
         <tr><td>Output</td><td>Conversational answers in the page</td><td>Structured key points + takeaways</td></tr>
         <tr><td>Saved library</td><td>No</td><td>Yes, searchable</td></tr>
-        <tr><td>Cost</td><td>Free where eligible; Premium is $15.99/mo in the U.S.</td><td>1 free a day, then one-time packs from $9</td></tr>
+        <tr><td>Cost</td><td>Free where eligible; Premium is $15.99/mo in the U.S.</td><td>1 free a day, then $29 once for lifetime access</td></tr>
       </table>
 
       <h2>Where YouTube's built-in AI genuinely wins</h2>
@@ -2447,7 +2447,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <p>YouTube Premium rose to $15.99/month for an individual U.S. plan in 2026, up from $13.99, with Family at $26.99 and Student at $8.99. That is roughly $192 a year — but it would be dishonest to call that the price of summarization. You are buying ad-free viewing, background play, downloads, and YouTube Music. The AI features are a bonus, and as of July 6 the main one no longer requires Premium at all.</p>
 
-      <p>YT Summarizer is priced the other way around: free daily summaries, then pay-once packs — $19 for 200, $49 for 1,000. Credits never expire, there is no subscription, and one credit covers a video of any length. There is a 30-day money-back guarantee. We break the models down further in <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
+      <p>YT Summarizer is priced the other way around: free daily summaries, then $29 once for lifetime access. There is no subscription, and every video of any length counts as one summary. There is a 30-day money-back guarantee. We break the models down further in <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
 
       <h2>Which should you use?</h2>
 
@@ -2461,7 +2461,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   'youtube-summarizer-vs-recall': {
     title: "YT Summarizer vs Recall: Fast Video Summaries or a Lifelong Knowledge Base? (2026)",
     date: '2026-08-10',
-    metaDescription: "Recall turns YouTube videos into a connected, quiz-able knowledge base for $10 a month. YT Summarizer gets you the key points in one paste for a one-time $19. An honest 2026 comparison.",
+    metaDescription: "Recall turns YouTube videos into a connected, quiz-able knowledge base for $10 a month. YT Summarizer gets you the key points in one paste for a one-time $29. An honest 2026 comparison.",
     content: `
       <p>Recall and YT Summarizer both take a YouTube video and give you back text you can actually use. But they answer different questions. Recall answers <em>"how do I remember everything I watch?"</em> YT Summarizer answers <em>"what does this video say, right now?"</em> Picking the wrong one wastes either money or time, so here is the honest breakdown after using both.</p>
 
@@ -2479,7 +2479,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><td>Spaced repetition quizzes</td><td>Yes (paid plan)</td><td>No</td></tr>
         <tr><td>Chat across your library</td><td>Yes (paid plan)</td><td>No</td></tr>
         <tr><td>Free tier</td><td>10 AI summaries per month, unlimited saves and notes</td><td>1 summary a day, no account needed</td></tr>
-        <tr><td>Paid pricing</td><td>Plus $10/month billed yearly; Max $38/month billed yearly</td><td>One-time packs: $19 / $49, credits never expire</td></tr>
+        <tr><td>Paid pricing</td><td>Plus $10/month billed yearly; Max $38/month billed yearly</td><td>$29 once for lifetime access, up to 20 a day</td></tr>
         <tr><td>What happens if you stop paying</td><td>Content stays, back to 10 summaries a month</td><td>Nothing — you already own your credits</td></tr>
       </table>
       <p>Both offer a 30-day money-back guarantee, and Recall also offers a 20 percent student discount if you email from a student address. Prices verified from Recall's pricing page in August 2026 — check it before you buy, since this category moves fast.</p>
@@ -2497,7 +2497,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>The case for YT Summarizer is friction and pricing model, not features.</p>
       <p><strong>Time-to-answer.</strong> Most YouTube watching is not a learning project. It is a 90-minute podcast a friend sent, a conference talk you half-need, a review of a product you are about to buy. For those, the correct workflow is paste, skim, close tab — not save, tag, connect, review. Building a knowledge graph out of content you will never revisit is overhead disguised as productivity. We wrote about that trap in <a href="/blog/build-youtube-knowledge-base-video-notes-system">building a YouTube knowledge base</a>: a system you have to feed is only worth it if you actually query it.</p>
       <p><strong>No install, no account to try.</strong> Recall's best experience runs through its browser extension or mobile app. If you are on a work laptop with managed extensions, a Chromebook you do not control, or you just do not want another login, that is a hard stop. YT Summarizer runs in any browser — see <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a> for why this matters more than it sounds.</p>
-      <p><strong>Pay-once instead of another subscription.</strong> Recall Plus is $120 a year, billed yearly. YT Summarizer is a one-time purchase: 200 summaries for $19 (the popular pick), or 1,000 for $49. Credits never expire, there is no subscription, and one credit summarizes a video of any length — a 12-minute explainer and a 3-hour Lex Fridman interview cost the same. If you summarize a few videos a week, the $19 pack is roughly two years of use for less than two months of Plus. We compare the models properly in <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
+      <p><strong>Pay-once instead of another subscription.</strong> Recall Plus is $120 a year, billed yearly. YT Summarizer is a one-time purchase: $29 for lifetime access, with up to 20 summaries a day. There is no subscription, and every video of any length counts as one summary — a 12-minute explainer and a 3-hour Lex Fridman interview count the same. If you summarize a few videos a week, $29 buys lifetime use for less than three months of Plus. We compare the models properly in <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
 
       <h2>The honest recommendation</h2>
       <p>Match the tool to the shape of your watching. If you are a student, researcher, or serious self-learner accumulating a body of knowledge across formats, Recall's $10/month buys something a summarizer cannot: retention and connection. If you are a professional who needs to extract signal from videos quickly and move on, a subscription for that is overkill — you want the lowest-friction path from URL to key points.</p>
@@ -2522,8 +2522,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><th>Factor</th><th>ChatGPT Atlas</th><th>Perplexity Comet</th><th>YT Summarizer</th></tr>
         <tr><td>Platforms</td><td>macOS only</td><td>Windows, Mac, iOS, Android</td><td>Any browser, any OS</td></tr>
         <tr><td>Must change default browser</td><td>Yes</td><td>Yes</td><td>No</td></tr>
-        <tr><td>Price to summarize</td><td>Freemium; agent mode needs Plus or Pro</td><td>Free; optional $5/mo add-on</td><td>free daily, then $9 / $19 / $49 one-time</td></tr>
-        <tr><td>Billing model</td><td>Subscription</td><td>Subscription for upper tiers</td><td>Pay once, credits never expire</td></tr>
+        <tr><td>Price to summarize</td><td>Freemium; agent mode needs Plus or Pro</td><td>Free; optional $5/mo add-on</td><td>free daily, then $29 one-time for lifetime</td></tr>
+        <tr><td>Billing model</td><td>Subscription</td><td>Subscription for upper tiers</td><td>Pay once: $29 for lifetime access</td></tr>
         <tr><td>Account required</td><td>Yes</td><td>Yes</td><td>None to try</td></tr>
         <tr><td>Summaries saved and searchable</td><td>In chat history</td><td>In chat history</td><td>Yes, a dedicated library</td></tr>
         <tr><td>Works on a locked-down work laptop</td><td>No</td><td>No</td><td>Yes</td></tr>
@@ -2542,7 +2542,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p><strong>Work machines.</strong> Most corporate laptops will not let you install a new browser. Atlas and Comet are simply unavailable to a large share of professionals during the hours they actually need summaries. A web app has no such problem.</p>
       <p><strong>Summaries you can find again.</strong> An AI browser summary lives in a chat thread. Three weeks later, finding the one about the pricing webinar means scrolling conversation history. A dedicated tool keeps a searchable library, which is the difference between summarizing and building something. We cover that distinction in <a href="/blog/build-youtube-knowledge-base-video-notes-system">building a YouTube knowledge base</a>.</p>
       <p><strong>Privacy surface.</strong> AI browsers see everything you browse, not just the video you asked about. Atlas's browser memories feature drew scrutiny in late 2025 over both data retention and prompt-injection risk, where a malicious page could try to plant instructions the assistant later acts on. A tool that only ever receives a YouTube URL has a dramatically smaller surface. If this matters to you, read <a href="/blog/youtube-summarizer-privacy-and-security">summarizer privacy and security</a>.</p>
-      <p><strong>Cost shape.</strong> Comet is free, so on price it wins outright for casual use. Against the subscription tiers, though, the comparison is different: <a href="${P}">YT Summarizer</a> is free daily summaries, then one-time packs — 200 for $19, or 1,000 for $49. Credits never expire, there is no subscription, and one credit covers a video of any length, so a 10-minute explainer and a 3-hour podcast cost the same. Our <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">pricing model breakdown</a> compares the maths properly.</p>
+      <p><strong>Cost shape.</strong> Comet is free, so on price it wins outright for casual use. Against the subscription tiers, though, the comparison is different: <a href="${P}">YT Summarizer</a> is free daily summaries, then $29 once for lifetime access. There is no subscription, and every video of any length counts as one summary, so a 10-minute explainer and a 3-hour podcast count the same. Our <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">pricing model breakdown</a> compares the maths properly.</p>
 
       <h2>The verdict: who should pick what</h2>
       <p><strong>Pick Comet</strong> if you are willing to change your default browser, you want AI summarization across all your reading rather than just videos, and free matters most. It is the strongest free option in this comparison.</p>
@@ -2555,7 +2555,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p><strong>Is Perplexity Comet free in 2026?</strong> Yes. Comet went free worldwide on October 2, 2025 after launching in July 2025 as a $200-per-month Max perk. There is an optional Comet Plus add-on at $5 a month, and Perplexity Pro and Max remain $20 and $200 a month.</p>
       <p><strong>Do I still need a YouTube summarizer if I use an AI browser?</strong> If you summarize videos occasionally and are happy switching browsers, probably not. You still need one if you work on a locked-down machine that will not allow a new browser install, summarize on a phone, or want summaries kept in a searchable library rather than buried in chat history.</p>
       <p><strong>Are AI browsers safe for summarizing videos?</strong> They carry a broader privacy surface than a single-purpose tool because they observe your whole browsing session. Atlas's memory features attracted security scrutiny in late 2025, including reported prompt-injection risks where a malicious page attempts to plant instructions the assistant later follows.</p>
-      <p><strong>What is the cheapest way to summarize YouTube videos in 2026?</strong> Comet is free and is the cheapest option outright. Among paid tools, one-time credit packs beat subscriptions for most people: YT Summarizer is free summaries every day, then $9 for 30, $19 for 200, or $49 for 1,000, with credits that never expire.</p>
+      <p><strong>What is the cheapest way to summarize YouTube videos in 2026?</strong> Comet is free and is the cheapest option outright. Among paid tools, a one-time price beats a subscription for most people: YT Summarizer is a free summary every day, then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
   'can-grok-summarize-youtube-videos': {
@@ -2627,20 +2627,20 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">YT Summarizer</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">free daily, then $9 / $19 / $49 one-time</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">free daily, then $29 one-time for lifetime</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Yes — that is the whole product</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">No account to try it</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">1 credit per video, any length</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">1 summary per video, any length</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Saved to a searchable library</td>
           </tr>
         </tbody>
       </table>
-      <p>Pricing for Grok comes from x.ai/pricing, checked in August 2026; the page also lists SuperGrok Lite and SuperGrok Heavy tiers without displaying their prices, so we have left those out rather than guess. YT Summarizer packs are pay-once: free summaries daily, 30 for $9, 200 for $19, or 1,000 for $49, credits never expire, no subscription, 30-day money-back guarantee. For how that stacks up against the wider market, see <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers actually cost in 2026</a>.</p>
+      <p>Pricing for Grok comes from x.ai/pricing, checked in August 2026; the page also lists SuperGrok Lite and SuperGrok Heavy tiers without displaying their prices, so we have left those out rather than guess. YT Summarizer is pay-once: free summaries daily, then $29 once for lifetime access with up to 20 a day, no subscription, 30-day money-back guarantee. For how that stacks up against the wider market, see <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers actually cost in 2026</a>.</p>
 
       <h2>The verdict: who should pick what</h2>
       <p><strong>If you already pay for SuperGrok and summarize a video occasionally, use Grok — but paste the transcript.</strong> You are paying for the 500K context window; use it properly rather than trusting a URL paste. The two extra minutes buy you a summary of what was actually said.</p>
       <p><strong>If you are on the Grok free tier and summarizing one video a week, use Grok with a URL and verify what matters.</strong> Free is free. Just do not treat an uncaptioned video's summary as fact.</p>
-      <p><strong>If you summarize videos several times a week, stop using a chatbot for retrieval.</strong> A purpose-built tool pastes a URL and returns a structured summary in about a minute, every time, with the result saved where you can find it again. <a href="${P}">Try YT Summarizer free</a> — one free summary a day with no account at all, and packs from $9 if you keep going.</p>
+      <p><strong>If you summarize videos several times a week, stop using a chatbot for retrieval.</strong> A purpose-built tool pastes a URL and returns a structured summary in about a minute, every time, with the result saved where you can find it again. <a href="${P}">Try YT Summarizer free</a> — one free summary a day with no account at all, and lifetime access for $29 if you keep going.</p>
       <p><strong>If you want the conversation more than the summary, Grok is fine — and so are its rivals.</strong> The same trade-offs apply to <a href="/blog/youtube-summarizer-vs-claude-ai">Claude's manual transcript workflow</a> and <a href="/blog/youtube-summarizer-vs-perplexity">Perplexity's URL handling</a>.</p>
 
       <h2>Frequently Asked Questions</h2>
@@ -2653,7 +2653,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h3>What is the most reliable way to summarize a long YouTube video with Grok?</h3>
       <p>Download the transcript yourself and paste the full text into Grok rather than pasting the URL. Grok 4.5 has a 500,000-token context window, which holds a three-hour podcast transcript of roughly 30,000 words in a single message with room to ask follow-up questions.</p>
       <h3>Is there a YouTube summarizer without a monthly subscription?</h3>
-      <p>Yes. YT Summarizer uses one-time credit packs instead of a subscription: free summaries every day, then 30 for $9, 200 for $19, or 1,000 for $49. Credits never expire and one credit covers a video of any length, so a three-hour lecture costs the same as a five-minute clip.</p>
+      <p>Yes. YT Summarizer charges once instead of a subscription: a free summary every day, then $29 for lifetime access with up to 20 summaries a day. Every video of any length counts as one summary, so a three-hour lecture uses the same allowance as a five-minute clip.</p>
 `,
   },
 
@@ -2711,7 +2711,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>If it keeps breaking</h2>
       <p>Extension-based tools have a structural fragility: they live inside a page that Google keeps changing. A web app has fewer moving parts — nothing is injected, so a YouTube redesign cannot break it, and it works on mobile and on managed work laptops where extensions are blocked.</p>
-      <p><a href="${P}">YT Summarizer</a> is a YouTube summarizer with one-time pricing — credits from $9 that never expire, no subscription. You paste a URL instead of installing anything, a free summary every day, and paid credits carry no weekly cap. If Eightify's limit is what is actually blocking you rather than a bug, that difference matters more than any fix above.</p>
+      <p><a href="${P}">YT Summarizer</a> is a YouTube summarizer with one-time pricing — $29 once for lifetime access, no subscription. You paste a URL instead of installing anything, a free summary every day, and paid credits carry no weekly cap. If Eightify's limit is what is actually blocking you rather than a bug, that difference matters more than any fix above.</p>
     `,
   },
 
@@ -2752,11 +2752,11 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tbody>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription with quotas (NoteGPT)</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Blocked mid-session until reset, even while paying</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription with weekly caps (Eightify)</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Blocked until the weekly reset</td></tr>
-          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time credits (YT Summarizer)</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>You use the credits you bought; nothing resets or expires</strong></td></tr>
+          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time lifetime access (YT Summarizer)</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>You use the credits you bought; nothing resets or expires</strong></td></tr>
         </tbody>
       </table>
 
-      <p>If "insufficient quota" is the error you keep hitting, no troubleshooting step fixes it — the pricing model is the cause. <a href="${P}">YT Summarizer</a> is a YouTube summarizer with one-time pricing: free daily summaries, then credit packs from $9 that never expire, with no monthly reset and no quota to exhaust. One credit summarizes one video of any length.</p>
+      <p>If "insufficient quota" is the error you keep hitting, no troubleshooting step fixes it — the pricing model is the cause. <a href="${P}">YT Summarizer</a> is a YouTube summarizer with one-time pricing: free daily summaries, then lifetime access for $29, with its limit — up to 20 summaries a day — stated up front. Every video of any length counts as one summary.</p>
     `,
   },
 
@@ -2789,7 +2789,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When to switch instead of troubleshoot</h2>
       <p>Two of the causes above — the daily cap and the mobile limitation — are design decisions, not bugs. No amount of reinstalling changes them.</p>
-      <p><a href="${P}">YT Summarizer</a> is a web-based YouTube summarizer with one-time pricing — credits from $9 that never expire, no subscription. There is no extension to break, it runs on phones and locked-down work laptops, and structured summaries are the primary output rather than a side feature. A free summary every day is free.</p>
+      <p><a href="${P}">YT Summarizer</a> is a web-based YouTube summarizer with one-time pricing — $29 once for lifetime access, no subscription. There is no extension to break, it runs on phones and locked-down work laptops, and structured summaries are the primary output rather than a side feature. A free summary every day is free.</p>
     `,
   },
 
@@ -2835,12 +2835,12 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tbody>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">To read along or check captions exist</td><td style="padding: 0.75rem; border: 1px solid #ddd;">YouTube's own "Show transcript"</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">The full clean text to copy</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><a href="https://yttranscript.app">YT Transcript</a></td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">The key points without reading</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><a href="${P}">YT Summarizer</a></td><td style="padding: 0.75rem; border: 1px solid #ddd;">free every day, then from $9 once</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">The key points without reading</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><a href="${P}">YT Summarizer</a></td><td style="padding: 0.75rem; border: 1px solid #ddd;">free every day, then $29 once for lifetime</td></tr>
         </tbody>
       </table>
 
       <h2>The one-line takeaway</h2>
-      <p>If <strong>Show transcript</strong> is missing from YouTube's own menu, the problem is the video, not your tool — switching summarizers will not help. If it is present but your tool still fails, the problem is the tool, and a web-based option that reads the caption track directly will usually work. <a href="${P}">YT Summarizer</a> handles any public captioned video, including long ones, with free daily summaries and one-time credits from $9 that never expire.</p>
+      <p>If <strong>Show transcript</strong> is missing from YouTube's own menu, the problem is the video, not your tool — switching summarizers will not help. If it is present but your tool still fails, the problem is the tool, and a web-based option that reads the caption track directly will usually work. <a href="${P}">YT Summarizer</a> handles any public captioned video, including long ones, with free daily summaries and $29 once for lifetime access.</p>
     `,
   },
 
@@ -2885,7 +2885,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </ol>
 
       <h2>Or use a tool built for length</h2>
-      <p>Chunking is a solved engineering problem; the tools that do it handle a three-hour lecture as reliably as a five-minute clip. <a href="${P}">YT Summarizer</a> processes the full transcript rather than the first slice, and because it uses one-time credits — from $9, never expiring, no subscription — a long video costs exactly one credit, the same as a short one. There is no incentive to shorten your output and no quota being conserved.</p>
+      <p>Chunking is a solved engineering problem; the tools that do it handle a three-hour lecture as reliably as a five-minute clip. <a href="${P}">YT Summarizer</a> processes the full transcript rather than the first slice, and because every video counts as one summary — on the free tier or with $29 lifetime access — a long video costs exactly the same as a short one. There is no incentive to shorten your output and no quota being conserved.</p>
       <p>Related: <a href="/blog/can-chatgpt-summarize-youtube-videos">can ChatGPT summarize YouTube videos</a> and <a href="/blog/youtube-summarizer-not-working-common-problems-fixes">9 fixes when a summarizer stops working</a>.</p>
     `,
   },
@@ -2921,7 +2921,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Google's Gemini has partial native YouTube access in some regions and products. When it works it is convenient; coverage varies by account and video, so it is not dependable for regular use.</p>
 
       <h3>3. Use a purpose-built summarizer (about a minute)</h3>
-      <p>A dedicated tool does the transcript extraction for you. <a href="${P}">YT Summarizer</a> is a YouTube summarizer with one-time pricing — credits from $9 that never expire, no subscription. Paste the URL, get a structured summary with key points, no prompt to write and no copying.</p>
+      <p>A dedicated tool does the transcript extraction for you. <a href="${P}">YT Summarizer</a> is a YouTube summarizer with one-time pricing — $29 once for lifetime access, no subscription. Paste the URL, get a structured summary with key points, no prompt to write and no copying.</p>
 
       <h2>Which to pick</h2>
       <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
@@ -2984,7 +2984,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         </tbody>
       </table>
 
-      <p><a href="${P}">YT Summarizer</a> is a web app, so it works on iPhone with nothing to install — paste a URL and read the key points. A free summary every day is free; after that, one-time credit packs from $9 that never expire, with no subscription. Same account works across phone and desktop.</p>
+      <p><a href="${P}">YT Summarizer</a> is a web app, so it works on iPhone with nothing to install — paste a URL and read the key points. A free summary every day is free; after that, $29 once for lifetime access, with no subscription. Same account works across phone and desktop.</p>
       <p>More detail: <a href="/blog/how-to-summarize-youtube-videos-on-iphone">how to summarize YouTube videos on iPhone</a>.</p>
     `,
   },
@@ -3031,7 +3031,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         </tbody>
       </table>
 
-      <p><a href="${P}">YT Summarizer</a> produces structured summaries from any public captioned video, with free daily summaries and one-time credits from $9 that never expire. For multi-language workflows, pairing it with a <a href="https://yttranscript.app">free transcript tool</a> gives you the most control over output language.</p>
+      <p><a href="${P}">YT Summarizer</a> produces structured summaries from any public captioned video, with free daily summaries and $29 once for lifetime access. For multi-language workflows, pairing it with a <a href="https://yttranscript.app">free transcript tool</a> gives you the most control over output language.</p>
     `,
   },
 
@@ -3083,7 +3083,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         </tbody>
       </table>
 
-      <p><a href="${P}">YT Summarizer</a> is a maintained web app rather than an extension, so YouTube redesigns and Chrome policy changes do not break it. Paste a URL in any browser — free daily summaries, then one-time credits from $9 that never expire, no subscription.</p>
+      <p><a href="${P}">YT Summarizer</a> is a maintained web app rather than an extension, so YouTube redesigns and Chrome policy changes do not break it. Paste a URL in any browser — free daily summaries, then $29 once for lifetime access, no subscription.</p>
       <p>See also: <a href="/blog/youtube-transcript-tools-that-still-work-in-2026">transcript tools that still work in 2026</a> and <a href="/blog/youtube-summarizer-not-working-common-problems-fixes">9 fixes when a summarizer stops working</a>.</p>
     `,
   },
@@ -3128,7 +3128,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>Check it is really the restriction</h2>
       <p>Open the video URL in a private or incognito window while signed out. If it plays, it is public and something else is wrong — most likely missing captions. See <a href="/blog/youtube-no-transcript-available-fix">"no transcript available" fixes</a>. If it does not play, the restriction is confirmed.</p>
 
-      <p>For everything public and captioned, <a href="${P}">YT Summarizer</a> handles it in about a minute — including long lectures and podcasts. A free summary every day, then one-time credits from $9 that never expire, no subscription.</p>
+      <p>For everything public and captioned, <a href="${P}">YT Summarizer</a> handles it in about a minute — including long lectures and podcasts. A free summary every day, then $29 once for lifetime access, no subscription.</p>
     `,
   },
 
@@ -3174,8 +3174,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <h2>The honest alternative comparison</h2>
-      <p>If YouTube is your actual use case, a focused tool avoids both problems. <a href="${P}">YT Summarizer</a> does YouTube only — no PDFs, no slides — and uses one-time credits instead of a subscription: free summaries every day, then 30 for $9, 200 for $19, or 1,000 for $49, with credits that never expire and no monthly reset. One credit covers a video of any length.</p>
-      <p>That trade is worth stating plainly: you lose multi-format support and study extras, and you gain no quotas and no recurring charge. Full breakdown in <a href="/blog/best-notegpt-alternative-2026">best NoteGPT alternatives</a> and <a href="/blog/notegpt-vs-ytsummarizer-honest-comparison-2026">NoteGPT vs YT Summarizer</a>.</p>
+      <p>If YouTube is your actual use case, a focused tool avoids both problems. <a href="${P}">YT Summarizer</a> does YouTube only — no PDFs, no slides — and charges once instead of a subscription: a free summary every day, then $29 for lifetime access with up to 20 summaries a day. Every video of any length counts as one summary.</p>
+      <p>That trade is worth stating plainly: you lose multi-format support and study extras, and you gain a limit stated up front and no recurring charge. Full breakdown in <a href="/blog/best-notegpt-alternative-2026">best NoteGPT alternatives</a> and <a href="/blog/notegpt-vs-ytsummarizer-honest-comparison-2026">NoteGPT vs YT Summarizer</a>.</p>
       <p><em>Pricing and plan structures change — check NoteGPT's current pricing page before deciding.</em></p>
     `,
   },
@@ -3210,13 +3210,13 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NoteGPT</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription + quotas</td><td style="padding: 0.75rem; border: 1px solid #ddd;">~$100+</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Eightify</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription</td><td style="padding: 0.75rem; border: 1px solid #ddd;">~$60–120</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$0</td></tr>
-          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time credits</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$19–$49 once</strong></td></tr>
+          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time lifetime access</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once</strong></td></tr>
         </tbody>
       </table>
 
       <h2>When NoteGPT's price is justified</h2>
       <p>If you genuinely use the multi-format features — summarizing PDFs and slide decks alongside video, generating flashcards and mind maps — the subscription buys a workspace, and comparing it to a YouTube-only tool is unfair. If you only ever paste YouTube links, you are renting a suite to use one feature.</p>
-      <p>For that narrower case, <a href="${P}">YT Summarizer</a> costs $19 once for 200 summaries — under 10 cents each, credits that never expire, no renewal. Full landscape: <a href="/blog/how-much-do-youtube-summarizers-cost-2026">how much YouTube summarizers cost in 2026</a>.</p>
+      <p>For that narrower case, <a href="${P}">YT Summarizer</a> costs $29 once for lifetime access — up to 20 summaries a day, no renewal. Full landscape: <a href="/blog/how-much-do-youtube-summarizers-cost-2026">how much YouTube summarizers cost in 2026</a>.</p>
       <p><em>Always verify current prices on NoteGPT's own pricing page; plan structures in this category change frequently.</em></p>
     `,
   },
@@ -3251,13 +3251,13 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Yes, no account</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Basic paragraph output</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NotebookLM</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Yes</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Slower setup per video</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Glasp</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free tier</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Daily cap; extension only</td></tr>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">YT Summarizer</td><td style="padding: 0.75rem; border: 1px solid #ddd;">free daily summaries</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Then one-time packs from $9</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">YT Summarizer</td><td style="padding: 0.75rem; border: 1px solid #ddd;">free daily summaries</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Then $29 once for lifetime access</td></tr>
         </tbody>
       </table>
 
       <h2>Free tier vs genuinely free</h2>
       <p>Worth separating two things. A <strong>genuinely free tool</strong> has no meaningful cap — Summarize.tech and NotebookLM qualify. A <strong>free tier</strong> is an allowance before payment — NoteGPT, Glasp and YT Summarizer all work this way. Neither is dishonest; they just suit different usage. For a handful of videos a month, free tools win outright. For steady use, the question becomes which paid model you prefer.</p>
-      <p>On that last point: <a href="${P}">YT Summarizer</a> is the option that avoids a subscription entirely — one-time credits from $9 that never expire. More options in <a href="/blog/free-youtube-video-summarizer-ai-tools-2026">free YouTube summarizer tools compared</a>.</p>
+      <p>On that last point: <a href="${P}">YT Summarizer</a> is the option that avoids a subscription entirely — $29 once for lifetime access. More options in <a href="/blog/free-youtube-video-summarizer-ai-tools-2026">free YouTube summarizer tools compared</a>.</p>
     `,
   },
 
@@ -3294,7 +3294,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>You only summarize YouTube, work on a desktop, and want the summary to appear on the video page without switching tabs. It does one job with less friction than NoteGPT.</p>
 
       <h2>Pick neither if...</h2>
-      <p>You summarize YouTube regularly, dislike subscriptions, need it to work on your phone, or keep hitting caps. Both tools meter you and both bill monthly. <a href="${P}">YT Summarizer</a> is the third option: YouTube-only like Eightify, web-based like NoteGPT (so it works on mobile and locked-down work laptops), and priced as one-time credits — free daily, then from $9, never expiring, no subscription.</p>
+      <p>You summarize YouTube regularly, dislike subscriptions, need it to work on your phone, or keep hitting caps. Both tools meter you and both bill monthly. <a href="${P}">YT Summarizer</a> is the third option: YouTube-only like Eightify, web-based like NoteGPT (so it works on mobile and locked-down work laptops), and priced once — free daily, then $29 for lifetime access, no subscription.</p>
       <p>Deeper dives: <a href="/blog/notegpt-review">NoteGPT review</a>, <a href="/blog/eightify-review">Eightify review</a>, and <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers cost in 2026</a>.</p>
     `,
   },
@@ -3333,11 +3333,11 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Quota limits on a paid plan</td><td style="padding: 0.75rem; border: 1px solid #ddd;">A one-time-credit tool with no reset</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">You only used it for YouTube</td><td style="padding: 0.75rem; border: 1px solid #ddd;">A YouTube-only tool at lower cost</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Too expensive for your usage</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech or NotebookLM, free</td></tr>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">You want to stop subscriptions entirely</td><td style="padding: 0.75rem; border: 1px solid #ddd;">One-time credit packs</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">You want to stop subscriptions entirely</td><td style="padding: 0.75rem; border: 1px solid #ddd;">A one-time price, such as $29 lifetime access</td></tr>
         </tbody>
       </table>
 
-      <p>If the subscription itself was the problem rather than the product, <a href="${P}">YT Summarizer</a> is worth a look: YouTube summaries with one-time pricing — free every day, then credits from $9 that never expire, nothing to cancel later. Full options in <a href="/blog/best-notegpt-alternative-2026">best NoteGPT alternatives</a>.</p>
+      <p>If the subscription itself was the problem rather than the product, <a href="${P}">YT Summarizer</a> is worth a look: YouTube summaries with one-time pricing — free every day, then $29 once for lifetime access, nothing to cancel later. Full options in <a href="/blog/best-notegpt-alternative-2026">best NoteGPT alternatives</a>.</p>
       <p><em>Cancellation flows change; if the steps above do not match what you see, check NoteGPT's current help documentation.</em></p>
     `,
   },
@@ -3380,7 +3380,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <h2>The alternative if the model does not suit you</h2>
-      <p>Nothing here is a knock on Eightify's output — it is good. The question is whether a monthly subscription tied to a desktop extension fits how you actually watch. <a href="${P}">YT Summarizer</a> takes the opposite approach: a web app that works on any device including phones, with one-time credits — free daily, then from $9, never expiring. You lose the in-page convenience and gain device freedom and no recurring bill.</p>
+      <p>Nothing here is a knock on Eightify's output — it is good. The question is whether a monthly subscription tied to a desktop extension fits how you actually watch. <a href="${P}">YT Summarizer</a> takes the opposite approach: a web app that works on any device including phones, with a one-time price — free daily, then $29 for lifetime access. You lose the in-page convenience and gain device freedom and no recurring bill.</p>
       <p>See also: <a href="/blog/eightify-alternative-best-youtube-summarizers-without-subscription">Eightify alternatives without a subscription</a> and <a href="/blog/eightify-vs-ytsummarizer-which-youtube-summarizer-is-worth-it">Eightify vs YT Summarizer</a>.</p>
       <p><em>Verify current pricing and free-tier limits on Eightify's site — these change.</em></p>
     `,
@@ -3418,12 +3418,12 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Eightify</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription</td><td style="padding: 0.75rem; border: 1px solid #ddd;">~$60–120</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NoteGPT</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription + quotas</td><td style="padding: 0.75rem; border: 1px solid #ddd;">~$100+</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$0</td></tr>
-          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time credits</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$19–$49 once</strong></td></tr>
+          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time lifetime access</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once</strong></td></tr>
         </tbody>
       </table>
 
       <h2>Cost per summary</h2>
-      <p>The metric that actually matters. A $8/month plan used for 20 videos costs 40 cents per summary; used for 3 videos in a slow month, $2.67 each. One-time credits are fixed: <a href="${P}">YT Summarizer</a>'s $19 pack is 200 summaries at under 10 cents each, whenever you use them, with no expiry.</p>
+      <p>The metric that actually matters. A $8/month plan used for 20 videos costs 40 cents per summary; used for 3 videos in a slow month, $2.67 each. A one-time price falls the more you use it: <a href="${P}">YT Summarizer</a>'s lifetime access is $29 once, so 20 videos a month for a year is about 12 cents each, and less every year after.</p>
       <p>Related: <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what every YouTube summarizer costs in 2026</a>.</p>
       <p><em>Prices shift with promotions — check Eightify's pricing page for current figures.</em></p>
     `,
@@ -3457,7 +3457,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <h2>If free is not enough but a subscription is too much</h2>
-      <p>This is the gap most people in this search are actually in: the free caps are too tight, but $8 every month for occasional use feels wrong. One-time credits sit between the two — <a href="${P}">YT Summarizer</a> gives free summaries every day, then packs from $9 with credits that never expire and no renewal. Use them across a year if that is your pace; nothing resets and nothing lapses.</p>
+      <p>This is the gap most people in this search are actually in: the free caps are too tight, but $8 every month for occasional use feels wrong. A one-time price sits between the two — <a href="${P}">YT Summarizer</a> gives a free summary every day, then lifetime access for $29 with no renewal. Use it occasionally or every day; nothing lapses.</p>
       <p>More: <a href="/blog/eightify-alternative-best-youtube-summarizers-without-subscription">Eightify alternatives without a subscription</a> and <a href="/blog/free-youtube-video-summarizer-ai-tools-2026">what is genuinely free vs free trial</a>.</p>
     `,
   },
@@ -3498,7 +3498,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <h2>Using both</h2>
-      <p>They are complementary rather than competing. A common workflow: summarize first to triage what deserves attention, then use Glasp to highlight and file the few pieces worth keeping. <a href="${P}">YT Summarizer</a> handles the triage half — paste a URL, get structured key points in about a minute, free daily, then one-time credits from $9 that never expire.</p>
+      <p>They are complementary rather than competing. A common workflow: summarize first to triage what deserves attention, then use Glasp to highlight and file the few pieces worth keeping. <a href="${P}">YT Summarizer</a> handles the triage half — paste a URL, get structured key points in about a minute, free daily, then $29 once for lifetime access.</p>
       <p>See also: <a href="/blog/glasp-alternative-youtube-summarizer">Glasp alternatives for YouTube summarization</a>.</p>
     `,
   },
@@ -3536,7 +3536,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Your material spans formats and you want AI to do the reading — lecture videos, course PDFs and slide decks all summarized in one place, with flashcards and mind maps. Just budget for the quota behaviour described in <a href="/blog/notegpt-review">our NoteGPT review</a>.</p>
 
       <h2>Pick neither if</h2>
-      <p>You mainly summarize YouTube, want it on your phone, and would rather not subscribe. Glasp cannot run on mobile at all; NoteGPT bills monthly with quotas. <a href="${P}">YT Summarizer</a> is YouTube-focused, web-based so it works on any device, and priced as one-time credits — free daily, then from $9, never expiring.</p>
+      <p>You mainly summarize YouTube, want it on your phone, and would rather not subscribe. Glasp cannot run on mobile at all; NoteGPT bills monthly with quotas. <a href="${P}">YT Summarizer</a> is YouTube-focused, web-based so it works on any device, and priced once — free daily, then $29 for lifetime access.</p>
       <p>Related: <a href="/blog/glasp-review">Glasp review</a> and <a href="/blog/best-notegpt-alternative-2026">NoteGPT alternatives</a>.</p>
     `,
   },
@@ -3580,7 +3580,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <h2>The honest recommendation</h2>
-      <p>If free is the requirement, use it — nothing else matches the zero-friction experience, and paying for a tool you use twice a month makes no sense. If you have outgrown it and want structured output and a saved library, <a href="${P}">YT Summarizer</a> is the step up without a subscription: free daily summaries, then one-time credits from $9 that never expire.</p>
+      <p>If free is the requirement, use it — nothing else matches the zero-friction experience, and paying for a tool you use twice a month makes no sense. If you have outgrown it and want structured output and a saved library, <a href="${P}">YT Summarizer</a> is the step up without a subscription: free daily summaries, then $29 once for lifetime access.</p>
       <p>See also: <a href="/blog/youtube-summarizer-vs-summarize-tech">YT Summarizer vs Summarize.tech</a>.</p>
     `,
   },
@@ -3596,7 +3596,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Google's NotebookLM is free and considerably more capable: add a YouTube URL as a source, then ask specific questions, generate study guides, and cross-reference against other material. The cost is setup time — creating a notebook per topic is heavier than pasting a URL. Best when a video is one source among several. See <a href="/blog/youtube-summarizer-vs-notebooklm">the NotebookLM comparison</a>.</p>
 
       <h2>2. YT Summarizer — structure and a library, no subscription</h2>
-      <p><a href="${P}">YT Summarizer</a> keeps the paste-a-URL simplicity but returns an overview, key points and takeaways rather than time-segment paragraphs, and saves everything to a personal library. It processes the full transcript so long podcasts are not truncated. Pricing is one-time: free summaries every day, then 30 for $9, 200 for $19, or 1,000 for $49 — credits never expire, no subscription.</p>
+      <p><a href="${P}">YT Summarizer</a> keeps the paste-a-URL simplicity but returns an overview, key points and takeaways rather than time-segment paragraphs, and saves everything to a personal library. It processes the full transcript so long podcasts are not truncated. Pricing is one-time: a free summary every day, then $29 for lifetime access with up to 20 summaries a day — no subscription.</p>
 
       <h2>3. Glarity — free browser extension</h2>
       <p>Puts summaries on the YouTube page itself. Free, convenient on desktop Chrome, but does not work on mobile and can break when YouTube updates its layout.</p>
@@ -3617,7 +3617,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tbody>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Paragraphs only</td><td style="padding: 0.75rem; border: 1px solid #ddd;">No</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NotebookLM</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Yes</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Yes (notebooks)</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
-          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>Yes</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>Yes</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>free every day, then from $9 once</strong></td></tr>
+          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>Yes</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>Yes</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>free every day, then $29 once for lifetime</strong></td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Glarity</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Basic</td><td style="padding: 0.75rem; border: 1px solid #ddd;">No</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free extension</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Eightify</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Yes</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Limited</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription</td></tr>
         </tbody>
@@ -3671,7 +3671,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tbody>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">To read along while watching</td><td style="padding: 0.75rem; border: 1px solid #ddd;">YouTube's own transcript panel</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Clean copyable text, no timestamps</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><a href="https://yttranscript.app">YT Transcript</a> — paste the URL, free</td></tr>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Just the key points</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><a href="${P}">YT Summarizer</a> — free every day, then from $9 once</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Just the key points</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><a href="${P}">YT Summarizer</a> — free every day, then $29 once for lifetime</td></tr>
         </tbody>
       </table>
 
@@ -3716,7 +3716,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <li><strong>Try off-peak</strong> if you are on a free tier.</li>
       </ol>
 
-      <p>One structural note: tools that meter usage have an incentive to throttle heavy free use, and extension-based tools add a layer that can stall independently. <a href="${P}">YT Summarizer</a> is a web app with one-time credits rather than a subscription — a three-hour lecture costs the same single credit as a five-minute clip, so there is no reason to queue or shorten your request. A free summary every day is free.</p>
+      <p>One structural note: tools that meter usage have an incentive to throttle heavy free use, and extension-based tools add a layer that can stall independently. <a href="${P}">YT Summarizer</a> is a web app with a one-time price rather than a subscription — a three-hour lecture counts as one summary, the same as a five-minute clip, so there is no reason to queue or shorten your request. A free summary every day is free.</p>
       <p>See also: <a href="/blog/youtube-summarizer-not-working-common-problems-fixes">9 fixes when a summarizer stops working</a>.</p>
     `,
   },
@@ -3754,7 +3754,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>What reduces errors</h2>
       <p>Videos with manual (creator-added) captions summarize far more accurately than auto-captioned ones, because the first lossy step is removed. Single-speaker, talk-heavy content — lectures, conference talks, solo explainers — is the most reliable category. Multi-speaker, heavily visual, or accented content is the least.</p>
-      <p>Treat any summary as a map rather than the territory: excellent for deciding what deserves your attention, not a citable source. <a href="${P}">YT Summarizer</a> summarizes the full transcript rather than a slice, so every point comes from the video and is easy to check against it — free daily summaries, then one-time credits from $9 that never expire.</p>
+      <p>Treat any summary as a map rather than the territory: excellent for deciding what deserves your attention, not a citable source. <a href="${P}">YT Summarizer</a> summarizes the full transcript rather than a slice, so every point comes from the video and is easy to check against it — free daily summaries, then $29 once for lifetime access.</p>
       <p>Deeper testing: <a href="/blog/youtube-summarizer-accuracy-test-2026">how accurate are AI video summaries in 2026</a>.</p>
     `,
   },
@@ -3798,7 +3798,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Why archived streams are worth summarizing</h2>
       <p>Live streams are the least information-dense format on YouTube — long intros, waiting for viewers, chat tangents, repetition for late arrivals. A three-hour stream often contains twenty minutes of substance, which makes it the single best use case for summarization once the recording is available.</p>
-      <p><a href="${P}">YT Summarizer</a> processes the full transcript rather than truncating, so a long archived stream summarizes properly rather than covering only the first hour. One credit covers a video of any length — free every day, then packs from $9 that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> processes the full transcript rather than truncating, so a long archived stream summarizes properly rather than covering only the first hour. Every video of any length counts as one summary — free every day, then lifetime access for $29.</p>
       <p>Related: <a href="/blog/youtube-no-transcript-available-fix">"no transcript available" fixes</a>.</p>
     `,
   },
@@ -3832,7 +3832,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <li><strong>Keep them in one place.</strong> A single document or the tool's own library beats scattered copies.</li>
       </ul>
 
-      <p>On cost: metered tools make bulk work expensive and quota-limited. With one-time credits, 200 summaries for $19 covers several full courses at under 10 cents each, and unused credits never expire. <a href="${P}">YT Summarizer</a> saves every summary to a personal library, which makes the combine step much easier than hunting through browser tabs.</p>
+      <p>On cost: metered tools make bulk work expensive and quota-limited. With lifetime access, $29 covers up to 20 summaries a day, enough to work through a full course's videos in a few days, and nothing renews. <a href="${P}">YT Summarizer</a> saves every summary to a personal library, which makes the combine step much easier than hunting through browser tabs.</p>
       <p>Related: <a href="/blog/how-to-summarize-youtube-playlist-or-course">how to summarize an entire playlist or online course</a>.</p>
     `,
   },
@@ -3877,7 +3877,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When short is correct</h2>
       <p>Worth saying plainly: sometimes a three-point summary is right. A 45-minute video padded to hit an ad-revenue threshold may contain three ideas. If you cross-check against the video and the summary really did capture it, the tool did its job — the video was the problem.</p>
-      <p><a href="${P}">YT Summarizer</a> returns a structured overview, key points and takeaways, and processes the full transcript rather than a slice, so shallow output reflects the source rather than a cut corner. A free summary every day, then one-time credits from $9.</p>
+      <p><a href="${P}">YT Summarizer</a> returns a structured overview, key points and takeaways, and processes the full transcript rather than a slice, so shallow output reflects the source rather than a cut corner. A free summary every day, then $29 once for lifetime access.</p>
     `,
   },
 
@@ -3913,14 +3913,14 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           </tr>
         </thead>
         <tbody>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Do not want a monthly charge</td><td style="padding: 0.75rem; border: 1px solid #ddd;">One-time credit tools</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Do not want a monthly charge</td><td style="padding: 0.75rem; border: 1px solid #ddd;">One-time price tools, such as $29 lifetime access</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Need it on iPhone</td><td style="padding: 0.75rem; border: 1px solid #ddd;">A web app (extensions cannot run on iOS)</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Only summarize occasionally</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech or NotebookLM, free</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Extension kept breaking</td><td style="padding: 0.75rem; border: 1px solid #ddd;">A web app — nothing injected into YouTube</td></tr>
         </tbody>
       </table>
 
-      <p>If the recurring charge rather than the product was the problem, <a href="${P}">YT Summarizer</a> uses one-time credits — free summaries every day, then packs from $9 that never expire, with nothing to cancel later. It is web-based, so it also works on phones and locked-down work laptops.</p>
+      <p>If the recurring charge rather than the product was the problem, <a href="${P}">YT Summarizer</a> charges once — a free summary every day, then lifetime access for $29, with nothing to cancel later. It is web-based, so it also works on phones and locked-down work laptops.</p>
       <p>See also: <a href="/blog/eightify-alternative-best-youtube-summarizers-without-subscription">Eightify alternatives without a subscription</a> and <a href="/blog/eightify-review">our Eightify review</a>.</p>
       <p><em>Cancellation flows change — if the steps do not match what you see, check Eightify's current help pages.</em></p>
     `,
@@ -3965,7 +3965,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         </tbody>
       </table>
 
-      <p>Glarity is a good free option when it works; the fragility is inherent to living inside YouTube's page. If you would rather not troubleshoot an extension again, <a href="${P}">YT Summarizer</a> is a web app — nothing injected, no API key to manage, works on any device. A free summary every day, then one-time credits from $9 that never expire.</p>
+      <p>Glarity is a good free option when it works; the fragility is inherent to living inside YouTube's page. If you would rather not troubleshoot an extension again, <a href="${P}">YT Summarizer</a> is a web app — nothing injected, no API key to manage, works on any device. A free summary every day, then $29 once for lifetime access.</p>
       <p>Comparison: <a href="/blog/youtube-summarizer-vs-glarity">YT Summarizer vs Glarity</a>.</p>
     `,
   },
@@ -4000,7 +4000,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When NotebookLM is the wrong tool</h2>
       <p>NotebookLM is excellent for research across several sources — asking questions, cross-referencing, generating study guides. It is heavier than necessary if you just want to know whether a single video is worth watching, because creating a notebook and importing a source per video is more setup than the task deserves.</p>
-      <p>For quick triage, <a href="${P}">YT Summarizer</a> takes the URL and returns structured key points in about a minute, with no notebook to create — free daily summaries, then one-time credits from $9 that never expire. For deeper research work, NotebookLM remains the better free option.</p>
+      <p>For quick triage, <a href="${P}">YT Summarizer</a> takes the URL and returns structured key points in about a minute, with no notebook to create — free daily summaries, then $29 once for lifetime access. For deeper research work, NotebookLM remains the better free option.</p>
       <p>See also: <a href="/blog/youtube-summarizer-vs-notebooklm">YT Summarizer vs NotebookLM</a> and <a href="/blog/how-to-use-notebooklm-for-youtube-videos">how to use NotebookLM for YouTube videos</a>.</p>
     `,
   },
@@ -4031,7 +4031,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The structural tradeoff</h2>
       <p>Sider is an all-purpose AI sidebar; YouTube summarization is one feature among many. That breadth is the appeal, and also why video summaries compete for the same credit pool as everything else. It is also extension-based, so no iPhone use.</p>
-      <p>If YouTube summarizing is what you actually do, a dedicated tool avoids both issues. <a href="${P}">YT Summarizer</a> is web-based with one-time credits — 1 credit per video of any length, free every day, then packs from $9 that never expire, with nothing shared with other features and no daily reset.</p>
+      <p>If YouTube summarizing is what you actually do, a dedicated tool avoids both issues. <a href="${P}">YT Summarizer</a> is web-based with a one-time price — every video of any length counts as one summary, free every day, then lifetime access for $29, with nothing shared with other features.</p>
       <p>Comparison: <a href="/blog/youtube-summarizer-vs-sider">YT Summarizer vs Sider</a>.</p>
     `,
   },
@@ -4079,7 +4079,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <p>Where YouTube's version is available and you only want a rough sense of a video, it is convenient and free — use it. The gap it leaves is consistency: you cannot rely on a feature that appears on some videos and not others, and it does not keep your summaries anywhere.</p>
-      <p><a href="${P}">YT Summarizer</a> works on any public captioned video regardless of region or account, returns structured output, and saves everything to a library — free daily summaries, then one-time credits from $9 that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> works on any public captioned video regardless of region or account, returns structured output, and saves everything to a library — free daily summaries, then $29 once for lifetime access.</p>
       <p>Full comparison: <a href="/blog/youtube-summarizer-vs-youtube-built-in-ai">YT Summarizer vs YouTube's built-in AI</a>.</p>
     `,
   },
@@ -4094,12 +4094,12 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>First, check how long your wait actually is</h2>
       <p>"Out of free summaries" means very different things across tools, and it is worth knowing which kind of wall you have hit before paying to get over it:</p>
       <ul>
-        <li><strong>Daily reset</strong> — you are never more than 24 hours from another summary. For one or two videos a day, a daily allowance is not a wall at all; it is just the product.</li>
+        <li><strong>Daily reset</strong> — you are never more than 24 hours from another summary. For about one video a day, a daily allowance is not a wall at all; it is just the product.</li>
         <li><strong>Weekly reset</strong> — a cap of three a week means four videos in a day leaves you waiting until next week. This is the one that genuinely blocks people.</li>
         <li><strong>Monthly quota</strong> — generous until the day it isn't, and then you are stuck for up to four weeks.</li>
-        <li><strong>Lifetime allowance</strong> — once it's gone it never comes back, so the only route onward is paying.</li>
+        <li><strong>One-off allowance</strong> — a fixed number of free summaries that never comes back once used, so the only route onward is paying.</li>
       </ul>
-      <p>The practical consequence: a daily allowance suits steady use and fails on bursts, while a lifetime allowance fails the moment you finish evaluating. Match the reset shape to how you actually watch.</p>
+      <p>The practical consequence: a daily allowance suits steady use and fails on bursts, while a one-off allowance fails the moment you finish evaluating. Match the reset shape to how you actually watch.</p>
 
       <h2>What each tool does when you hit the wall</h2>
       <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
@@ -4116,7 +4116,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Glasp</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Daily cap</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Paid tier</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">None meaningful</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Stays free</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NotebookLM</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Generous</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Stays free</td></tr>
-          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;">1 a day, no account</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time packs from $9, never expire</strong></td></tr>
+          <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;">1 a day, no account</td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once for lifetime access (20 a day)</strong></td></tr>
         </tbody>
       </table>
 
@@ -4125,17 +4125,17 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <ul>
         <li><strong>1–3 videos a month:</strong> use a free tool. Paying anything is poor value.</li>
         <li><strong>4–15 a month, steadily:</strong> either model works; compare annual totals.</li>
-        <li><strong>Bursty — heavy some months, none others:</strong> one-time credits win clearly, because subscriptions charge identically in your quiet months.</li>
-        <li><strong>Heavy and constant:</strong> compare a subscription's annual cost against a large credit pack.</li>
+        <li><strong>Bursty — heavy some months, none others:</strong> a one-time price wins clearly, because subscriptions charge identically in your quiet months.</li>
+        <li><strong>Heavy and constant:</strong> compare a subscription's annual cost against a one-time price, and check the daily limit covers your busiest day.</li>
       </ul>
-      <p>Concretely: an $8/month subscription is $96 a year regardless of use. A $19 credit pack of 200 summaries is under 10 cents each and does not renew. Full breakdown in <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers cost in 2026</a>.</p>
+      <p>Concretely: an $8/month subscription is $96 a year regardless of use. YT Summarizer's lifetime access is $29 once and does not renew. Full breakdown in <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers cost in 2026</a>.</p>
 
       <h2>The free route, honestly assessed</h2>
       <p>Summarize.tech genuinely stays free with no account, at the cost of paragraph-style output rather than structured key points. NotebookLM is free and more capable but needs a notebook set up per topic. Copying a transcript into ChatGPT is free too, at 4–6 minutes of manual work per video. All three are legitimate — the question is whether your time is worth more than the fee.</p>
 
       <h2>Before you pay for anything</h2>
       <p>Test output quality on a video you already know well. Tools differ more in structure and long-video handling than in raw writing quality, and the differences only show up on content you can evaluate.</p>
-      <p><a href="${P}">YT Summarizer</a> gives free daily summaries to do exactly that, then credit packs from $9 with no subscription and no expiry — 1 credit per video of any length, so long lectures cost the same as short clips.</p>
+      <p><a href="${P}">YT Summarizer</a> gives free daily summaries to do exactly that, then $29 once for lifetime access with no subscription — up to 20 summaries a day, and every video counts as one summary whatever its length, so long lectures use the same allowance as short clips.</p>
     `,
   },
 
@@ -4202,7 +4202,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Fetch the transcript yourself and paste the text in. That sidesteps connection settings, gating, and URL handling entirely, because you are no longer asking the assistant to retrieve anything — you are handing it text, which is what it wanted all along. Our <a href="/blog/how-to-download-youtube-transcript-5-free-methods">five free ways to download a YouTube transcript</a> covers the options. The cost is a few minutes of manual work per video, which is fine occasionally and tedious as a habit.</p>
 
       <h2>Or use a tool built for the job</h2>
-      <p><a href="${P}">YT Summarizer</a> does the retrieval, chunking and structuring in one step: paste a URL, get an overview, key points and takeaways in about a minute. It processes the full transcript rather than the first slice, so long lectures and podcasts do not thin out halfway. There is nothing to install and nothing to connect, which also means there is no connection to be switched off by an administrator. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire — one credit per video regardless of length.</p>
+      <p><a href="${P}">YT Summarizer</a> does the retrieval, chunking and structuring in one step: paste a URL, get an overview, key points and takeaways in about a minute. It processes the full transcript rather than the first slice, so long lectures and podcasts do not thin out halfway. There is nothing to install and nothing to connect, which also means there is no connection to be switched off by an administrator. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day — and every video counts as one summary regardless of length.</p>
     `,
   },
 
@@ -4235,7 +4235,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When a dedicated tool is the better call</h2>
       <p>Perplexity is excellent for research questions that span many sources and poor for the narrow task of "tell me reliably what is in this one video." If that narrow task is what you actually do — reviewing lectures, working through a podcast backlog, checking a tutorial before committing an hour to it — a purpose-built tool removes the ambiguity about whether you are reading the content or the commentary about it.</p>
-      <p><a href="${P}">YT Summarizer</a> only ever summarizes the transcript, so there is no fallback path that produces a confident answer from the description. It processes the full transcript rather than the opening portion, and saves each summary to a library you can search later. A free summary every day, then one-time packs from $9 — no subscription, credits never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> only ever summarizes the transcript, so there is no fallback path that produces a confident answer from the description. It processes the full transcript rather than the opening portion, and saves each summary to a library you can search later. A free summary every day, then $29 once for lifetime access — no subscription.</p>
       <p>For a fuller comparison of the two approaches, see <a href="/blog/youtube-summarizer-vs-perplexity">YouTube summarizer vs Perplexity</a>.</p>
     `,
   },
@@ -4273,7 +4273,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Where the manual route stops being worth it</h2>
       <p>The copy-paste workflow costs four to six minutes per video once you include finding the transcript, stripping timestamps, and pasting. For one important video that is nothing. For a backlog of twenty, it is two hours of clerical work, and the friction means most people simply stop doing it — which is the real cost, since the videos then go unwatched and unsummarized. We put numbers on this in <a href="/blog/copying-youtube-transcript-to-chatgpt-wastes-time">why copying transcripts by hand wastes more time than you think</a>.</p>
-      <p><a href="${P}">YT Summarizer</a> collapses those steps into pasting a URL: it retrieves the transcript, processes all of it, and returns an overview, key points and takeaways in about a minute, saved to a searchable library. A free summary every day, then one-time credit packs from $9 with no subscription and no expiry.</p>
+      <p><a href="${P}">YT Summarizer</a> collapses those steps into pasting a URL: it retrieves the transcript, processes all of it, and returns an overview, key points and takeaways in about a minute, saved to a searchable library. A free summary every day, then $29 once for lifetime access with no subscription.</p>
       <p>See also: <a href="/blog/youtube-summarizer-vs-claude-ai">YouTube summarizer vs Claude</a> for a direct comparison of the two workflows.</p>
     `,
   },
@@ -4315,7 +4315,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </ol>
 
       <h2>The option that sidesteps all of this</h2>
-      <p>Every failure above is a consequence of summarizing being bolted onto a browser. A web app has no sidebar to disable, no page-context permission to grant, and no profile policy to run into. <a href="${P}">YT Summarizer</a> works from a URL in any browser, including on locked-down work machines where extensions and sidebar features are blocked — a scenario we cover in <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a>. It reads the full transcript rather than the first portion, and stores each summary in a searchable library. Five free, then one-time packs from $9, credits never expire.</p>
+      <p>Every failure above is a consequence of summarizing being bolted onto a browser. A web app has no sidebar to disable, no page-context permission to grant, and no profile policy to run into. <a href="${P}">YT Summarizer</a> works from a URL in any browser, including on locked-down work machines where extensions and sidebar features are blocked — a scenario we cover in <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a>. It reads the full transcript rather than the first portion, and stores each summary in a searchable library. One free summary a day, then $29 once for lifetime access.</p>
     `,
   },
 
@@ -4348,7 +4348,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The limitation you cannot troubleshoot</h2>
       <p>Browser extensions do not run on iOS, and they do not install on managed work or school devices where the extension store is locked down. If you hit either of those, no amount of fixing will help — the architecture is the constraint. That is the case for a web app rather than an extension, which we lay out in <a href="/blog/summarize-youtube-video-without-extension">summarizing YouTube without an extension</a>.</p>
-      <p><a href="${P}">YT Summarizer</a> runs in the browser with nothing to install, so there is no injection to break when YouTube changes its layout, no conflict with your ad blocker, and no store restriction on a work laptop. It processes the full transcript, and uses one-time credits rather than a daily allowance — a free summary every day, then packs from $9 that never expire, so the tool does not stop working on the day you need it most.</p>
+      <p><a href="${P}">YT Summarizer</a> runs in the browser with nothing to install, so there is no injection to break when YouTube changes its layout, no conflict with your ad blocker, and no store restriction on a work laptop. It processes the full transcript — a free summary every day, then lifetime access for $29 with up to 20 summaries a day, so the tool keeps working on the day you need it most.</p>
     `,
   },
 
@@ -4382,7 +4382,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When the configuration is the problem</h2>
       <p>HARPA rewards setup effort — if you want automations, custom commands and your own model, that flexibility is the point. But if what you actually want is a summary of a video, the configuration surface is overhead, and every element of it is something that can break at an inconvenient moment.</p>
-      <p><a href="${P}">YT Summarizer</a> has no configuration: paste a URL, get an overview, key points and takeaways in about a minute. Nothing to install, no API key, no page injection to fail when YouTube changes its markup, and no daily allowance to run out mid-session. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> has no configuration: paste a URL, get an overview, key points and takeaways in about a minute. Nothing to install, no API key, and no page injection to fail when YouTube changes its markup. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
 
@@ -4414,7 +4414,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>If you want the summary, not the transcript</h2>
       <p>Transcripts are raw material — a 30,000-word wall of unpunctuated text is not something you read. The useful output is structure: what was argued, what was concluded, what you can skip.</p>
-      <p><a href="${P}">YT Summarizer</a> is built for the stored-caption case rather than the live-meeting one: paste a URL and get an overview, key points and takeaways in about a minute, saved to a searchable library. It runs in any browser with nothing to install, so it works on a phone and on locked-down work machines. A free summary every day, then one-time packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> is built for the stored-caption case rather than the live-meeting one: paste a URL and get an overview, key points and takeaways in about a minute, saved to a searchable library. It runs in any browser with nothing to install, so it works on a phone and on locked-down work machines. A free summary every day, then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
 
@@ -4450,7 +4450,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The structural fix</h2>
       <p>Every cause above except missing captions comes from the extension model — injection into someone else's page, a daily meter, a browser dependency. A web app removes that entire class of problem.</p>
-      <p><a href="${P}">YT Summarizer</a> takes a URL in any browser, with nothing installed and no page to inject into, so YouTube layout changes and extension conflicts do not affect it. It works on iPhone and on managed work machines where extensions are blocked. Usage is one-time credits rather than a daily allowance — a free summary every day, then packs from $9 that never expire, so the tool is available on the day you have twelve videos to get through.</p>
+      <p><a href="${P}">YT Summarizer</a> takes a URL in any browser, with nothing installed and no page to inject into, so YouTube layout changes and extension conflicts do not affect it. It works on iPhone and on managed work machines where extensions are blocked. Usage is simple — a free summary every day, then lifetime access for $29 with up to 20 summaries a day, so the tool is available on the day you have twelve videos to get through.</p>
     `,
   },
 
@@ -4494,7 +4494,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Once you have the transcript</h2>
       <p>The panel's own three-dot menu has a <strong>toggle timestamps</strong> option that strips the times before you copy, which saves deleting hundreds of lines by hand — see <a href="/blog/how-to-remove-timestamps-from-youtube-transcript">removing timestamps properly</a>. From there you can paste the text anywhere.</p>
-      <p>If what you actually want is the meaning rather than the raw text, <a href="${P}">YT Summarizer</a> handles retrieval and structuring in one step: paste the video URL and get an overview, key points and takeaways in about a minute, without opening the transcript panel at all. A free summary every day, then one-time credit packs from $9 that never expire.</p>
+      <p>If what you actually want is the meaning rather than the raw text, <a href="${P}">YT Summarizer</a> handles retrieval and structuring in one step: paste the video URL and get an overview, key points and takeaways in about a minute, without opening the transcript panel at all. A free summary every day, then $29 once for lifetime access.</p>
     `,
   },
 
@@ -4565,7 +4565,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Why web-based tools survive these restrictions</h2>
       <p>An extension needs installation rights, a compatible desktop browser, and permission to modify pages. Each is a control an administrator can withhold. A web app needs a browser tab and a reachable domain. That is a much smaller surface, which is why it keeps working in environments where extensions do not.</p>
-      <p><a href="${P}">YT Summarizer</a> runs entirely in the browser: paste a URL, get structured key points in about a minute, with nothing installed and no permissions to grant. It works on managed laptops where the extension store is locked, and on phones where extensions do not exist at all. A free summary every day, then one-time credit packs from $9 that never expire — and no subscription to expense.</p>
+      <p><a href="${P}">YT Summarizer</a> runs entirely in the browser: paste a URL, get structured key points in about a minute, with nothing installed and no permissions to grant. It works on managed laptops where the extension store is locked, and on phones where extensions do not exist at all. A free summary every day, then $29 once for lifetime access — and no subscription to expense.</p>
       <p>See also: <a href="/blog/summarize-youtube-video-without-extension">how to summarize YouTube without any extension</a>.</p>
     `,
   },
@@ -4620,7 +4620,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The lesson worth taking from this</h2>
       <p>An extension is a dependency on someone else's continued maintenance, on the browser vendor's platform decisions, and on YouTube not changing its markup. Three parties, any of whom can end your workflow without notice. If a tool is part of how you actually work, that is a lot of exposure for something you cannot influence.</p>
-      <p>Web apps have none of those dependencies. There is no manifest version, no store listing to be pulled, and no page injection to break when YouTube redesigns something. <a href="${P}">YT Summarizer</a> works from a URL in any browser — including on phones, where extensions do not run at all, and on managed devices where they cannot be installed. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire, so there is no subscription still billing you for a tool that stopped working.</p>
+      <p>Web apps have none of those dependencies. There is no manifest version, no store listing to be pulled, and no page injection to break when YouTube redesigns something. <a href="${P}">YT Summarizer</a> works from a URL in any browser — including on phones, where extensions do not run at all, and on managed devices where they cannot be installed. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day, so there is no subscription still billing you for a tool that stopped working.</p>
       <p>Related: <a href="/blog/summarize-youtube-video-without-extension">summarizing YouTube without an extension</a>.</p>
     `,
   },
@@ -4687,7 +4687,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>What works on every video that has captions</h2>
       <p>The advantage of a dedicated tool is coverage rather than cleverness. It does not depend on a rollout reaching your account, your country, or your device — if the video has a public transcript, it works.</p>
-      <p><a href="${P}">YT Summarizer</a> takes any public YouTube URL and returns an overview, key points and takeaways in about a minute, in any browser and on any device. It reads the full transcript rather than the opening portion, so long lectures and podcasts do not thin out halfway. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> takes any public YouTube URL and returns an overview, key points and takeaways in about a minute, in any browser and on any device. It reads the full transcript rather than the opening portion, so long lectures and podcasts do not thin out halfway. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>The one thing it cannot do is invent captions that do not exist — no tool can. That limit belongs to the video.</p>
     `,
   },
@@ -4725,7 +4725,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The alternative that does not move</h2>
       <p>A dedicated summarizer is not subject to any of this. It works on any public video with a transcript, in any country, on any device, for any account — because it is reading the caption track directly rather than waiting for a feature to be enabled for you.</p>
-      <p><a href="${P}">YT Summarizer</a> takes a URL and returns an overview, key points and takeaways in about a minute, saved to a library you can search later — which is the other thing YouTube's version does not do, since its output is not stored anywhere. A free summary every day, then one-time credit packs from $9, credits never expire, one credit per video of any length.</p>
+      <p><a href="${P}">YT Summarizer</a> takes a URL and returns an overview, key points and takeaways in about a minute, saved to a library you can search later — which is the other thing YouTube's version does not do, since its output is not stored anywhere. A free summary every day, then $29 once for lifetime access, with up to 20 summaries a day and every video counted as one, whatever its length.</p>
       <p>See also: <a href="/blog/youtube-ai-summary-not-working">YouTube's AI summary not working or not showing</a>, and <a href="/blog/youtube-summarizer-vs-youtube-built-in-ai">how the built-in feature compares to a dedicated tool</a>.</p>
     `,
   },
@@ -4757,7 +4757,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>If you are waiting because you want a summary</h2>
       <p>Everything downstream depends on that transcript. Summarizers, AI assistants and note tools all read the same caption track, so while it is processing, none of them will work on that video — and if it never generates, none of them ever will.</p>
-      <p>The practical move is to check for the transcript first rather than repeatedly retrying a tool. Once it exists, <a href="${P}">YT Summarizer</a> will turn the video into an overview, key points and takeaways in about a minute from the URL alone. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p>The practical move is to check for the transcript first rather than repeatedly retrying a tool. Once it exists, <a href="${P}">YT Summarizer</a> will turn the video into an overview, key points and takeaways in about a minute from the URL alone. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>Related: <a href="/blog/youtube-transcript-not-loading">transcript panel not loading</a>, and <a href="/blog/summarize-youtube-live-stream">why live streams have no transcript until they end</a>.</p>
     `,
   },
@@ -4794,7 +4794,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>If what you want is the meaning, not the text</h2>
       <p>A transcript is raw material — a one-hour video produces roughly 9,000 words of unpunctuated speech, which is not something anyone reads to save time.</p>
-      <p><a href="${P}">YT Summarizer</a> skips that step: paste the video URL and get an overview, key points and takeaways in about a minute, without opening the transcript panel at all. A free summary every day, then one-time packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> skips that step: paste the video URL and get an overview, key points and takeaways in about a minute, without opening the transcript panel at all. A free summary every day, then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>Related: <a href="/blog/youtube-transcript-button-missing">the transcript button missing on desktop and mobile</a>.</p>
     `,
   },
@@ -4836,7 +4836,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>That last step is the one people skip, and it separates "my browser is broken" from "this video has no captions" faster than anything else.</p>
 
       <h2>If you only wanted the summary</h2>
-      <p>You do not have to get the caption panel working yourself. <a href="${P}">YT Summarizer</a> retrieves the transcript server-side from the video URL, which sidesteps browser extensions, cache and most local interference entirely, then returns an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p>You do not have to get the caption panel working yourself. <a href="${P}">YT Summarizer</a> retrieves the transcript server-side from the video URL, which sidesteps browser extensions, cache and most local interference entirely, then returns an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>The one case it cannot help with is a video that genuinely has no captions — that limit belongs to the video and applies to every tool equally.</p>
     `,
   },
@@ -4869,7 +4869,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When it imports but the notebook is not what you wanted</h2>
       <p>NotebookLM is built for research across a corpus — several sources, cross-referenced, questioned over time. That is genuinely powerful and it is a lot of setup for one video you want the gist of. If the job is "tell me what is in this video so I can decide whether to watch it," a notebook is the wrong shape of tool.</p>
-      <p><a href="${P}">YT Summarizer</a> does the narrow version: paste a URL, get an overview, key points and takeaways in about a minute, saved to a searchable library. No notebook to create, no sources to manage. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> does the narrow version: paste a URL, get an overview, key points and takeaways in about a minute, saved to a searchable library. No notebook to create, no sources to manage. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>Related: <a href="/blog/notebooklm-youtube-not-working">NotebookLM not working with YouTube</a>, and <a href="/blog/how-to-use-notebooklm-for-youtube-videos">using NotebookLM for YouTube properly</a>.</p>
     `,
   },
@@ -4906,7 +4906,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Captions and transcripts are the same underlying track presented differently. If what you actually want is the text — to quote, search or paste somewhere — open the three-dot menu below the video and choose <strong>Show transcript</strong>, then use the panel's menu to toggle timestamps off before copying. See <a href="/blog/how-to-remove-timestamps-from-youtube-transcript">removing timestamps</a>, and <a href="/blog/youtube-transcript-not-loading">what to do when the panel will not load</a>.</p>
 
       <h2>If the goal was to avoid watching the whole thing</h2>
-      <p>Reading captions in real time still costs you the full runtime. <a href="${P}">YT Summarizer</a> turns the same caption track into an overview, key points and takeaways in about a minute from the URL — useful for deciding whether a two-hour video deserves two hours. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p>Reading captions in real time still costs you the full runtime. <a href="${P}">YT Summarizer</a> turns the same caption track into an overview, key points and takeaways in about a minute from the URL — useful for deciding whether a two-hour video deserves two hours. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
 
@@ -4944,7 +4944,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When a dedicated tool is simply less trouble</h2>
       <p>Every condition above exists because summarizing is bolted onto a browser. A web app has no sidebar to disable, no page-context permission to grant, no profile policy to run into, and works the same on a phone as on a desktop.</p>
-      <p><a href="${P}">YT Summarizer</a> takes a URL in any browser, reads the full transcript rather than the opening portion, and saves each summary to a searchable library. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire. It also has no fallback path that invents a summary from the description — if it cannot read the video, it tells you.</p>
+      <p><a href="${P}">YT Summarizer</a> takes a URL in any browser, reads the full transcript rather than the opening portion, and saves each summary to a searchable library. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day. It also has no fallback path that invents a summary from the description — if it cannot read the video, it tells you.</p>
       <p>Related: <a href="/blog/copilot-youtube-summary-not-working">Copilot not summarizing YouTube</a>, and <a href="/blog/youtube-summarizer-vs-copilot">a direct comparison of the two</a>.</p>
     `,
   },
@@ -4982,7 +4982,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When searching is the wrong approach</h2>
       <p>Find-in-page works when you know roughly what was said. It does not help with the more common question — "where in this two-hour video is the part that matters to me?" — because you cannot search for a term you have not thought of yet.</p>
-      <p>That is what a structured summary is for. <a href="${P}">YT Summarizer</a> returns an overview, key points and takeaways for the whole video in about a minute, so you can see what is covered before deciding where to look. A free summary every day, then one-time credit packs from $9, credits never expire, one credit per video of any length.</p>
+      <p>That is what a structured summary is for. <a href="${P}">YT Summarizer</a> returns an overview, key points and takeaways for the whole video in about a minute, so you can see what is covered before deciding where to look. A free summary every day, then $29 once for lifetime access, with up to 20 summaries a day and every video counted as one, whatever its length.</p>
       <p>Related: <a href="/blog/youtube-summarizer-with-timestamps">summaries with timestamps</a>, and <a href="/blog/youtube-video-too-long-how-to-get-key-points">getting key points from a long video</a>.</p>
     `,
   },
@@ -5026,7 +5026,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p><strong>Ask the creator.</strong> On smaller channels, a polite request for captions sometimes works — and it helps everyone else too.</p>
 
       <h2>For every other video</h2>
-      <p>Most videos do have captions, and for those the whole problem disappears. <a href="${P}">YT Summarizer</a> takes the URL, reads the full transcript rather than the opening portion, and returns an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire — one credit per video, so a three-hour lecture costs the same as a five-minute clip.</p>
+      <p>Most videos do have captions, and for those the whole problem disappears. <a href="${P}">YT Summarizer</a> takes the URL, reads the full transcript rather than the opening portion, and returns an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day — every video counts as one summary, so a three-hour lecture uses the same allowance as a five-minute clip.</p>
       <p>It cannot conjure captions that do not exist. Nothing can. But it removes the step of finding out the hard way, one tool at a time.</p>
     `,
   },
@@ -5090,7 +5090,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Why this matters more than it looks</h2>
       <p>A truncated transcript produces a truncated summary in every tool that reads it — and none of them warn you. You get a confident summary of the first hour of a two-hour video with nothing marking the cut. If you rely on summaries of long content, checking that the transcript reaches the end is worth the ten seconds. Related: <a href="/blog/youtube-summary-cut-off-long-videos">summaries cut off on long videos</a>.</p>
-      <p><a href="${P}">YT Summarizer</a> processes the full transcript rather than the opening portion, so where the captions are complete, the summary covers the whole video. Where the captions themselves have a gap, no tool can fill it — but at least the limit is the video's, not the tool's. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> processes the full transcript rather than the opening portion, so where the captions are complete, the summary covers the whole video. Where the captions themselves have a gap, no tool can fill it — but at least the limit is the video's, not the tool's. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>See also: <a href="/blog/youtube-transcript-not-loading">transcript not loading at all</a>.</p>
     `,
   },
@@ -5132,7 +5132,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>If you are copying it to paste into an AI tool</h2>
       <p>That whole workflow — find transcript, strip timestamps, select, copy, paste, prompt — takes four to six minutes per video once you include the fiddling. Fine occasionally, tedious as a habit, and the friction is why most people stop doing it. We put numbers on it in <a href="/blog/copying-youtube-transcript-to-chatgpt-wastes-time">why copying transcripts by hand wastes more time than you think</a>.</p>
-      <p><a href="${P}">YT Summarizer</a> collapses it to pasting a URL: it retrieves the transcript, reads all of it, and returns an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> collapses it to pasting a URL: it retrieves the transcript, reads all of it, and returns an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
 
@@ -5165,7 +5165,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Getting a summary in your language instead</h2>
       <p>There is a better path than reading translated captions: summarize from the original-language transcript and produce the summary in your language. That way the model works from the cleaner source text and does the language change once, as part of understanding the content, rather than translating errors line by line.</p>
-      <p><a href="${P}">YT Summarizer</a> reads the full transcript and returns an overview, key points and takeaways — a free summary every day, then one-time credit packs from $9 with credits that never expire. See also <a href="/blog/translate-and-summarize-youtube-videos">translating and summarizing YouTube videos</a> and <a href="/blog/youtube-summary-wrong-language">summaries coming back in the wrong language</a>.</p>
+      <p><a href="${P}">YT Summarizer</a> reads the full transcript and returns an overview, key points and takeaways — a free summary every day, then $29 once for lifetime access, with up to 20 summaries a day. See also <a href="/blog/translate-and-summarize-youtube-videos">translating and summarizing YouTube videos</a> and <a href="/blog/youtube-summary-wrong-language">summaries coming back in the wrong language</a>.</p>
       <p>The limit worth knowing: if the automatic captions are poor in the source language, everything downstream inherits that. No tool recovers words that were never recognised.</p>
     `,
   },
@@ -5201,7 +5201,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The related failure worth checking at the same time</h2>
       <p>Repetition and truncation often travel together, because both come from chunking. A summary that repeats the opening while saying nothing about the final hour has been both duplicated and cut off — see <a href="/blog/youtube-summary-cut-off-long-videos">summaries cut off on long videos</a> and <a href="/blog/youtube-summary-too-short">summaries that are too short or missing key points</a>.</p>
-      <p><a href="${P}">YT Summarizer</a> is built around long-video handling specifically: it processes the full transcript and returns a single structured summary — overview, key points, takeaways — rather than concatenated section summaries. A free summary every day, then one-time credit packs from $9, one credit per video of any length.</p>
+      <p><a href="${P}">YT Summarizer</a> is built around long-video handling specifically: it processes the full transcript and returns a single structured summary — overview, key points, takeaways — rather than concatenated section summaries. A free summary every day, then $29 once for lifetime access, with every video of any length counted as one summary.</p>
     `,
   },
 
@@ -5231,7 +5231,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>What is unaffected</h2>
       <p>Everything above is a consequence of the extension model. A web app has no extension to publish, no page to inject into, and no cross-site request from inside YouTube's page — so tracking prevention has nothing to prevent.</p>
-      <p><a href="${P}">YT Summarizer</a> runs in Safari exactly as it runs anywhere else: paste a URL, get an overview, key points and takeaways in about a minute. Nothing to install, no permissions to grant, and no reason to weaken your privacy settings to make it work. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> runs in Safari exactly as it runs anywhere else: paste a URL, get an overview, key points and takeaways in about a minute. Nothing to install, no permissions to grant, and no reason to weaken your privacy settings to make it work. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>Related: <a href="/blog/summarize-youtube-video-without-extension">summarizing YouTube without an extension</a>.</p>
     `,
   },
@@ -5264,7 +5264,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Before blaming the device, rule out the universal ones: the video has no caption track (check for <strong>Show transcript</strong>), it is private or age-restricted, it is very long and the summary is being truncated, or you have hit a free-tier limit. Those fail identically on every device. See <a href="/blog/youtube-no-transcript-available-fix">"no transcript available"</a>.</p>
 
       <h2>The setup worth having</h2>
-      <p><a href="${P}">YT Summarizer</a> runs in Safari on iPad with nothing installed, and uses the same account as your laptop — so a summary made on the iPad during a commute is in your library when you sit down at a desk. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> runs in Safari on iPad with nothing installed, and uses the same account as your laptop — so a summary made on the iPad during a commute is in your library when you sit down at a desk. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>Related: <a href="/blog/youtube-summarizer-not-working-iphone">the iPhone version of this problem</a>, and <a href="/blog/youtube-summarizer-not-working-safari">Safari-specific causes</a>.</p>
     `,
   },
@@ -5296,7 +5296,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When it is not worth the steps</h2>
       <p>The manual route costs four to six minutes per video. Reasonable for one video that matters; two hours across a backlog of twenty, which is why most people abandon it.</p>
-      <p><a href="${P}">YT Summarizer</a> only ever summarizes the transcript, so there is no fallback path that invents a summary from the description — if it cannot read the video, it says so. It processes the full transcript rather than the opening portion and saves each summary to a searchable library. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> only ever summarizes the transcript, so there is no fallback path that invents a summary from the description — if it cannot read the video, it says so. It processes the full transcript rather than the opening portion and saves each summary to a searchable library. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>Related: <a href="/blog/can-grok-summarize-youtube-videos">what Grok can and cannot do with YouTube</a>.</p>
     `,
   },
@@ -5327,7 +5327,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The trade-off worth naming</h2>
       <p>An AI browser observes your whole browsing session, which is a far broader privacy surface than a single-purpose tool that receives one URL at a time. That is a reasonable trade for some people and not for others, but it should be a decision rather than a side effect. We cover it in <a href="/blog/ai-browsers-vs-youtube-summarizers-atlas-comet">AI browsers versus YouTube summarizers</a>.</p>
-      <p>If you want video summaries specifically, <a href="${P}">YT Summarizer</a> works in whatever browser you already use, on any platform, with nothing to install and no session to observe. It reads the full transcript and saves each summary to a searchable library rather than leaving it in chat history. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p>If you want video summaries specifically, <a href="${P}">YT Summarizer</a> works in whatever browser you already use, on any platform, with nothing to install and no session to observe. It reads the full transcript and saves each summary to a searchable library rather than leaving it in chat history. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
 
@@ -5370,7 +5370,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>When prompting stops being worth it</h2>
       <p>This workflow costs four to six minutes per video once you include finding the transcript, stripping timestamps, pasting and prompting. Worth it for a video that matters. Not worth it twenty times, which is why most people stop.</p>
-      <p><a href="${P}">YT Summarizer</a> does the whole sequence from a URL — overview, key points and takeaways in about a minute, full transcript processed, saved to a searchable library. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> does the whole sequence from a URL — overview, key points and takeaways in about a minute, full transcript processed, saved to a searchable library. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
 
@@ -5422,7 +5422,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Structured summaries, saved library</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time credits from $9</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once for lifetime access</strong></td>
           </tr>
         </tbody>
       </table>
@@ -5440,7 +5440,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </ul>
 
       <h2>If you want summaries rather than transcripts</h2>
-      <p><a href="${P}">YT Summarizer</a> takes a URL and returns an overview, key points and takeaways in about a minute, processing the full transcript rather than the first slice, with everything saved to a searchable library. It is a web app, so it works on phones and locked-down laptops where extensions do not. A free summary every day, then $9 for 30, $19 for 200 or $49 for 1,000 — paid once, credits never expire.</p>
+      <p><a href="${P}">YT Summarizer</a> takes a URL and returns an overview, key points and takeaways in about a minute, processing the full transcript rather than the first slice, with everything saved to a searchable library. It is a web app, so it works on phones and locked-down laptops where extensions do not. A free summary every day, then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>And if you want the raw transcript instead, <a href="https://yttranscript.app">YT Transcript</a> extracts it free from a URL with no signup.</p>
     `,
   },
@@ -5481,7 +5481,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>If you are leaving because of the quotas</h2>
       <p>That is the most common reason people go looking for this page, and it is worth knowing the pattern before picking a replacement: plans marketed as unlimited frequently carry usage caps in the terms, which is what tends to produce the sense of having been misled. We documented it in <a href="/blog/notegpt-free-limits">NoteGPT's free plan limits</a> and <a href="/blog/notegpt-pricing">what NoteGPT's pricing actually includes</a>.</p>
-      <p>If you want to avoid the whole category of problem, the structural fix is not paying monthly at all. <a href="${P}">YT Summarizer</a> uses one-time credit packs — free daily summaries, then 30 for $9, 200 for $19 or 1,000 for $49. There is no subscription, nothing renews, credits never expire, and one credit covers a video of any length. Nothing to cancel later, which is the point.</p>
+      <p>If you want to avoid the whole category of problem, the structural fix is not paying monthly at all. <a href="${P}">YT Summarizer</a> charges once — free daily summaries, then $29 for lifetime access with up to 20 summaries a day. There is no subscription, nothing renews, and every video of any length counts as one summary. Nothing to cancel later, which is the point.</p>
       <p>See also: <a href="/blog/best-notegpt-alternative-2026">the best NoteGPT alternatives</a>.</p>
     `,
   },
@@ -5515,7 +5515,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Getting a cleaner source</h2>
       <p>If the automatic captions on a video are badly wrong and accuracy matters, running the audio through a modern speech-to-text tool often produces a much better transcript — recognition has improved considerably on accents and noise. That takes time, so reserve it for videos that justify it. Method in <a href="/blog/summarize-youtube-video-without-transcript">summarizing a video with no usable transcript</a>.</p>
-      <p>For everything else, <a href="${P}">YT Summarizer</a> reads the full transcript and returns an overview, key points and takeaways in about a minute — with the same honest limit as every tool in the category: it can only work with the words the captions contain. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.</p>
+      <p>For everything else, <a href="${P}">YT Summarizer</a> reads the full transcript and returns an overview, key points and takeaways in about a minute — with the same honest limit as every tool in the category: it can only work with the words the captions contain. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
     `,
   },
 
@@ -5588,7 +5588,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>So the sensible pattern is: use the no-signup path to judge whether the output is any good, and create an account only once you have decided it is worth keeping.</p>
 
       <h2>Which to pick</h2>
-      <p>For a one-off, Summarize.tech is the lowest-friction thing that exists — no account, no card, paragraph output. If you want structure rather than prose, <a href="${P}">YT Summarizer</a> gives one summary a day with no account at all: paste a URL, get an overview, key points and takeaways in about a minute. If you want more, one-time credit packs start at $9 — they add a saved, searchable library, the credits never expire, and there is no subscription.</p>
+      <p>For a one-off, Summarize.tech is the lowest-friction thing that exists — no account, no card, paragraph output. If you want structure rather than prose, <a href="${P}">YT Summarizer</a> gives one summary a day with no account at all: paste a URL, get an overview, key points and takeaways in about a minute. If you want more, lifetime access is $29 once — it adds up to 20 summaries a day and a saved, searchable library, with no subscription.</p>
       <p>Related: <a href="/blog/summarize-youtube-video-without-extension">summarizing without installing an extension</a>, and <a href="/blog/youtube-summarizer-no-subscription-no-weekly-limits">options with no subscription</a>.</p>
     `,
   },
@@ -5631,7 +5631,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>The honest recommendation</h2>
       <p>For a video that genuinely matters, use chapters and read the transcript. You will understand it better than any summary would let you, and you will catch the things summaries miss.</p>
-      <p>For triage across a backlog — deciding which of fifteen videos deserve your hour — that approach does not scale, and that is the case <a href="${P}">YT Summarizer</a> is for: paste a URL, get an overview, key points and takeaways in about a minute. One free summary a day with no account at all, then one-time credit packs from $9 that never expire. Use it to decide what to watch properly, and then watch it properly.</p>
+      <p>For triage across a backlog — deciding which of fifteen videos deserve your hour — that approach does not scale, and that is the case <a href="${P}">YT Summarizer</a> is for: paste a URL, get an overview, key points and takeaways in about a minute. One free summary a day with no account at all, then $29 once for lifetime access. Use it to decide what to watch properly, and then watch it properly.</p>
     `,
   },
 
@@ -5648,11 +5648,11 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     metaDescription: "Cheapest isn't the lowest sticker price — it's cost per summary at your actual usage. The real annual cost of every major option, and which is cheapest for how much you watch.",
     date: '2026-10-23',
     content: `
-      <p><strong>Quick answer:</strong> The cheapest option depends entirely on how many videos you summarize, and the headline price tells you almost nothing. A $5/month tool is cheaper than a $19 one-time pack for about two months, then it never is again. Work out your monthly volume first — the answer changes completely between 3 videos a month and 30.</p>
+      <p><strong>Quick answer:</strong> The cheapest option depends entirely on how many videos you summarize, and the headline price tells you almost nothing. A $5/month tool is cheaper than a $29 one-time price for about five months, then it never is again. Work out your monthly volume first — the answer changes completely between 3 videos a month and 30.</p>
 
       <h2>Free is genuinely cheapest, for some people</h2>
       <p>Start here honestly. If you summarize a handful of videos a month, you should pay nothing. Summarize.tech is free with no account and gives paragraph-style output. NotebookLM is free and more capable, at the cost of setting up a notebook per topic. YT Summarizer gives one free summary a day, no account needed.</p>
-      <p>At one or two videos a day, a daily free allowance covers you indefinitely. Anyone telling you to pay at that volume is selling something.</p>
+      <p>At one video a day, a daily free allowance covers you indefinitely. Anyone telling you to pay at that volume is selling something.</p>
 
       <h2>The comparison that actually matters: cost per summary</h2>
       <p>Sticker price hides the real number. Work it out at your own volume:</p>
@@ -5676,9 +5676,9 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
             <td style="padding: 0.75rem; border: 1px solid #ddd;">$540</td>
           </tr>
           <tr style="background: #fff8f9;">
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time credits</strong></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$9&ndash;$49 once</strong></td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$9&ndash;$49 once</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time lifetime access</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once</strong></td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once</strong></td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Free tools</td>
@@ -5687,7 +5687,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           </tr>
         </tbody>
       </table>
-      <p>The crossover against a typical subscription lands around month two or three. Past that, one-time credits are cheaper every single month, and the gap compounds.</p>
+      <p>The crossover against a typical subscription lands around month two to four. Past that, a one-time price is cheaper every single month, and the gap compounds.</p>
 
       <h2>Where "cheap" becomes expensive</h2>
       <ul>
@@ -5699,14 +5699,14 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>Cheapest by usage pattern</h2>
       <ul>
         <li><strong>About 1 video a day:</strong> free. A daily allowance covers this forever.</li>
-        <li><strong>Bursty — nothing, then a dozen in an afternoon:</strong> one-time credits. A daily allowance does not bank, and a subscription charges through your quiet months.</li>
-        <li><strong>Steady and heavy, every week, indefinitely:</strong> compare a large credit pack's cost per summary against the subscription's annual total. At 1,000 summaries for $49 that is 4.9 cents each, which most subscriptions do not beat.</li>
+        <li><strong>Bursty — nothing, then a dozen in an afternoon:</strong> a one-time price. A daily free allowance does not bank, and a subscription charges through your quiet months.</li>
+        <li><strong>Steady and heavy, every week, indefinitely:</strong> a one-time price, as long as it covers your busiest day. YT Summarizer's lifetime access allows up to 20 summaries a day; if you regularly need more than that in a single day, compare tools built for teams or bulk processing.</li>
         <li><strong>One-off, right now:</strong> free. Do not buy anything for a single video.</li>
       </ul>
 
       <h2>The honest answer</h2>
       <p>For most people reading this, the cheapest adequate option is free — and you should use it until you genuinely hit its limit rather than buying ahead of need.</p>
-      <p>When you do outgrow it, <a href="${P}">YT Summarizer</a> is free every day, then $9 for 30 summaries, $19 for 200 (9.5 cents each) or $49 for 1,000 (4.9 cents each). Paid once, credits never expire, nothing renews. Full workings in <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers actually cost</a>.</p>
+      <p>When you do outgrow it, <a href="${P}">YT Summarizer</a> is free every day, then $29 once for lifetime access: up to 20 summaries a day, forever. Nothing renews. Full workings in <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers actually cost</a>.</p>
     `,
   },
 
@@ -5721,7 +5721,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Check the tool's history before you decide anything. The number of summaries you genuinely made during the trial is the single most useful input, and it is almost always lower than it feels.</p>
       <ul>
         <li><strong>Under 10 in a month:</strong> you do not need a subscription. A free daily allowance covers you with room to spare.</li>
-        <li><strong>10&ndash;30:</strong> borderline. One-time credits almost certainly beat a monthly fee.</li>
+        <li><strong>10&ndash;30:</strong> borderline. A one-time price almost certainly beats a monthly fee.</li>
         <li><strong>30+ consistently:</strong> you are a genuine heavy user, and it is worth comparing annual totals properly.</li>
       </ul>
       <p>A trial inflates usage. You were testing it, which means you summarized things you would not normally bother with. Discount what you see by a third before projecting forward.</p>
@@ -5740,14 +5740,14 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>If you do pay, the model matters more than the price</h2>
       <p>The question is not which tool is cheapest this month. It is whether you want a recurring charge at all.</p>
       <p>A subscription makes sense if your usage is steady and heavy, every month, indefinitely. It is poor value if your usage is bursty, because you pay the same in the months you summarize nothing — and poor value if you are the kind of person who forgets to cancel, which is most people.</p>
-      <p>One-time credits invert that: you pay once, the credits sit there until used, and nothing renews. The trade is that you pay up front rather than monthly.</p>
+      <p>A one-time price inverts that: you pay once, quiet months cost nothing, and nothing renews. The trade is that you pay up front rather than monthly.</p>
 
       <h2>Avoiding this again in three months</h2>
       <p>Two habits. Put a calendar reminder two days before any trial ends, so you decide rather than default. And check the free tier <em>before</em> starting a trial — if the free tier would have covered you, the trial only ever existed to move you onto a plan.</p>
 
       <h2>What to do today</h2>
       <p>Nothing, if you can help it. Let the trial lapse, use a free option for a fortnight, and see whether you actually miss it. Genuine need will be obvious within two weeks, and you will be deciding with evidence instead of a countdown timer.</p>
-      <p>If you want structured output without a recurring charge, <a href="${P}">YT Summarizer</a> is free every day — one summary a day, no account needed — then one-time packs from $9 that never expire. There is nothing to cancel, which is rather the point. See also <a href="/blog/out-of-free-summaries-what-next">what to do when you run out of free summaries</a>.</p>
+      <p>If you want structured output without a recurring charge, <a href="${P}">YT Summarizer</a> is free every day — one summary a day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day. There is nothing to cancel, which is rather the point. See also <a href="/blog/out-of-free-summaries-what-next">what to do when you run out of free summaries</a>.</p>
     `,
   },
 
@@ -5790,15 +5790,15 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">10&ndash;30, in bursts</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">A small credit pack &mdash; daily allowances don't bank</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">A one-time paid plan &mdash; free daily allowances don't bank</td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">30&ndash;100</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">A mid-size pack, or compare annual subscription totals</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">A one-time plan beats a subscription here; check its daily limit covers your busiest day</td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">100+</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">Largest pack, lowest cost per summary</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">A plan whose daily limit sits above your busiest day &mdash; 20 a day is about 600 a month</td>
           </tr>
         </tbody>
       </table>
@@ -5808,7 +5808,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Buy behind your usage, not ahead of it</h2>
       <p>The sensible order is: use the free tier until it genuinely gets in your way, note how often that happens over a month, then buy the smallest thing that fixes it. Upgrading later costs nothing. Buying a year of capacity you never use costs the whole year.</p>
-      <p>If it helps to have the arithmetic: <a href="${P}">YT Summarizer</a> is free every day, then $9 for 30 summaries (30 cents each), $19 for 200 (9.5 cents) or $49 for 1,000 (4.9 cents). Credits never expire, so buying slightly more than you need is not wasted — but buying a subscription you under-use is.</p>
+      <p>If it helps to have the arithmetic: <a href="${P}">YT Summarizer</a> is free every day, then $29 once for lifetime access, with up to 20 summaries a day. At 10 summaries a month that works out to about 24 cents each in the first year and less every year after — and unlike a subscription you under-use, quiet months cost nothing.</p>
       <p>See also: <a href="/blog/ytsummarizer-pricing-is-it-worth-it">is it worth paying at all</a>.</p>
     `,
   },
@@ -5848,11 +5848,11 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Extensions do not run on iOS, do not exist for Chrome on Android, and cannot be installed on managed work or school machines. If any of those describe you, an extension-based tool will keep failing regardless of its quality. Covered in <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a>.</p>
 
       <h2>7. Prefer the model that can't trap you again</h2>
-      <p>If you are leaving because of a recurring charge, the structural fix is not a cheaper subscription — it is not having one. One-time credits cannot auto-renew, cannot be forgotten, and cannot increase in price next year on something you already bought.</p>
+      <p>If you are leaving because of a recurring charge, the structural fix is not a cheaper subscription — it is not having one. A one-time price cannot auto-renew, cannot be forgotten, and cannot go up next year on something you already bought.</p>
 
       <h2>Test before you pay</h2>
       <p>Run your three most typical videos through the new tool on its free tier — ideally including one long one — and compare against the specific failure you wrote down in step 3. If it does not clearly fix that, you are about to switch into the same problem.</p>
-      <p><a href="${P}">YT Summarizer</a> is free every day for exactly this kind of testing — one summary a day with no account at all — then one-time packs from $9 with credits that never expire and nothing to cancel later.</p>
+      <p><a href="${P}">YT Summarizer</a> is free every day for exactly this kind of testing — one summary a day with no account at all — then $29 once for lifetime access, with up to 20 summaries a day and nothing to cancel later.</p>
     `,
   },
 
@@ -5895,7 +5895,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Any tool that makes those hard to answer has told you something useful.</p>
 
       <h2>What the honest version looks like</h2>
-      <p><a href="${P}">YT Summarizer</a> answers all six on one page: free every day, then $9 for 30 summaries, $19 for 200 or $49 for 1,000. One credit per video of any length — a three-hour lecture costs the same as a five-minute clip. Nothing renews, credits never expire, and there is a 30-day money-back guarantee. The $9 pack is the worst value per summary of the three, and we say so on the <a href="/blog/ytsummarizer-pricing-is-it-worth-it">pricing page</a> rather than letting you work it out afterwards.</p>
+      <p><a href="${P}">YT Summarizer</a> answers the pricing questions on one page: free every day, then $29 once for lifetime access. The cap is written next to the price — up to 20 summaries a day — rather than buried in the terms. Every video counts as one summary whatever its length, so a three-hour lecture uses the same allowance as a five-minute clip. Nothing renews, and there is a 30-day money-back guarantee if you've used fewer than 3 summaries. Why the daily limit exists is explained in the <a href="/blog/ytsummarizer-pricing-is-it-worth-it">pricing breakdown</a>, so you don't discover it afterwards.</p>
     `,
   },
 
@@ -5935,7 +5935,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Across this category the recurring frustration is not security, it is quotas appearing on plans people believed were unlimited, and subscriptions proving harder to cancel than to start. Neither makes a tool unsafe — but both are worth knowing before you hand over a card. We documented the specifics in <a href="/blog/notegpt-free-limits">NoteGPT's free plan limits</a>, <a href="/blog/notegpt-pricing">what its pricing includes</a>, and <a href="/blog/cancel-notegpt-subscription">how to cancel</a>.</p>
 
       <h2>If the permissions are what concerns you</h2>
-      <p>Use something that never asks for them. <a href="${P}">YT Summarizer</a> is a web app — nothing installed, no page access, no extension permissions to grant, and you can try it without an account at all: one free summary a day with no sign-up at all. Then one-time packs from $9 with no subscription to cancel later.</p>
+      <p>Use something that never asks for them. <a href="${P}">YT Summarizer</a> is a web app — nothing installed, no page access, no extension permissions to grant, and you can try it without an account at all: one free summary a day with no sign-up at all. Then $29 once for lifetime access with no subscription to cancel later.</p>
       <p>That is a narrower trade, not a claim that extensions are unsafe. It just means there is less to evaluate.</p>
     `,
   },
@@ -5951,14 +5951,13 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>At ten a month the price barely matters. At a hundred it is the whole question. Work out what each option costs per summary at <em>your</em> volume:</p>
       <ul>
         <li>A $15/month subscription at 100 summaries is 15 cents each — and $180 a year, forever.</li>
-        <li>A 1,000-credit pack at $49 is 4.9 cents each, paid once.</li>
-        <li>A 200-credit pack at $19 is 9.5 cents each.</li>
+        <li>A $29 one-time plan at 100 summaries a month is under 2.5 cents each in the first year, and less every year after.</li>
       </ul>
-      <p>The direction of the comparison reverses with volume: subscriptions get cheaper per summary the more you use them, one-time credits are fixed. Which wins depends on whether your heavy use is permanent or a phase.</p>
+      <p>Both get cheaper per summary the more you use them, but only one keeps charging. A subscription costs the same every month whether your heavy use is permanent or a phase; a one-time price is paid once either way.</p>
 
       <h2>2. Caps are the real constraint</h2>
       <p>This is where heavy users actually get stopped. Daily allowances do not bank, so a tool offering two a day gives you 60 a month in theory and zero on the Sunday you want to process fifteen. Weekly caps are worse for burst work. Monthly quotas are fine until the 25th.</p>
-      <p>If your work is bursty — research sprints, exam periods, content weeks — the cap's <em>shape</em> matters more than its size. Covered in <a href="/blog/out-of-free-summaries-what-next">how each tool handles running out</a>.</p>
+      <p>Paid plans have ceilings too, so check the daily limit against your busiest day rather than your average one. If your work is bursty — research sprints, exam periods, content weeks — the cap's <em>shape</em> matters more than its size. Covered in <a href="/blog/out-of-free-summaries-what-next">how each tool handles running out</a>.</p>
 
       <h2>3. Long-video truncation compounds</h2>
       <p>A tool that quietly summarizes only the first portion of long videos is a minor annoyance once and a systematic data-quality problem across a hundred videos — you end up with a library of summaries that are confidently wrong about the back half of everything. Test this deliberately before committing at volume. See <a href="/blog/youtube-summary-cut-off-long-videos">why summaries get cut off</a>.</p>
@@ -5978,7 +5977,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </ol>
 
       <h2>The arithmetic</h2>
-      <p>At genuinely heavy, permanent use, the honest comparison is a large credit pack against a subscription's multi-year total. <a href="${P}">YT Summarizer</a> is $49 for 1,000 summaries — 4.9 cents each, one credit per video regardless of length, credits that never expire, everything saved to a searchable library, and no cap to hit mid-session. Against a $15/month subscription that is roughly four months to break even and free thereafter.</p>
+      <p>At genuinely heavy, permanent use, the honest comparison is a one-time price against a subscription's multi-year total. <a href="${P}">YT Summarizer</a> is $29 once for lifetime access: up to 20 summaries a day (about 600 a month), one summary per video regardless of length, and everything saved to a searchable library. Against a $15/month subscription that is two months to break even and free thereafter. The limit to check is the daily one: if your busiest days run past 20 videos, it will slow you down on those days, and a tool built for bulk processing may suit you better.</p>
       <p>If your heavy use is a phase rather than permanent, that gap widens further, because a subscription keeps charging after the phase ends.</p>
     `,
   },
@@ -5993,7 +5992,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>You do not need to pay if…</h2>
       <ul>
         <li><strong>You summarize fewer than about ten videos a month.</strong> A daily free allowance covers this with room to spare, forever.</li>
-        <li><strong>Your usage is spread evenly.</strong> One or two a day is exactly what free daily tiers are sized for.</li>
+        <li><strong>Your usage is spread evenly.</strong> About one a day is exactly what free daily tiers are sized for.</li>
         <li><strong>You mostly want the gist.</strong> Summarize.tech is free, needs no account, and gives you a readable paragraph.</li>
         <li><strong>You only need the text.</strong> YouTube's own transcript is free: three-dot menu under the video, Show transcript, toggle timestamps off. No tool required.</li>
         <li><strong>You are doing this once.</strong> Do not buy anything for a single video.</li>
@@ -6013,17 +6012,17 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>Buy the smallest thing that fixes the problem you actually hit. Upgrading later costs nothing; a year of unused capacity costs the year. And prefer a model that cannot charge you after you stop caring — the most common regret in this category is not overpaying once, it is a subscription that quietly ran for eight months past the point of usefulness.</p>
 
       <h2>The honest recommendation</h2>
-      <p>Start free and stay there until it genuinely gets in your way. <a href="${P}">YT Summarizer</a> gives one summary a day with no account at all — no card, no trial that expires, nothing that converts into a charge. If you outgrow it, packs start at $9 and the credits never expire.</p>
+      <p>Start free and stay there until it genuinely gets in your way. <a href="${P}">YT Summarizer</a> gives one summary a day with no account at all — no card, no trial that expires, nothing that converts into a charge. If you outgrow it, lifetime access is $29 once, with up to 20 summaries a day.</p>
       <p>We would rather you used the free tier for a year than bought something you did not need. The arithmetic is in <a href="/blog/how-many-youtube-summaries-do-you-need">how many summaries you actually need</a> and <a href="/blog/cheapest-youtube-summarizer-2026">what the cheapest option really is</a>.</p>
     `,
   },
   'aisumvid-vs-ytsummarizer': {
-    title: "AISumvid vs YT Summarizer (2026): $29 Lifetime Deal or Pay-Once Credits?",
+    title: "AISumvid vs YT Summarizer (2026): Two $29 Lifetime Deals Compared",
     date: '2026-11-07',
-    metaDescription: "AISumvid sells a $29 lifetime plan with 3 free videos a day. YT Summarizer sells credit packs from $9 that never expire. Which costs less for how you use it.",
+    metaDescription: "Both sell a $29 lifetime plan. AISumvid: 3 free videos a day, no daily cap. YT Summarizer: 20 a day, a refund policy and a known maker. Which to pick.",
     content: `
-      <p><strong>Quick answer:</strong> AISumvid and YT Summarizer both summarize a YouTube video from a pasted link, and neither needs a monthly subscription. AISumvid gives you 3 free videos a day and sells a $29 one-time lifetime plan with unlimited videos a day. YT Summarizer gives you 1 free summary a day and sells one-time credit packs: $9 for 30 summaries, $19 for 200 or $49 for 1,000, and the credits never expire. If you summarize several videos every day and are happy to bet on a small company, AISumvid's lifetime plan works out cheaper. If you summarize a few videos a week, YT Summarizer costs less and asks for less up front.</p>
-      <p>Prices and limits below were checked on each tool's own site in November 2026.</p>
+      <p><strong>Quick answer:</strong> AISumvid and YT Summarizer both summarize a YouTube video from a pasted link, neither needs a monthly subscription, and both sell lifetime access for $29 once. The differences are in the details. AISumvid gives you 3 free videos a day and says its lifetime plan has unlimited videos a day. YT Summarizer gives you 1 free summary a day and its lifetime plan allows up to 20 a day, but it comes from a named maker, states a refund policy and saves every summary to a searchable library. If you'd summarize more than 20 videos on some days, AISumvid fits better. If you'd rather know who you're paying and have a way to get your money back, pick YT Summarizer.</p>
+      <p>Prices and limits below were checked on each tool's own site in November 2026. YT Summarizer's were updated in December 2026, when it replaced its credit packs with lifetime access.</p>
 
       <h2>What each tool is</h2>
       <p><strong>AISumvid</strong> (aisumvid.com) is a web app. You paste a YouTube URL, it reads the video's transcript, and it returns a TL;DR, key points and a summary, with a history of the videos you've done. Its site says the free tier needs no sign-up. The homepage doesn't name the company behind it, and it doesn't state limits on video length or languages.</p>
@@ -6033,54 +6032,55 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <table>
         <tr><th>Factor</th><th>AISumvid</th><th>YT Summarizer</th></tr>
         <tr><td>Free use</td><td>3 videos a day</td><td>1 summary a day, no account or card</td></tr>
-        <tr><td>Paid model</td><td>Lifetime: $29 once (shown as "Today Only", down from $99)</td><td>Credit packs, once: $9 for 30, $19 for 200, $49 for 1,000</td></tr>
-        <tr><td>Limit after paying</td><td>Unlimited videos a day</td><td>One credit per summary; credits never expire</td></tr>
+        <tr><td>Paid model</td><td>Lifetime: $29 once (shown as "Today Only", down from $99)</td><td>Lifetime: $29 once</td></tr>
+        <tr><td>Limit after paying</td><td>Unlimited videos a day</td><td>Up to 20 summaries a day</td></tr>
         <tr><td>Monthly plan</td><td>$8 a month, marked "Coming Soon"</td><td>None</td></tr>
         <tr><td>Output</td><td>TL;DR, key points, summary</td><td>Key points, takeaways, full summary</td></tr>
+        <tr><td>Saved summaries</td><td>A history of the videos you've done</td><td>Every summary saved to a searchable library</td></tr>
         <tr><td>Refund policy</td><td>Not mentioned on the homepage</td><td>Full refund within 30 days if you've used fewer than 3 summaries</td></tr>
         <tr><td>Who runs it</td><td>Not named on the homepage</td><td>The maker of YTTranscript</td></tr>
       </table>
 
-      <h2>The real question: a lifetime deal or credits?</h2>
-      <p>A lifetime plan is a bet on two things: that you'll use the tool a lot, and that the company keeps it running. AISumvid's $29 covers unlimited daily videos for as long as the service exists, and its site says future Pro features are included. The same page leans on scarcity ("Only 92 of 100 lifetime slots left") and urgency ("Today Only"), and it doesn't say who runs the service, which makes the second half of that bet hard to judge. Read its terms page before you buy.</p>
-      <p>Credits don't depend on that bet. You pay for a fixed number of summaries, they never expire, and you only buy more once you've used them. If you stop summarizing videos, nothing is wasted. YT Summarizer itself ran a $29 lifetime offer in early 2026 and replaced it with credit packs, so if you see a $29 lifetime price quoted for YT Summarizer, it's out of date. For more on the trade-off, see <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
+      <h2>Same price, different bets</h2>
+      <p>A lifetime plan is a bet on two things: that you'll use the tool a lot, and that the company keeps it running. The first half is the same for both. At $29, either plan pays for itself against a typical $9–15 a month subscription within two or three months.</p>
+      <p>The second half is where they differ. AISumvid's page leans on scarcity ("Only 92 of 100 lifetime slots left") and urgency ("Today Only"), and it doesn't say who runs the service, which makes it hard to judge how long it will last. Read its terms page before you buy. YT Summarizer names its maker, shows its price without a countdown, and gives a full refund within 30 days if you've used fewer than 3 summaries.</p>
+      <p>YT Summarizer sold one-time credit packs for most of 2026 and replaced them with lifetime access in December 2026, so if you see $9, $19 or $49 packs quoted for it, they're out of date. For more on the trade-off, see <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
 
-      <h2>What it costs at your usage</h2>
-      <p>YT Summarizer works out at 30 cents a summary on the $9 pack, 9.5 cents on the $19 pack and 4.9 cents on the $49 pack. At the $19-pack rate, $29 is worth about 300 summaries. So AISumvid's lifetime plan only saves you money once you've summarized a few hundred videos, and only if it's still running by then.</p>
+      <h2>The daily limit is the main difference</h2>
+      <p>At the same $29, the comparison comes down to how many videos you summarize on your busiest day. AISumvid says its lifetime plan has no daily cap. YT Summarizer's allows up to 20 a day, which is about 600 a month.</p>
       <ul>
-        <li><strong>A few videos a week:</strong> either free tier may cover you. If it doesn't, YT Summarizer's $9 pack of 30 lasts months.</li>
-        <li><strong>About one a day:</strong> 300 summaries is most of a year. Credits cost less unless you're sure you'll keep going past that.</li>
-        <li><strong>Three or more a day:</strong> you'd pass 300 summaries in about three months. AISumvid's lifetime plan wins on price here, as long as the service lasts.</li>
+        <li><strong>A few videos a week:</strong> either free tier may cover you, and AISumvid's 3 a day stretches further than YT Summarizer's 1.</li>
+        <li><strong>Several a day, most days:</strong> both lifetime plans cover you. Choose on who runs it, the refund policy and the output.</li>
+        <li><strong>More than 20 on some days</strong> (bulk research, a whole course in one sitting): AISumvid, as long as the service lasts.</li>
       </ul>
       <p>If you're not sure which group you're in, <a href="/blog/how-many-youtube-summaries-do-you-need">this estimate of how many summaries you actually need</a> helps.</p>
 
       <h2>Where AISumvid is better</h2>
       <ul>
         <li><strong>A bigger free tier.</strong> 3 videos a day against YT Summarizer's 1. If two or three free summaries a day covers you, start there.</li>
-        <li><strong>No counting on the paid plan.</strong> The lifetime plan has no daily cap, so a heavy day costs nothing extra.</li>
-        <li><strong>The lowest price at high volume,</strong> provided the service keeps running.</li>
+        <li><strong>No daily cap on the paid plan.</strong> Its lifetime plan says unlimited videos a day; YT Summarizer's stops at 20.</li>
+        <li><strong>Future features included,</strong> according to its site, which says future Pro features come with the lifetime plan.</li>
       </ul>
 
       <h2>Where YT Summarizer is better</h2>
       <ul>
-        <li><strong>A lower entry price.</strong> $9 gets you 30 summaries, with no lifetime commitment.</li>
-        <li><strong>Less to lose.</strong> Unused credits never expire, and you can get a full refund within 30 days if you've used fewer than 3 summaries.</li>
-        <li><strong>A known maker.</strong> It comes from the same maker as YTTranscript, and the pricing is stated plainly with no countdown.</li>
-        <li><strong>Long videos cost the same.</strong> A two-hour podcast uses one credit, just like a five-minute clip (see <a href="/blog/how-to-summarize-a-2-hour-youtube-video-in-under-5-minutes">summarizing a 2-hour video</a>).</li>
+        <li><strong>A stated refund policy.</strong> You can get a full refund within 30 days if you've used fewer than 3 summaries.</li>
+        <li><strong>A known maker.</strong> It comes from the same maker as YTTranscript, and the price is stated plainly with no countdown.</li>
+        <li><strong>A searchable library.</strong> Every summary is saved, so you can find a video again months later instead of scrolling a history.</li>
       </ul>
 
       <h2>Verdict</h2>
-      <p><strong>Pick AISumvid</strong> if you summarize several videos every day, its 3 free a day would cover your quieter days, and you're comfortable that a $29 lifetime plan depends on a small company you can't identify staying in business.</p>
-      <p><strong>Pick YT Summarizer</strong> if you summarize a handful of videos a week, you'd rather start at $9 than commit to a lifetime plan, or you want a stated refund policy. <a href="${P}">Try YT Summarizer free</a>: your first summary each day needs no account. For every option ranked by real cost, see <a href="/blog/cheapest-youtube-summarizer-2026">the cheapest YouTube summarizer in 2026</a>.</p>
+      <p><strong>Pick AISumvid</strong> if you summarize more than 20 videos on some days, or its 3 free a day would cover you, and you're comfortable that a lifetime plan depends on a company you can't identify staying in business.</p>
+      <p><strong>Pick YT Summarizer</strong> if 20 a day is plenty, and you want a named maker, a stated refund policy and a searchable library of everything you've summarized. <a href="${P}">Try YT Summarizer free</a>: your first summary each day needs no account. For every option ranked by real cost, see <a href="/blog/cheapest-youtube-summarizer-2026">the cheapest YouTube summarizer in 2026</a>.</p>
     `,
   },
   'tubeonai-vs-ytsummarizer': {
-    title: "TubeOnAI vs YT Summarizer (2026): Lifetime Deal, Subscription or Pay-Once?",
+    title: "TubeOnAI vs YT Summarizer (2026): Subscription or a $29 Lifetime Deal?",
     date: '2026-11-07',
-    metaDescription: "TubeOnAI's $59 AppSumo lifetime deal is sold out, so it now costs $9 to $29 a month. YT Summarizer is pay-once from $9. Which fits, and when TubeOnAI wins.",
+    metaDescription: "TubeOnAI's $59 AppSumo lifetime deal is sold out, so it now costs $9 to $29 a month. YT Summarizer is $29 once for lifetime access. When each one wins.",
     content: `
-      <p><strong>Quick answer:</strong> TubeOnAI is a broad content platform that summarizes YouTube videos, podcasts, PDFs and articles, and can summarize new uploads from channels you follow automatically. Its $59 lifetime deal on AppSumo was sold out in November 2026, and its own pricing page lists a free plan plus subscriptions from $9 a month or $80 a year. YT Summarizer does one job, summarizing a YouTube video when you ask, for one-time packs of $9 for 30 summaries, $19 for 200 or $49 for 1,000. If you want one tool for videos, podcasts and documents with channel auto-summaries, pick TubeOnAI. If you just want YouTube videos summarized when you need them, without a subscription, YT Summarizer costs less.</p>
-      <p>All prices below were checked on TubeOnAI's pricing page, its AppSumo listing and ytsummarizer.app in November 2026.</p>
+      <p><strong>Quick answer:</strong> TubeOnAI is a broad content platform that summarizes YouTube videos, podcasts, PDFs and articles, and can summarize new uploads from channels you follow automatically. Its $59 lifetime deal on AppSumo was sold out in November 2026, and its own pricing page lists a free plan plus subscriptions from $9 a month or $80 a year. YT Summarizer does one job, summarizing a YouTube video when you ask, for $29 once, which buys lifetime access to up to 20 summaries a day. If you want one tool for videos, podcasts and documents with channel auto-summaries, pick TubeOnAI. If you just want YouTube videos summarized when you need them, without a subscription, YT Summarizer costs less.</p>
+      <p>All prices below were checked on TubeOnAI's pricing page, its AppSumo listing and ytsummarizer.app in November 2026. YT Summarizer's were updated in December 2026, when it replaced its credit packs with lifetime access.</p>
 
       <h2>What each tool is</h2>
       <p><strong>TubeOnAI</strong> covers YouTube videos, podcasts, PDFs and documents, articles and uploads. You can subscribe to channels so their new videos are summarized for you, turn a summary into a blog post, thread or newsletter, translate it, or listen to it as audio. Its AppSumo listing also includes a Chrome extension and mobile apps.</p>
@@ -6090,9 +6090,9 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <table>
         <tr><th>Factor</th><th>TubeOnAI</th><th>YT Summarizer</th></tr>
         <tr><td>Free use</td><td>Free plan: 400 credits, 3 channel subscriptions</td><td>1 summary a day, no account or card</td></tr>
-        <tr><td>Paid plans</td><td>$9, $19 or $29 a month ($80, $170 or $260 a year), each with a 7-day free trial</td><td>One-time packs: $9 for 30, $19 for 200, $49 for 1,000</td></tr>
-        <tr><td>Lifetime deal</td><td>AppSumo: $59, $149 and $379 tiers, sold out in November 2026</td><td>No lifetime plan; credits never expire</td></tr>
-        <tr><td>What one credit buys</td><td>Not stated on the pricing page</td><td>One summary of one video, any length</td></tr>
+        <tr><td>Paid plans</td><td>$9, $19 or $29 a month ($80, $170 or $260 a year), each with a 7-day free trial</td><td>Lifetime access: $29 once, up to 20 summaries a day</td></tr>
+        <tr><td>Lifetime deal</td><td>AppSumo: $59, $149 and $379 tiers, sold out in November 2026</td><td>Yes: $29 once, available now</td></tr>
+        <tr><td>What one credit buys</td><td>Not stated on the pricing page</td><td>No credits; each video counts as one summary, any length</td></tr>
         <tr><td>Sources</td><td>YouTube, podcasts, PDFs, articles, uploads</td><td>YouTube videos with captions</td></tr>
         <tr><td>Channel auto-summaries</td><td>Yes</td><td>No</td></tr>
         <tr><td>Where it runs</td><td>Web, Chrome extension, mobile apps</td><td>Web app in any browser</td></tr>
@@ -6102,7 +6102,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>If you've seen TubeOnAI quoted at "$59 lifetime", that's an AppSumo deal. In November 2026 the AppSumo page showed it as sold out, with a "Notify me when it returns" button. The tiers were $59 for 3,000 credits a month and 3 channel subscriptions, $149 for 10,000 credits and 10 channels, and $379 for 60,000 credits and unlimited channels, with a 60-day refund window and a 4.0 rating from 52 reviews. AppSumo deals sometimes come back, so check before you count on it. Until then, TubeOnAI's own pricing page offers subscriptions only.</p>
 
       <h2>What it costs over a year</h2>
-      <p>The cheapest paid TubeOnAI plan is $80 a year on annual billing, or $108 a year if you pay $9 monthly. Someone summarizing 15 YouTube videos a month, 180 in a year, can cover that with YT Summarizer's $19 pack of 200, and the leftover credits carry over because they never expire. Someone summarizing 80 videos a month, almost 1,000 a year, can cover it with the $49 pack of 1,000.</p>
+      <p>The cheapest paid TubeOnAI plan is $80 a year on annual billing, or $108 a year if you pay $9 monthly, and it renews every year. YT Summarizer's lifetime access is $29 once and covers up to 20 summaries a day, so someone summarizing 15 videos a month and someone summarizing 80 pay the same $29, with nothing to renew.</p>
       <p>TubeOnAI's pricing page doesn't say how many credits one video uses, so its 400 free credits and 10,000 monthly credits are hard to translate into a number of videos. Test it on your usual videos during the free trial before you commit. The general pattern is covered in <a href="/blog/youtube-summarizer-hidden-costs">the hidden costs of YouTube summarizers</a>.</p>
 
       <h2>Where TubeOnAI is better</h2>
@@ -6115,10 +6115,10 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
 
       <h2>Where YT Summarizer is better</h2>
       <ul>
-        <li><strong>No subscription.</strong> You pay once, from $9, and credits never expire.</li>
-        <li><strong>A clear unit.</strong> One credit is one summary, whatever the video's length, so you always know what a pack covers.</li>
+        <li><strong>No subscription.</strong> You pay $29 once for lifetime access.</li>
+        <li><strong>A clear limit.</strong> Up to 20 summaries a day, whatever the videos' length, so you always know what you're getting.</li>
         <li><strong>Nothing to set up.</strong> No extension, no app and no account for your free daily summary.</li>
-        <li><strong>Cheaper for occasional use.</strong> If you summarize a few videos a week, a $9 or $19 pack can last a year. See <a href="/blog/do-you-need-to-pay-for-youtube-summarizer">whether you need to pay at all</a>.</li>
+        <li><strong>Cheaper over time.</strong> $29 once is less than four months of TubeOnAI's cheapest monthly plan, and less than half its cheapest annual one. See <a href="/blog/do-you-need-to-pay-for-youtube-summarizer">whether you need to pay at all</a>.</li>
       </ul>
 
       <h2>Verdict</h2>
@@ -6127,12 +6127,12 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     `,
   },
   'strawberry-vs-ytsummarizer': {
-    title: "Strawberry vs YT Summarizer (2026): $199 Lifetime Extension or Pay-Once Credits?",
+    title: "Strawberry vs YT Summarizer (2026): A $199 or a $29 Lifetime Deal?",
     date: '2026-11-07',
-    metaDescription: "Strawberry is a YouTube Chrome extension with hover summaries, $5 to $12 a month or $199 lifetime. YT Summarizer is a web app with packs from $9. Which to pick.",
+    metaDescription: "Strawberry is a YouTube Chrome extension with hover summaries, $5 to $12 a month or $199 lifetime. YT Summarizer is a web app at $29 lifetime. Which to pick.",
     content: `
-      <p><strong>Quick answer:</strong> Strawberry is a Chrome extension that summarizes videos while you browse YouTube.com. Hover over a thumbnail for a quick summary, or open a detailed summary with timestamps, and on Pro you can chat with a video or a whole channel. Its free plan gives you 3 hover summaries and 3 detailed summaries a day, on videos under 15 and 60 minutes. Pro costs $5 a month billed annually or $12 billed monthly, and a lifetime plan costs $199 once. YT Summarizer is a web app with no extension: 1 free summary a day, then one-time packs of $9 for 30 summaries, $19 for 200 or $49 for 1,000. Strawberry suits people who browse YouTube in desktop Chrome every day. YT Summarizer is cheaper unless you summarize thousands of videos.</p>
-      <p>Prices and limits below were checked on strawberry.tube and ytsummarizer.app in November 2026.</p>
+      <p><strong>Quick answer:</strong> Strawberry is a Chrome extension that summarizes videos while you browse YouTube.com. Hover over a thumbnail for a quick summary, or open a detailed summary with timestamps, and on Pro you can chat with a video or a whole channel. Its free plan gives you 3 hover summaries and 3 detailed summaries a day, on videos under 15 and 60 minutes. Pro costs $5 a month billed annually or $12 billed monthly, and a lifetime plan costs $199 once. YT Summarizer is a web app with no extension: 1 free summary a day, then $29 once for lifetime access with up to 20 summaries a day. Strawberry suits people who browse YouTube in desktop Chrome every day. YT Summarizer costs less: its lifetime plan is $170 cheaper than Strawberry's.</p>
+      <p>Prices and limits below were checked on strawberry.tube and ytsummarizer.app in November 2026. YT Summarizer's were updated in December 2026, when it replaced its credit packs with lifetime access.</p>
 
       <h2>What each tool is</h2>
       <p><strong>Strawberry</strong> lives inside YouTube.com as a Chrome extension. Its standout feature is hover summaries: you see what a video covers before you click it. Detailed summaries add timestamps, and Pro adds chat with videos and channels, support for videos up to 12 hours, hover summaries on Shorts and detailed summaries on mobile. It doesn't work in incognito mode, and you sign in with email or Google.</p>
@@ -6143,15 +6143,15 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><th>Factor</th><th>Strawberry</th><th>YT Summarizer</th></tr>
         <tr><td>Form</td><td>Chrome extension on YouTube.com</td><td>Web app in any browser, phones included</td></tr>
         <tr><td>Free use</td><td>3 hover summaries a day (videos under 15 min) and 3 detailed summaries a day (under 60 min)</td><td>1 summary a day of any length, no account or card</td></tr>
-        <tr><td>Paid plans</td><td>Pro: $5 a month billed annually, or $12 monthly</td><td>One-time packs: $9 for 30, $19 for 200, $49 for 1,000</td></tr>
-        <tr><td>Lifetime</td><td>$199 once</td><td>No lifetime plan; credits never expire</td></tr>
-        <tr><td>Long videos</td><td>Up to 12 hours on Pro</td><td>Any length, one credit per video</td></tr>
+        <tr><td>Paid plans</td><td>Pro: $5 a month billed annually, or $12 monthly</td><td>Lifetime access only: $29 once</td></tr>
+        <tr><td>Lifetime</td><td>$199 once</td><td>$29 once, up to 20 summaries a day</td></tr>
+        <tr><td>Long videos</td><td>Up to 12 hours on Pro</td><td>Any length, counted as one summary</td></tr>
         <tr><td>Extras</td><td>Hover summaries, chat with videos and channels</td><td>Key points, takeaways and a full summary</td></tr>
       </table>
 
       <h2>Is the $199 lifetime plan worth it?</h2>
       <p>Measured against Strawberry's own pricing, $199 equals a little over three years of Pro on annual billing ($60 a year). If you know you'll use Strawberry daily for longer than that, the lifetime plan pays for itself, and it adds priority support and early access to new features. Paying monthly is the most expensive way to use it: $12 a month is $144 a year, more than twice the annual rate. If Strawberry is your pick, annual billing or the lifetime plan are the sensible options.</p>
-      <p>Measured against YT Summarizer, $199 is a lot of summaries: about 2,000 at the $19-pack rate of 9.5 cents each, or about 4,000 at the $49-pack rate of 4.9 cents. Few people summarize that many videos, which is why most readers who just want summaries will spend less with credits. <a href="/blog/how-many-youtube-summaries-do-you-need">Estimate your real monthly number</a> before you buy either.</p>
+      <p>Measured against YT Summarizer, $199 is almost seven times the price of its $29 lifetime plan. Strawberry's extra money buys real features — hover summaries in the feed, chat with channels, timestamps — so the question is whether you'd use them, not just how many summaries you need. <a href="/blog/how-many-youtube-summaries-do-you-need">Estimate your real monthly number</a> before you buy either.</p>
 
       <h2>Where Strawberry is better</h2>
       <ul>
@@ -6166,12 +6166,12 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <li><strong>No extension.</strong> It works on phones, on managed laptops and in Safari, Firefox or Edge as well as Chrome. More on this in <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a>.</li>
         <li><strong>No length caps on the free summary.</strong> A two-hour lecture uses the same free daily summary as a short clip, while Strawberry's free detailed summaries stop at 60 minutes.</li>
         <li><strong>No sign-in for the free summary.</strong> See <a href="/blog/youtube-summarizer-no-sign-up">which summarizers genuinely work with no sign-up</a>.</li>
-        <li><strong>Pay once, from $9.</strong> No monthly plan and no $199 commitment.</li>
+        <li><strong>$29 once.</strong> No monthly plan, and a lifetime plan at about a seventh of Strawberry's price.</li>
       </ul>
 
       <h2>Verdict</h2>
       <p><strong>Pick Strawberry</strong> if you browse YouTube in desktop Chrome every day and want summaries in the feed and chat with channels. The lifetime plan makes sense only if you're sure you'll use it daily for three years or more.</p>
-      <p><strong>Pick YT Summarizer</strong> if you want a summary without installing anything, on any device, and you'd rather pay once from $9 than monthly. <a href="${P}">Try YT Summarizer free</a>: your first summary each day needs no account. To compare every pricing model, see <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription summarizers</a>.</p>
+      <p><strong>Pick YT Summarizer</strong> if you want a summary without installing anything, on any device, and you'd rather pay $29 once than monthly. <a href="${P}">Try YT Summarizer free</a>: your first summary each day needs no account. To compare every pricing model, see <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription summarizers</a>.</p>
     `,
   },
   'youtube-summary-with-chatgpt-and-claude-vs-ytsummarizer': {
@@ -6179,7 +6179,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     date: '2026-11-07',
     metaDescription: "Two Chrome extensions share the name YouTube Summary with ChatGPT & Claude. What each does, what the $19.99 lifetime unlocks, and when YT Summarizer is simpler.",
     content: `
-      <p><strong>Quick answer:</strong> Two different Chrome extensions are called "YouTube Summary with ChatGPT &amp; Claude". The well-known one is Glasp's, which its Chrome Web Store listing describes as free and which has over a million users. The other is sold at youtubesummaryapp.com: a separate, much smaller extension, with 656 users in November 2026, whose free version opens your summary in ChatGPT or Claude and whose $19.99 one-time upgrade shows summaries on the YouTube page using your own OpenAI or Anthropic API key. YT Summarizer is a web app that needs no extension, no chatbot and no API key: 1 free summary a day, then one-time packs from $9. If you already use ChatGPT or Claude in desktop Chrome, a free extension is hard to beat. If you want a finished summary on any device without the extra steps, YT Summarizer is simpler.</p>
+      <p><strong>Quick answer:</strong> Two different Chrome extensions are called "YouTube Summary with ChatGPT &amp; Claude". The well-known one is Glasp's, which its Chrome Web Store listing describes as free and which has over a million users. The other is sold at youtubesummaryapp.com: a separate, much smaller extension, with 656 users in November 2026, whose free version opens your summary in ChatGPT or Claude and whose $19.99 one-time upgrade shows summaries on the YouTube page using your own OpenAI or Anthropic API key. YT Summarizer is a web app that needs no extension, no chatbot and no API key: 1 free summary a day, then $29 once for lifetime access. If you already use ChatGPT or Claude in desktop Chrome, a free extension is hard to beat. If you want a finished summary on any device without the extra steps, YT Summarizer is simpler.</p>
       <p>Details below come from each extension's Chrome Web Store listing, youtubesummaryapp.com and ytsummarizer.app, checked in November 2026.</p>
 
       <h2>Two extensions, one name</h2>
@@ -6192,7 +6192,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tr><th>Factor</th><th>Glasp's extension</th><th>youtubesummaryapp.com extension</th><th>YT Summarizer</th></tr>
         <tr><td>Publisher</td><td>Glasp Inc.</td><td>Owner of youtubesummaryapp.com</td><td>The maker of YTTranscript</td></tr>
         <tr><td>Form</td><td>Chrome extension</td><td>Chrome extension</td><td>Web app, any browser, phones included</td></tr>
-        <tr><td>Price</td><td>Free, per its listing</td><td>Free; $19.99 one-time upgrade</td><td>1 free summary a day; packs of $9, $19 or $49, once</td></tr>
+        <tr><td>Price</td><td>Free, per its listing</td><td>Free; $19.99 one-time upgrade</td><td>1 free summary a day; $29 once for lifetime access (up to 20 a day)</td></tr>
         <tr><td>Who writes the summary</td><td>Powered by ChatGPT and Claude</td><td>ChatGPT or Claude in a new tab; your own API key after the upgrade</td><td>YT Summarizer, with no chatbot or key</td></tr>
         <tr><td>Chrome Web Store users</td><td>Over 1 million</td><td>656</td><td>Not an extension</td></tr>
       </table>
@@ -6212,8 +6212,8 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <ul>
         <li><strong>No setup.</strong> <a href="${P}">YT Summarizer</a> needs no extension, no chatbot account and no API key. See <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a>.</li>
         <li><strong>Any device.</strong> Chrome on a phone doesn't run extensions; YT Summarizer works on a phone the same as on a laptop.</li>
-        <li><strong>A predictable cost.</strong> One credit per video, whatever its length, from $9 for 30 summaries, with no API bills.</li>
-        <li><strong>A saved library.</strong> Every summary is saved and searchable once you buy a pack.</li>
+        <li><strong>A predictable cost.</strong> $29 once for up to 20 summaries a day, whatever the videos' length, with no API bills.</li>
+        <li><strong>A saved library.</strong> Every summary is saved and searchable with lifetime access.</li>
       </ul>
 
       <h2>Verdict</h2>
@@ -6225,26 +6225,26 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   'pay-as-you-go-youtube-summarizers': {
     title: "Pay-As-You-Go YouTube Summarizers: Cost per Video (2026)",
     date: '2026-11-08',
-    metaDescription: "YouTube summarizers that sell credits, not subscriptions: YT Summarizer, AI Takeaway, Condensr and Bite compared by real cost per video and per hour, Nov 2026.",
+    metaDescription: "AI Takeaway, Condensr and Bite sell credits, not subscriptions. Real cost per video compared, plus YT Summarizer's $29 one-time alternative. Dec 2026.",
     content: `
-      <p><strong>Quick answer:</strong> Four YouTube summarizers sell credits instead of a subscription: YT Summarizer, AI Takeaway, Condensr and Bite. YT Summarizer is the cheapest per video once you go past a starter pack: 9.5 cents a summary on its $19 pack and 4.9 cents on its $49 pack, for a video of any length, and the credits never expire. AI Takeaway has the better small pack, at about 20 cents a video for $10. Condensr and Bite charge by the length of the video, so a long podcast costs more, but Condensr transcribes the audio itself and works on videos that have no captions.</p>
-      <p>Prices and limits below were checked on each tool's own site in November 2026.</p>
+      <p><strong>Quick answer:</strong> Three YouTube summarizers sell credits instead of a subscription: AI Takeaway, Condensr and Bite. AI Takeaway has the best small pack, at about 20 cents a video for $10. Condensr and Bite charge by the length of the video, so a long podcast costs more, but Condensr transcribes the audio itself and works on videos that have no captions. If what you really want is to avoid a subscription, there's a fourth option that isn't pay-as-you-go at all: <a href="${P}">YT Summarizer</a> charges $29 once for lifetime access, with up to 20 summaries a day for a video of any length, so the more you use it, the less each summary costs.</p>
+      <p>Prices and limits below were checked on each tool's own site in November 2026. YT Summarizer's were updated in December 2026, when it replaced its credit packs with lifetime access.</p>
 
-      <h2>Two ways to charge for a summary</h2>
-      <p>Pay-as-you-go summarizers split into two camps, and the split matters more than the sticker price.</p>
+      <h2>Three ways to charge for a summary</h2>
+      <p>Summarizers without a subscription split into three camps, and the split matters more than the sticker price.</p>
       <ul>
-        <li><strong>Per video.</strong> <a href="${P}">YT Summarizer</a> charges one credit per video, whatever its length. AI Takeaway charges 10 credits per takeaway, and its site doesn't mention charging more for longer videos.</li>
+        <li><strong>Per video.</strong> AI Takeaway charges 10 credits per takeaway, and its site doesn't mention charging more for longer videos.</li>
         <li><strong>Per minute of video.</strong> Condensr sizes its packs in hours: 10 credits cover up to 5 hours, which works out to about 30 minutes per credit. Bite charges 0.6 credits per minute, rounded up, with a 10-credit minimum, so a 60-minute video costs 36 credits.</li>
+        <li><strong>Once.</strong> YT Summarizer charges $29 one time for lifetime access: up to 20 summaries a day, with each video counted as one summary whatever its length.</li>
       </ul>
       <p>For a ten-minute clip the difference is small. For a three-hour podcast or a full lecture it decides the bill.</p>
 
       <h2>Side by side</h2>
       <table>
         <tr><th>Factor</th><th>YT Summarizer</th><th>AI Takeaway</th><th>Condensr</th><th>Bite</th></tr>
-        <tr><td>Smallest pack</td><td>$9 for 30 summaries</td><td>$10 for 500 credits (about 50 takeaways)</td><td>$5 for 10 credits (up to 5 hours of video)</td><td>Not listed on its site</td></tr>
-        <tr><td>Largest pack</td><td>$49 for 1,000 summaries</td><td>$60 for 4,000 credits (about 400 takeaways)</td><td>$100 for 400 credits (up to 200 hours)</td><td>Not listed on its site</td></tr>
-        <tr><td>How a video is charged</td><td>1 credit, any length</td><td>10 credits per takeaway</td><td>About 1 credit per 30 minutes</td><td>0.6 credits a minute, 10-credit minimum</td></tr>
-        <tr><td>Credits expire?</td><td>Never</td><td>Never</td><td>Never</td><td>Not stated</td></tr>
+        <tr><td>Price</td><td>$29 once for lifetime access</td><td>$10 for 500 credits (about 50 takeaways) up to $60 for 4,000 credits (about 400)</td><td>$5 for 10 credits (up to 5 hours of video) up to $100 for 400 credits (up to 200 hours)</td><td>Not listed on its site</td></tr>
+        <tr><td>How a video is charged</td><td>1 of your 20 a day, any length</td><td>10 credits per takeaway</td><td>About 1 credit per 30 minutes</td><td>0.6 credits a minute, 10-credit minimum</td></tr>
+        <tr><td>Credits expire?</td><td>No credits; access is lifetime</td><td>Never</td><td>Never</td><td>Not stated</td></tr>
         <tr><td>Free to try</td><td>1 summary a day, no account</td><td>10 free credits on a new account</td><td>5 free credits, no card</td><td>Free account to read summaries</td></tr>
         <tr><td>Needs captions?</td><td>Yes, a public video with a transcript</td><td>Yes, videos without captions are refunded</td><td>No, it uses its own transcription</td><td>Not stated</td></tr>
         <tr><td>Follow-up questions</td><td>Not listed on its site</td><td>1 credit per question</td><td>Included</td><td>1 credit per question on a pack</td></tr>
@@ -6252,35 +6252,35 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </table>
 
       <h2>What a video actually costs</h2>
-      <p>Here is the cost of one video at three lengths, from the cheapest pack rate to the most expensive. Condensr's site sizes its packs in hours rather than stating a rule per video, so its column assumes about 30 minutes per credit. Bite doesn't publish its pack prices, so its column is in credits.</p>
+      <p>Here is the cost of one video at three lengths, from the cheapest pack rate to the most expensive. Condensr's site sizes its packs in hours rather than stating a rule per video, so its column assumes about 30 minutes per credit. Bite doesn't publish its pack prices, so its column is in credits. YT Summarizer has no per-video price, so its column spreads $29 over a year at 10 and at 50 summaries a month.</p>
       <table>
         <tr><th>Video</th><th>YT Summarizer</th><th>AI Takeaway</th><th>Condensr</th><th>Bite</th></tr>
-        <tr><td>10-minute explainer</td><td>4.9&ndash;30 cents</td><td>15&ndash;20 cents</td><td>About 25&ndash;50 cents</td><td>10 credits</td></tr>
-        <tr><td>1-hour lecture</td><td>4.9&ndash;30 cents</td><td>15&ndash;20 cents</td><td>About 50 cents&ndash;$1</td><td>36 credits</td></tr>
-        <tr><td>3-hour podcast</td><td>4.9&ndash;30 cents</td><td>15&ndash;20 cents</td><td>About $1.50&ndash;$3</td><td>108 credits</td></tr>
+        <tr><td>10-minute explainer</td><td>About 5&ndash;24 cents</td><td>15&ndash;20 cents</td><td>About 25&ndash;50 cents</td><td>10 credits</td></tr>
+        <tr><td>1-hour lecture</td><td>About 5&ndash;24 cents</td><td>15&ndash;20 cents</td><td>About 50 cents&ndash;$1</td><td>36 credits</td></tr>
+        <tr><td>3-hour podcast</td><td>About 5&ndash;24 cents</td><td>15&ndash;20 cents</td><td>About $1.50&ndash;$3</td><td>108 credits</td></tr>
       </table>
-      <p>YT Summarizer's range is 30 cents a summary on the $9 pack, 9.5 cents on the $19 pack and 4.9 cents on the $49 pack. AI Takeaway's is 20 cents on its $10 pack, about 17 cents on $25 and 15 cents on $60, before any follow-up questions, which use credits too. If you mostly summarize long videos, a flat per-video price is the single biggest saving available; see <a href="/blog/how-to-summarize-a-2-hour-youtube-video-in-under-5-minutes">how to summarize a 2-hour video</a>.</p>
+      <p>YT Summarizer's cost per video falls the more you use it, and keeps falling after the first year because nothing renews. AI Takeaway's is 20 cents on its $10 pack, about 17 cents on $25 and 15 cents on $60, before any follow-up questions, which use credits too. If you mostly summarize long videos, a price that doesn't depend on length is the single biggest saving available; see <a href="/blog/how-to-summarize-a-2-hour-youtube-video-in-under-5-minutes">how to summarize a 2-hour video</a>.</p>
 
-      <h2>Which pack fits your volume</h2>
+      <h2>Which fits your volume</h2>
       <ul>
-        <li><strong>A few videos a month:</strong> use the free allowances first. YT Summarizer gives one summary a day with no account, while AI Takeaway's 10 credits and Condensr's 5 are one-off. If you want to pay a little, AI Takeaway's $10 pack gets you more videos than YT Summarizer's $9 pack: about 50 against 30.</li>
-        <li><strong>Roughly 50 to 200 videos:</strong> YT Summarizer's $19 pack of 200 is the cheapest per video here, at 9.5 cents. AI Takeaway's $25 pack buys about 150.</li>
-        <li><strong>Hundreds of videos:</strong> YT Summarizer's $49 pack of 1,000 works out at 4.9 cents a video, against 15 cents on AI Takeaway's largest pack.</li>
+        <li><strong>A few videos a month:</strong> use the free allowances first. YT Summarizer gives one summary a day with no account, while AI Takeaway's 10 credits and Condensr's 5 are one-off. If you want to pay a little, AI Takeaway's $10 pack (about 50 videos) is the cheapest way in.</li>
+        <li><strong>More than about 150 to 200 videos in total:</strong> YT Summarizer's $29 costs less than buying the same number of videos from AI Takeaway's packs, and it never needs topping up.</li>
+        <li><strong>Hundreds of videos:</strong> YT Summarizer, as long as your busiest day stays under 20. At 50 videos a month, $29 works out at about 5 cents a video in the first year, against 15 cents on AI Takeaway's largest pack.</li>
         <li><strong>Videos with no captions, or from TikTok and Instagram:</strong> Condensr, the only one here that transcribes the audio itself.</li>
       </ul>
       <p>Not sure of your volume? <a href="/blog/how-many-youtube-summaries-do-you-need">This estimate of how many summaries you need</a> takes a minute.</p>
 
       <h2>Where each one wins</h2>
-      <p><strong>YT Summarizer</strong> has the lowest cost per video from its $19 pack up, charges a three-hour podcast the same as a short clip, needs no account for the daily free summary and nothing to install. You can get a full refund within 30 days if you've used fewer than 3 summaries. Its limits: it needs the video to have a transcript, and its site doesn't list follow-up questions or timestamps.</p>
+      <p><strong>YT Summarizer</strong> is the only one here you pay for once. It counts a three-hour podcast the same as a short clip, needs no account for the daily free summary, and has nothing to install. You can get a full refund within 30 days if you've used fewer than 3 summaries. Its limits: it needs the video to have a transcript, it allows up to 20 summaries a day, and its site doesn't list follow-up questions or timestamps.</p>
       <p><strong>AI Takeaway</strong> has the best small pack and the richest output per video: timestamped takeaways that link to moments in the video, a searchable transcript, and follow-up questions at 1 credit each. It also works as a Chrome extension, and it gives the credits back if a video can't be processed.</p>
       <p><strong>Condensr</strong> is the one to pick when captions are missing or wrong. It runs its own transcription, takes videos up to 8 hours, imports whole playlists, labels who said what, and works on TikTok, Instagram, X, Vimeo and Twitch as well as YouTube. Students with a .edu email get 25% more credits on every pack. You pay for that by the hour.</p>
       <p><strong>Bite</strong> charges by the minute with a 10-credit minimum, lets you read existing summaries for free, and has a mobile app. Its site doesn't list pack prices or say whether credits expire, so check both at sign-up before you compare it on cost.</p>
 
       <h2>Verdict</h2>
-      <p><strong>Pick YT Summarizer</strong> if you summarize more than about 50 videos, or long podcasts and lectures that have captions, and you want the lowest cost per video with credits that never expire.</p>
+      <p><strong>Pick YT Summarizer</strong> if you'll summarize more than about 150 videos over the time you use it, or long podcasts and lectures that have captions, and you'd rather pay once than keep buying credits.</p>
       <p><strong>Pick AI Takeaway</strong> if you only need a small pack, or you want timestamped takeaways and to ask the video questions.</p>
       <p><strong>Pick Condensr</strong> if your videos have no captions, come from TikTok or Instagram, or run longer than a few hours, and paying by the hour is acceptable.</p>
-      <p>If you'd rather pay once for unlimited use, that's a lifetime deal rather than pay-as-you-go; see <a href="/blog/aisumvid-vs-ytsummarizer">AISumvid's $29 lifetime plan compared</a>. For subscriptions and free tools ranked by real cost, see <a href="/blog/cheapest-youtube-summarizer-2026">the cheapest YouTube summarizer in 2026</a>. Or <a href="${P}">try YT Summarizer free</a>: your first summary each day needs no account.</p>
+      <p>For another one-time option, see <a href="/blog/aisumvid-vs-ytsummarizer">AISumvid's $29 lifetime plan compared</a>. For subscriptions and free tools ranked by real cost, see <a href="/blog/cheapest-youtube-summarizer-2026">the cheapest YouTube summarizer in 2026</a>. Or <a href="${P}">try YT Summarizer free</a>: your first summary each day needs no account.</p>
     `,
   },
   // ===== Batch 8 (Nov 2026): from 28-day GSC data =====
@@ -6325,7 +6325,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>A message like "error loading captions" is a different problem — a failed request rather than a hidden layer. That's covered step by step in <a href="/blog/youtube-error-loading-captions">YouTube "error loading captions"</a> and <a href="/blog/youtube-captions-not-working">why YouTube captions stop working</a>.</p>
 
       <h2>When you just want what was said</h2>
-      <p>If you were turning subtitles on to skim the content rather than to watch along, <a href="${P}">YT Summarizer</a> turns the same caption track into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then one-time packs from $9.</p>
+      <p>If you were turning subtitles on to skim the content rather than to watch along, <a href="${P}">YT Summarizer</a> turns the same caption track into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then $29 once for lifetime access.</p>
     `,
   },
 
@@ -6424,7 +6424,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       </ul>
 
       <h2>When you just want each video summarized</h2>
-      <p>If the goal is deciding which videos in a course or series are worth watching, NotebookLM is a heavy tool for it. <a href="${P}">YT Summarizer</a> takes one video link at a time and returns an overview, key points and takeaways in about a minute, saved to a searchable library with any credit pack. One summary a day is free with no account needed. More on working through a series in <a href="/blog/cant-summarize-youtube-playlist">why playlists can't be summarized directly</a> and <a href="/blog/how-to-use-notebooklm-for-youtube-videos">using NotebookLM for YouTube</a>.</p>
+      <p>If the goal is deciding which videos in a course or series are worth watching, NotebookLM is a heavy tool for it. <a href="${P}">YT Summarizer</a> takes one video link at a time and returns an overview, key points and takeaways in about a minute, saved to a searchable library with lifetime access. One summary a day is free with no account needed. More on working through a series in <a href="/blog/cant-summarize-youtube-playlist">why playlists can't be summarized directly</a> and <a href="/blog/how-to-use-notebooklm-for-youtube-videos">using NotebookLM for YouTube</a>.</p>
     `,
   },
 
@@ -6446,7 +6446,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           </tr>
         </thead>
         <tbody>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;">Structured YouTube summaries, long videos</td><td style="padding: 0.75rem; border: 1px solid #ddd;">1 free a day, then one-time packs from $9</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;">Structured YouTube summaries, long videos</td><td style="padding: 0.75rem; border: 1px solid #ddd;">1 free a day, then $29 once for lifetime access</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Quick free gist, no account</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NotebookLM</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Research across several videos</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Transcript + ChatGPT</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Custom prompts, full control</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free, manual</td></tr>
@@ -6466,7 +6466,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <p>…most of what you summarize is articles and web pages. It's built for that, and a YouTube-specific tool won't help with written content. Many people use one tool for articles and another for video.</p>
 
       <h2>For YouTube specifically</h2>
-      <p><a href="${P}">YT Summarizer</a> reads the full transcript of any public video with captions and returns an overview, key points and takeaways in about a minute. One summary a day is free with no account needed; after that, packs are $9 for 30, $19 for 200 or $49 for 1,000 — paid once, credits never expire. More in <a href="/blog/switching-youtube-summarizer-what-to-check">switching summarizers: what to check first</a>.</p>
+      <p><a href="${P}">YT Summarizer</a> reads the full transcript of any public video with captions and returns an overview, key points and takeaways in about a minute. One summary a day is free with no account needed; after that, lifetime access is $29 once, with up to 20 summaries a day. More in <a href="/blog/switching-youtube-summarizer-what-to-check">switching summarizers: what to check first</a>.</p>
     `,
   },
 
@@ -6519,10 +6519,10 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
   // ===== Batch 7: decision-stage intent =====
   'cheapest-youtube-summarizer-2026': [
     { q: `What is the cheapest YouTube summarizer?`, a: `For most people, free. Summarize.tech needs no account, NotebookLM is free, and some tools give a free summary every day indefinitely. If you summarize fewer than about ten videos a month, paying anything is poor value.` },
-    { q: `Is a subscription or a one-time pack cheaper?`, a: `Depends how long you use it. A subscription is cheaper for the first two or three months and never again after that. One-time credits are fixed — a $19 pack of 200 summaries is 9.5 cents each whenever you use them, against $96 to $180 a year for a typical subscription.` },
-    { q: `How do I work out which is cheapest for me?`, a: `Compare cost per summary at your real monthly volume, not the headline price. An $8/month plan used for three videos in a slow month is $2.67 per summary. Fixed credits don't have that problem.` },
+    { q: `Is a subscription or a one-time price cheaper?`, a: `Depends how long you use it. A subscription is cheaper for the first few months and never again after that. A one-time price is fixed — YT Summarizer's lifetime access is $29 once, against $96 to $180 a year for a typical subscription.` },
+    { q: `How do I work out which is cheapest for me?`, a: `Compare cost per summary at your real monthly volume, not the headline price. An $8/month plan used for three videos in a slow month is $2.67 per summary. A one-time price doesn't have that problem: the more you use it, the less each summary costs.` },
     { q: `Where does "cheap" become expensive?`, a: `Three places: paying monthly for bursty usage, annual plans that auto-renew after you've stopped using them, and quotas written into plans marketed as unlimited. All three cost more than the sticker price suggests.` },
-    { q: `What does YT Summarizer cost?`, a: `Free every day — 1 summary a day, no account needed. Then $9 for 30 summaries, $19 for 200 (9.5 cents each) or $49 for 1,000 (4.9 cents each). Paid once, credits never expire.` },
+    { q: `What does YT Summarizer cost?`, a: `Free every day — 1 summary a day, no account needed. Then $29 once for lifetime access, with up to 20 summaries a day. Nothing renews.` },
   ],
   'youtube-summarizer-free-trial-ended': [
     { q: `My summarizer trial ended — do I have to pay?`, a: `Probably not. Check how many summaries you actually made during the trial; most people use far fewer than they expect. Under about ten a month and a free daily allowance covers you permanently.` },
@@ -6558,7 +6558,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
   ],
   'youtube-summarizer-for-heavy-users': [
     { q: `What's the best YouTube summarizer for heavy use?`, a: `At 50+ videos a month, output quality converges across tools and four other things decide it: cost per summary at your volume, whether long videos are handled in full, whether you hit a cap mid-session, and whether you can find a summary again months later.` },
-    { q: `Is a subscription or credits better at high volume?`, a: `Depends whether your heavy use is permanent or a phase. Subscriptions get cheaper per summary the more you use them; one-time credits are fixed. A $49 pack of 1,000 is 4.9 cents each against roughly $180 a year for a $15/month plan — about four months to break even, free thereafter.` },
+    { q: `Is a subscription or a one-time price better at high volume?`, a: `Depends whether your heavy use is permanent or a phase, and whether your busiest day fits under any daily limit. YT Summarizer's lifetime access is $29 once for up to 20 summaries a day, against roughly $180 a year for a $15/month plan — about two months to break even, free thereafter.` },
     { q: `Why do caps matter more than cap size?`, a: `Because the shape decides whether you get stopped. A daily allowance of two gives 60 a month in theory and zero on the Sunday you want fifteen, since it doesn't bank. For bursty work — research sprints, exam periods — shape matters more than size.` },
     { q: `What should I test before committing at volume?`, a: `Run your longest typical video and check the summary covers the ending; run ten in one sitting and see whether you hit anything; search for something from the first summary a week later; and work out cost per summary at your real volume over two years.` },
   ],
@@ -6575,7 +6575,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `What's the difference between "free" and "no signup"?`, a: `Free means you don't pay. No signup means you don't hand over an email. Most tools offer the first and not the second — which is why people hit a registration wall after already choosing a tool and pasting their link.` },
     { q: `Can I summarize a YouTube video without any tool at all?`, a: `You can get the text: open the three-dot menu below the video, choose Show transcript, then toggle timestamps off in the panel's own menu before copying. That needs no account. It gives you a transcript rather than a summary — about 9,000 words for an hour of video.` },
     { q: `What do I give up by not creating an account?`, a: `Nothing is saved, so the summary disappears when you close the tab; allowances are smaller, since an account is what the free tier is buying; and there is no searchable history, which is where a summary tool's value compounds over months.` },
-    { q: `How many free summaries can I get without an account?`, a: `With YT Summarizer, one per day with no account at all, refreshing daily and forever. Beyond that, one-time credit packs start at $9, never expire, and add a saved, searchable library.` },
+    { q: `How many free summaries can I get without an account?`, a: `With YT Summarizer, one per day with no account at all, refreshing daily and forever. Beyond that, lifetime access is $29 once, with up to 20 summaries a day and a saved, searchable library.` },
   ],
   'summarize-youtube-video-without-ai': [
     { q: `How do I summarize a YouTube video without AI?`, a: `Five methods: use the creator's chapter markers, read the description and pinned comment, skim the transcript instead of watching, raise playback speed, and check the top comments for a timestamped breakdown. Chapters are the best of these because the outline was written by the person who made the video.` },
@@ -6597,14 +6597,14 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `How do I copy a YouTube transcript without timestamps?`, a: `Open the transcript panel's own three-dot menu (separate from the video's) and choose Toggle timestamps. The times disappear and the text reflows into paragraphs, so what you copy is clean prose rather than hundreds of timestamped lines.` },
     { q: `Why did only part of the transcript paste?`, a: `The panel renders long transcripts in sections, so only the rendered portion gets selected. Scroll to the bottom of the panel first so the whole transcript exists, then select and copy.` },
     { q: `Why did nothing paste at all?`, a: `An extension may be interfering with clipboard access — test in an incognito window with extensions disabled. If formatting came along instead, paste as plain text with Ctrl+Shift+V or Cmd+Shift+V.` },
-    { q: `Is there a faster way than copying transcripts by hand?`, a: `The full manual workflow costs four to six minutes per video. YT Summarizer collapses it to pasting a URL — it retrieves the transcript, reads all of it, and returns an overview, key points and takeaways in about a minute. free summaries every day, then packs from $9.` },
+    { q: `Is there a faster way than copying transcripts by hand?`, a: `The full manual workflow costs four to six minutes per video. YT Summarizer collapses it to pasting a URL — it retrieves the transcript, reads all of it, and returns an overview, key points and takeaways in about a minute. free summaries every day, then lifetime access for $29.` },
   ],
   'youtube-auto-translate-captions-wrong': [
     { q: `Why are my YouTube captions being translated when I didn't ask?`, a: `Auto-translate is a sticky setting. Once enabled for one video it stays on for every video afterwards, including ones already in your language. Clear the target language in the player's Subtitles/CC settings.` },
     { q: `Why do auto-translated captions read like nonsense?`, a: `Translation is applied to the automatic caption track, so you get two layers of error stacked: recognition mistakes first, then those mistakes translated literally. Weak sentence boundaries in automatic captions make translation quality worse still.` },
     { q: `Should I read the original captions instead of the translation?`, a: `If you have any reading ability in the source language, yes. The original automatic captions carry one layer of error instead of two. Switch tracks in the caption settings rather than accepting the translated default.` },
     { q: `Can I trust auto-translated captions for quotes or numbers?`, a: `No. Treat them as a rough guide to the topic only. Names, figures and technical terms are the most frequently mistranscribed before translation, and translation then makes those errors harder to spot.` },
-    { q: `What is better than reading translated captions?`, a: `Summarize from the original-language transcript and get the summary in your language, so the language change happens once as part of understanding the content rather than line by line over flawed text. YT Summarizer does this from a URL — free summaries every day, then packs from $9.` },
+    { q: `What is better than reading translated captions?`, a: `Summarize from the original-language transcript and get the summary in your language, so the language change happens once as part of understanding the content rather than line by line over flawed text. YT Summarizer does this from a URL — free summaries every day, then lifetime access for $29.` },
   ],
   'youtube-summary-repetitive-duplicate': [
     { q: `Why does my AI summary repeat the same points?`, a: `Usually chunked processing. Long transcripts get split, each chunk summarized separately, then stitched together — so a point made in both the introduction and conclusion lands in two chunks and appears twice. The tell is duplicated points near the start and end.` },
@@ -6617,7 +6617,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Is Safari's tracking prevention blocking my summarizer?`, a: `Possibly. Intelligent Tracking Prevention restricts cross-site requests, and extensions typically call their own backend from inside YouTube's page. Test by temporarily unchecking "Prevent cross-site tracking" in Safari's Privacy settings — though leaving it off site-wide is a poor trade for one extension.` },
     { q: `Why does Safari keep asking the extension for permission?`, a: `Safari handles site access per-site and defaults to asking each time. In Settings → Extensions, select the extension and set youtube.com to Allow. An extension stuck re-requesting permission often looks like one that simply does not work.` },
     { q: `Do summarizer extensions work in Safari on iPhone or iPad?`, a: `Generally no. Safari on iOS and iPadOS supports a restricted extension model distributed through the App Store, and desktop summarizer extensions are almost never published there.` },
-    { q: `What works in Safari without an extension?`, a: `A web app, since there is no extension to publish, no page injection, and no cross-site request for tracking prevention to block. YT Summarizer runs in Safari exactly as anywhere else — paste a URL, get key points in about a minute. free every day, then packs from $9.` },
+    { q: `What works in Safari without an extension?`, a: `A web app, since there is no extension to publish, no page injection, and no cross-site request for tracking prevention to block. YT Summarizer runs in Safari exactly as anywhere else — paste a URL, get key points in about a minute. free every day, then lifetime access for $29.` },
   ],
   'youtube-summarizer-not-working-ipad': [
     { q: `Why doesn't my YouTube summarizer work on iPad?`, a: `iPad runs Safari's mobile extension model rather than the desktop one, so Chrome-built summarizer extensions are unavailable — even though Safari on iPad otherwise renders pages like a laptop. The limit is the extension platform, not the page.` },
@@ -6631,14 +6631,14 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `How do I know whether Grok actually read the video?`, a: `Ask something only the content answers — what the speaker said about a specific sub-topic, or what they concluded near the end. Content-based answers cite actual claims and get concrete. Reconstructed ones restate the general subject and never quote anything specific.` },
     { q: `What is the most reliable way to summarize a video with Grok?`, a: `Paste the transcript text rather than the link. That removes retrieval entirely — you are handing it the content instead of asking it to fetch anything. Grok's context window holds a long transcript in a single message with room for follow-up questions.` },
     { q: `Why does Grok fail on some videos but not others?`, a: `The difference is the video. No caption track, a private or age-restricted upload, a live stream still running, or a playlist URL instead of a video URL will all fail — and they fail identically in every transcript-based tool.` },
-    { q: `Is there a tool that won't invent a summary?`, a: `YT Summarizer only ever summarizes the transcript, so there is no fallback path that assembles a plausible answer from the description. If it cannot read the video it says so. Free summaries every day, then one-time packs from $9 with credits that never expire.` },
+    { q: `Is there a tool that won't invent a summary?`, a: `YT Summarizer only ever summarizes the transcript, so there is no fallback path that assembles a plausible answer from the description. If it cannot read the video it says so. Free summaries every day, then $29 once for lifetime access, with up to 20 summaries a day.` },
   ],
   'chatgpt-atlas-youtube-summary-not-working': [
     { q: `Why isn't ChatGPT Atlas summarizing my YouTube video?`, a: `Three usual causes: Atlas is not available on your platform at all, the sidebar cannot read the current page, or the video has no caption track. Availability is the one people miss — check Atlas is actually running on this machine before troubleshooting settings.` },
     { q: `Why does Atlas summarize the page instead of the video?`, a: `When caption access fails, it can still see the title, description and channel, and will assemble a plausible summary from those. Ask a question only the content answers to tell the difference — reconstructed answers stay general and never cite specifics.` },
     { q: `Atlas worked before and now doesn't. What changed?`, a: `Reload the video page properly rather than navigating to it from another video. YouTube does not truly reload on internal navigation, so page-reading features can work from stale state. If you are in a private window, try a normal one.` },
     { q: `Is an AI browser a privacy trade-off?`, a: `It observes your whole browsing session, which is a much broader surface than a single-purpose tool receiving one URL at a time. That is reasonable for some people and not others, but it should be a decision rather than a side effect.` },
-    { q: `What works on every platform?`, a: `A web app, since there is no browser to install and no session to observe. YT Summarizer works in whatever browser you already use, reads the full transcript, and saves summaries to a searchable library rather than chat history. free every day, then packs from $9.` },
+    { q: `What works on every platform?`, a: `A web app, since there is no browser to install and no session to observe. YT Summarizer works in whatever browser you already use, reads the full transcript, and saves summaries to a searchable library rather than chat history. free every day, then lifetime access for $29.` },
   ],
   'best-youtube-summary-prompt': [
     { q: `What is the best prompt for summarizing a YouTube video?`, a: `Ask for structure rather than length. "Give me a two-sentence overview, the five most important points as distinct bullets, and anything stated as fact that I should verify" beats "summarize this video", which produces a paragraph of gist.` },
@@ -6652,14 +6652,14 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Do I need a tool just to get a YouTube transcript?`, a: `No. Open the three-dot menu below the video, choose Show transcript, then use the panel's own menu to toggle timestamps off before copying. That covers a genuine share of what people use transcript tools for, free and with no account.` },
     { q: `What should I check before committing to a summarizer?`, a: `Long-video handling above all — most tools quietly summarize only the opening of a multi-hour video with no warning, so test on something whose ending you know. Then whether it is an extension (no iOS, blocked on managed laptops), and whether it is subscription or one-time.` },
     { q: `Which options are genuinely free?`, a: `Summarize.tech stays free with no account, at the cost of paragraph output rather than structured points. NotebookLM is free and more capable but needs a notebook per topic. YouTube's transcript panel is free for raw text.` },
-    { q: `What does YT Summarizer cost?`, a: `Free summaries every day, then one-time credit packs: $9 for 30, $19 for 200 or $49 for 1,000. No subscription, nothing renews, credits never expire, and one credit covers a video of any length.` },
+    { q: `What does YT Summarizer cost?`, a: `A free summary every day, then $29 once for lifetime access, with up to 20 summaries a day. No subscription, nothing renews, and every video of any length counts as one summary.` },
   ],
   'notegpt-delete-account': [
     { q: `How do I delete my NoteGPT account?`, a: `Cancel the subscription first, export anything you want to keep, then request deletion in account or privacy settings — or by emailing support from the account's address if there is no self-service option. Order matters.` },
     { q: `Will deleting my account stop the billing?`, a: `Not necessarily, and this is the step that costs people money. Cancelling a subscription and deleting an account are separate actions, especially where billing runs through Apple, Google Play or PayPal rather than the site directly. Cancel first and keep the confirmation email.` },
     { q: `Where do I cancel if I paid through an app store?`, a: `On iPhone: Settings → your name → Subscriptions. On Android: Play Store → Payments and subscriptions. The website cannot cancel a subscription billed through an app store. If you paid via PayPal, check its recurring payments list separately.` },
     { q: `Can I recover a deleted NoteGPT account?`, a: `Assume not. Deletion is intended to be permanent and support generally cannot restore one. Export saved summaries, notes, highlights and flashcards before you request it — people routinely underestimate what they have accumulated.` },
-    { q: `How do I avoid needing to cancel a summarizer again?`, a: `Don't pay monthly. YT Summarizer uses one-time credit packs — free daily summaries, then 200 for $19 or 1,000 for $49. Nothing renews, credits never expire, and there is nothing to cancel later.` },
+    { q: `How do I avoid needing to cancel a summarizer again?`, a: `Don't pay monthly. YT Summarizer charges once — free daily summaries, then $29 for lifetime access. Nothing renews, and there is nothing to cancel later.` },
   ],
   'youtube-transcript-doesnt-match-audio': [
     { q: `Why doesn't the YouTube transcript match what I hear?`, a: `Automatic captions are a best guess at speech, not a record of it. They fail predictably on proper nouns, technical terms, numbers, accented or fast speech, and anything said over music or background noise.` },
@@ -6675,14 +6675,14 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Is the AI summary missing because of something I did?`, a: `No. There is no setting that enables or disables it, and clearing your cache will not bring it back. Eligibility is decided by the video and by YouTube's rollout, neither of which you control.` },
     { q: `How do I tell if it is the video or my account?`, a: `Open three or four unrelated videos that have captions. If the summary is missing on all of them, the rollout has not reached your account. If it appears on some but not others, the feature works and those specific videos are ineligible.` },
     { q: `Do long videos get AI summaries?`, a: `Often not. A multi-hour video produces a transcript of 25,000 to 35,000 words, which exceeds what gets processed, so summaries are skipped or truncated. Very short clips fail for the opposite reason — not enough material.` },
-    { q: `What works on every video that has captions?`, a: `A dedicated summarizer, because it reads the caption track directly rather than waiting for a feature to be enabled for your account or region. YT Summarizer handles any public video with a transcript — Free summaries every day, then one-time packs from $9 with credits that never expire.` },
+    { q: `What works on every video that has captions?`, a: `A dedicated summarizer, because it reads the caption track directly rather than waiting for a feature to be enabled for your account or region. YT Summarizer handles any public video with a transcript — Free summaries every day, then $29 once for lifetime access, with up to 20 summaries a day.` },
   ],
   'did-youtube-remove-ai-summary': [
     { q: `Did YouTube remove the AI summary feature?`, a: `There has been no announcement of removal. What people experience is a gradual rollout changing shape — accounts move in and out of the eligible group without notice, so a feature you had last month can genuinely be absent this month without anything being removed.` },
     { q: `Why did my YouTube AI summary disappear?`, a: `Most likely your account is no longer in the rollout, or the specific videos you are testing are ineligible. Check by opening three or four unrelated videos with captions: gone on all of them points to the rollout, gone on some points to the videos.` },
     { q: `Can I turn the AI summary back on?`, a: `No. There is no setting for it, no waitlist, and no way to request access. Clearing cache, reinstalling the app and signing out all have no effect, because eligibility is account-side rather than device-side.` },
     { q: `Will YouTube's AI summary come back?`, a: `Possibly — rollouts expand again, and features move between subscription tiers. Nobody outside YouTube can say when, and you cannot influence it, which is the practical problem with relying on it for anything regular.` },
-    { q: `What can I use instead that will not disappear?`, a: `A dedicated summarizer works on any public video with a transcript, in any country, on any device, regardless of account. YT Summarizer also saves each summary to a searchable library, which YouTube's version does not do. free every day, then one-time packs from $9.` },
+    { q: `What can I use instead that will not disappear?`, a: `A dedicated summarizer works on any public video with a transcript, in any country, on any device, regardless of account. YT Summarizer also saves each summary to a searchable library, which YouTube's version does not do. free every day, then $29 once for lifetime access.` },
   ],
   'how-long-youtube-takes-to-transcribe-video': [
     { q: `How long does YouTube take to transcribe a video?`, a: `Usually minutes to a few hours for a typical upload, but there is no published guarantee and the range is wide. Length, queue load, language and audio quality all affect it, and very long uploads are the most likely to stall.` },
@@ -6703,14 +6703,14 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `How do I fix the caption error quickly?`, a: `In order: hard-reload the page, open the video URL fresh in a new tab, try incognito with extensions disabled, try a different browser, try a phone hotspot, then try a different video. That last step separates a broken setup from a video with no captions.` },
     { q: `Can an ad blocker cause caption errors?`, a: `Yes. Ad blockers, script blockers, privacy extensions and AI sidebars all intercept requests on YouTube, and caption requests get caught more often than people expect. Test in incognito with extensions off to confirm.` },
     { q: `Why do captions fail on my work network but work at home?`, a: `Managed networks often allow YouTube's main content while filtering auxiliary requests, so the video plays and captions error out. A phone hotspot confirms it in seconds, and no browser setting will work around it.` },
-    { q: `Can I get a summary without fixing the caption panel?`, a: `Yes. YT Summarizer retrieves the transcript server-side from the video URL, which sidesteps browser extensions, cache and most local interference, then returns an overview and key points in about a minute. free summaries every day, then packs from $9.` },
+    { q: `Can I get a summary without fixing the caption panel?`, a: `Yes. YT Summarizer retrieves the transcript server-side from the video URL, which sidesteps browser extensions, cache and most local interference, then returns an overview and key points in about a minute. free summaries every day, then lifetime access for $29.` },
   ],
   'notebooklm-video-cannot-be-imported': [
     { q: `What does "this video cannot be imported, transcript not available" mean in NotebookLM?`, a: `It means NotebookLM asked YouTube for the video's caption track and did not get one. NotebookLM reads transcripts — it does not watch or listen — so with no transcript there is nothing to import. The error is accurate rather than a fault.` },
     { q: `Why does it fail on a video I can watch?`, a: `Your signed-in session does not extend to the tool, which makes an anonymous public request. Private, unlisted, members-only, purchased and age-restricted videos all fail for this reason, as do videos with no automatic captions at all.` },
     { q: `How do I get a YouTube video into NotebookLM anyway?`, a: `If the transcript exists, open it via the three-dot menu below the video, toggle timestamps off in the panel's menu, copy everything, and add it to your notebook as pasted text rather than a link. NotebookLM treats it identically — it only ever wanted the text.` },
     { q: `Will another summarizer work where NotebookLM failed?`, a: `Not if the cause is a missing transcript — every transcript-based tool fails on the same videos. Check the three-dot menu for "Show transcript" first; if it is absent, no tool will work on that video.` },
-    { q: `Is NotebookLM the right tool for summarizing one video?`, a: `It is built for research across several sources, cross-referenced over time, which is a lot of setup for one video. For "tell me what is in this video", YT Summarizer takes a URL and returns an overview, key points and takeaways in about a minute — free every day, then one-time packs from $9.` },
+    { q: `Is NotebookLM the right tool for summarizing one video?`, a: `It is built for research across several sources, cross-referenced over time, which is a lot of setup for one video. For "tell me what is in this video", YT Summarizer takes a URL and returns an overview, key points and takeaways in about a minute — free every day, then $29 once for lifetime access.` },
   ],
   'youtube-captions-not-working': [
     { q: `Why are YouTube captions not working?`, a: `Run one test first: try captions on a different video. If they work there, your setup is fine and the original video has no caption track. If they fail everywhere, the cause is your browser, an extension, or your network.` },
@@ -6724,7 +6724,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `How do I know whether Copilot actually read the video?`, a: `Ask a question only the content can answer, such as what the speaker concluded near the end. A transcript-based answer gets concrete and cites actual claims. A reconstructed one is evenly vague throughout and restates the general subject.` },
     { q: `Why does Copilot fail on my work laptop?`, a: `Managed profiles frequently disable sidebar page access by administrator policy, usually without an explanatory message. If it works on your personal device with the same account, it is policy and cannot be changed locally.` },
     { q: `Does Copilot work on long YouTube videos?`, a: `Partially. Expect detail on the opening and thinning afterwards, with no error to warn you — the transcript exceeds what gets processed, so the back half is simply absent from the summary.` },
-    { q: `What works when the Edge sidebar is unavailable?`, a: `A web app, since there is no sidebar to disable and no page-context permission to grant. YT Summarizer takes a URL in any browser, including on phones and locked-down machines. Free summaries every day, then one-time packs from $9 with credits that never expire.` },
+    { q: `What works when the Edge sidebar is unavailable?`, a: `A web app, since there is no sidebar to disable and no page-context permission to grant. YT Summarizer takes a URL in any browser, including on phones and locked-down machines. Free summaries every day, then $29 once for lifetime access, with up to 20 summaries a day.` },
   ],
   'youtube-transcript-search-not-working': [
     { q: `Why can't I search inside a YouTube transcript?`, a: `The transcript panel has no search box of its own — it never has. Use your browser's find instead: open the panel, then press Ctrl+F on Windows or Cmd+F on Mac. It searches the transcript text, and clicking a match still jumps the video to that timestamp.` },
@@ -6737,7 +6737,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Why does every summarizer fail on the same video?`, a: `Because they all fetch the same thing: YouTube's stored caption track. None of them watch the video or listen to the audio. Trying a fifth tool never helps, which is why the failure feels inconsistent — it works on some videos and not others.` },
     { q: `Which videos tend to have no captions?`, a: `Music-heavy content, recordings with significant background noise or crosstalk, very recent uploads still processing, less-supported languages, videos where the uploader disabled captions, and private or age-restricted videos whose captions are not publicly accessible.` },
     { q: `Is transcribing the audio yourself worth it?`, a: `It costs roughly ten to twenty minutes per video plus the transcription tool. Worth it for a lecture you must understand; not worth it for a video you were only triaging. Check first whether another upload of the same content has captions.` },
-    { q: `What about videos that do have captions?`, a: `Most do, and the problem disappears entirely. YT Summarizer takes the URL, reads the full transcript rather than the opening portion, and returns an overview, key points and takeaways in about a minute. free daily summaries, then one-time packs from $9.` },
+    { q: `What about videos that do have captions?`, a: `Most do, and the problem disappears entirely. YT Summarizer takes the URL, reads the full transcript rather than the opening portion, and returns an overview, key points and takeaways in about a minute. free daily summaries, then $29 once for lifetime access.` },
   ],
 
   // ===== Batch 4: general AI assistants failing on YouTube =====
@@ -6746,70 +6746,70 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `How do I know if Gemini actually read the video or just the description?`, a: `Ask a question only the content answers, such as what the speaker said about a specific sub-topic around a given point in the video. A real transcript summary gets concrete and quotes claims, numbers or examples. A description-based one restates the general subject without ever citing anything specific.` },
     { q: `Does Gemini work on long YouTube videos?`, a: `Partially. A three-hour video produces a transcript of roughly 25,000 to 35,000 words, and long transcripts get truncated or chunked. The usual symptom is a summary that is detailed about the opening and vague about everything after, with no error message to warn you.` },
     { q: `Why does Gemini work on some videos but not others?`, a: `The difference is the video, not the tool. Videos with no automatic captions — music-heavy content, very recent uploads, noisy recordings, some accents and less-supported languages — cannot be summarized by any transcript-based tool. Check the three-dot menu under the video for "Show transcript" to confirm.` },
-    { q: `What is the most reliable way to summarize a YouTube video?`, a: `Either paste the transcript text in yourself, which removes retrieval from the equation, or use a purpose-built tool. YT Summarizer takes a URL and returns an overview, key points and takeaways in about a minute, processing the full transcript rather than the opening portion. A free summary every day is free, then one-time packs from $9 with credits that never expire.` },
+    { q: `What is the most reliable way to summarize a YouTube video?`, a: `Either paste the transcript text in yourself, which removes retrieval from the equation, or use a purpose-built tool. YT Summarizer takes a URL and returns an overview, key points and takeaways in about a minute, processing the full transcript rather than the opening portion. A free summary every day is free, then $29 once for lifetime access, with up to 20 summaries a day.` },
   ],
   'perplexity-youtube-summary-not-working': [
     { q: `Why does Perplexity give me search results instead of a video summary?`, a: `Because it is a search engine first. When it cannot reach the caption track it falls back on what the web says about the video — the description, news coverage, forum threads — and returns a cited answer that was never based on the video itself. It rarely fails loudly, which is what makes this worth checking.` },
     { q: `How can I tell whether Perplexity summarized the video or the commentary about it?`, a: `Look at the citations. If the sources are articles, blog posts or forum threads rather than the video, the answer came from commentary. Then ask a specificity question about a particular part of the video — content-based answers get concrete, commentary-based ones restate your premise.` },
     { q: `Can Perplexity summarize a YouTube video with no captions?`, a: `No. No transcript-based tool can, because there is no text to read. Verify by opening the three-dot menu under the video and looking for "Show transcript" — if that option is absent, the video has no caption track and the problem is the video rather than the tool.` },
     { q: `Why does Perplexity fail on a playlist link?`, a: `Each video in a playlist has its own separate transcript, so there is no single document to summarize. Tools either error or quietly summarize only the first video. Paste individual video URLs instead of the playlist URL.` },
-    { q: `Is there a tool that only ever summarizes the actual video?`, a: `Yes. YT Summarizer works from the transcript alone, so there is no fallback path that assembles a confident answer from the description or from web commentary. It also processes the full transcript rather than the opening portion. A free summary every day, then one-time credit packs from $9 that never expire.` },
+    { q: `Is there a tool that only ever summarizes the actual video?`, a: `Yes. YT Summarizer works from the transcript alone, so there is no fallback path that assembles a confident answer from the description or from web commentary. It also processes the full transcript rather than the opening portion. A free summary every day, then $29 once for lifetime access.` },
   ],
   'claude-cant-summarize-youtube-video': [
     { q: `Can Claude summarize a YouTube video from a link?`, a: `No. Claude processes text and images, not video streams, and pasting a URL will not give you a summary of the contents. This is an architectural limit rather than a setting you have missed. Paste the transcript text instead and Claude handles the task well.` },
     { q: `What happens if I paste a YouTube link into Claude anyway?`, a: `Usually it tells you it cannot access the video, or asks for the transcript. Occasionally it produces something that reads like a summary but was reconstructed from the URL, your framing and general knowledge of the topic. The tell is the absence of specifics — no actual claims, numbers or examples from the video.` },
     { q: `How do I get a YouTube transcript to paste into Claude?`, a: `Open the video, click the three-dot menu underneath, and choose "Show transcript". Then use the transcript panel's own three-dot menu to toggle timestamps off before copying, which saves deleting hundreds of lines by hand. Select all, copy, paste.` },
     { q: `Is Claude good at summarizing long videos once you paste the transcript?`, a: `Yes, and this is its real advantage. A three-hour podcast transcript of roughly 30,000 words fits in a single message, so you get a summary of the whole video rather than the first third — which is more than many dedicated tools manage on very long content.` },
-    { q: `When is the manual copy-paste workflow not worth it?`, a: `It costs four to six minutes per video once you include finding the transcript, stripping timestamps and pasting. Fine for one important video; two hours of clerical work across a backlog of twenty. YT Summarizer collapses it to pasting a URL — a free summary every day, then one-time packs from $9 with credits that never expire.` },
+    { q: `When is the manual copy-paste workflow not worth it?`, a: `It costs four to six minutes per video once you include finding the transcript, stripping timestamps and pasting. Fine for one important video; two hours of clerical work across a backlog of twenty. YT Summarizer collapses it to pasting a URL — a free summary every day, then $29 once for lifetime access, with up to 20 summaries a day.` },
   ],
   'copilot-youtube-summary-not-working': [
     { q: `Why won't Copilot summarize the YouTube video I'm watching?`, a: `Most often because the Edge sidebar cannot read the page. Page-context permission may be disabled, you may be in an InPrivate window, a managed work profile may block it by policy, or strict tracking prevention and privacy extensions may be interfering. If the video also has no captions, none of those settings matter.` },
     { q: `Is Copilot in Edge different from the Copilot app for YouTube?`, a: `Yes, and this causes most of the confusion. Page reading is a browser feature: in the Edge sidebar Copilot can work from the video's transcript. In the standalone app or on the web it has no special YouTube access, so a pasted link produces an answer assembled from the title, description and web commentary.` },
     { q: `Why does Copilot summarize the start of a long video and then go vague?`, a: `Transcript truncation. A two- or three-hour video produces tens of thousands of words, and only part of it gets processed. There is usually no error — the summary simply stops reflecting the content, which is impossible to notice unless you watched the video.` },
     { q: `Copilot works at home but not on my work laptop. Why?`, a: `Administrator policy. Managed profiles frequently disable sidebar page access, and the failure is typically silent rather than explanatory. Nothing you change locally will override it, and it is not something to work around on a work device.` },
-    { q: `What works when the sidebar is blocked?`, a: `A web app, because there is no sidebar to disable and no page-context permission to grant. YT Summarizer works from a URL in any browser, including on locked-down machines where extensions and sidebar features are blocked. A free summary every day, then one-time packs from $9 that never expire.` },
+    { q: `What works when the sidebar is blocked?`, a: `A web app, because there is no sidebar to disable and no page-context permission to grant. YT Summarizer works from a URL in any browser, including on locked-down machines where extensions and sidebar features are blocked. A free summary every day, then $29 once for lifetime access.` },
   ],
   'monica-ai-youtube-summary-not-working': [
     { q: `Why has Monica stopped summarizing YouTube videos?`, a: `Usually the daily credit allowance is exhausted. Summarization is one of the more expensive actions against that meter, and a depleted balance often shows up as a button that does nothing rather than a clear message. If it worked this morning and not now, check the balance before anything else.` },
     { q: `Why is the Monica button missing on YouTube?`, a: `Page injection failed. YouTube is a single-page app, so clicking between videos does not always retrigger it — hard-reload the video URL first. Other causes are extension conflicts with ad blockers or rival AI sidebars, missing site permissions for youtube.com, or a YouTube layout change that broke the extension until it is patched.` },
     { q: `Does Monica work on iPhone?`, a: `No. Browser extensions do not run on iOS, so extension-based summarizers are unavailable on iPhone and iPad regardless of configuration. The same applies to managed work and school devices where the extension store is locked down.` },
     { q: `Why does the summary only cover the beginning of a long video?`, a: `Transcript truncation, and it rarely announces itself. If you summarize multi-hour content, test any tool on a video whose ending you already know before relying on it.` },
-    { q: `Is there a summarizer without daily limits?`, a: `Yes. YT Summarizer uses one-time credits rather than a daily allowance, so it does not stop working partway through a session. A free summary every day, then 200 for $19 or 1,000 for $49, with credits that never expire and one credit per video of any length.` },
+    { q: `Is there a summarizer without daily limits?`, a: `Yes. YT Summarizer's lifetime access allows up to 20 summaries a day, so it rarely stops partway through a session. A free summary every day, then $29 once for lifetime access, with every video of any length counted as one summary.` },
   ],
   'harpa-ai-not-working-youtube': [
     { q: `Why is HARPA AI not summarizing YouTube videos?`, a: `Work through three causes in order: the video has no caption track (free to check, rules out everything else), the extension is not reading the page due to injection or permission problems, or the configured model or API key is failing. If summarization fails on every page rather than just YouTube, it is the third.` },
     { q: `HARPA is stuck on "reading page" — what fixes it?`, a: `Hard-reload the video URL rather than navigating to it within YouTube, since single-page navigation does not always re-run injection. Then check site permissions for youtube.com, and disable other extensions — ad blockers and rival AI sidebars compete to modify the same page.` },
     { q: `How do I tell a HARPA problem from a video problem?`, a: `Open the three-dot menu under the video and look for "Show transcript". If it is missing, the video has no captions and no tool will summarize it. If it is there, the problem is on the extension side.` },
     { q: `Why did HARPA's output quality drop suddenly?`, a: `Check which model is selected. Tools that let you choose models inherit their changes — a deprecated model, a rate-limited or expired API key, or an account with no remaining balance will change results without an obvious announcement.` },
-    { q: `Is there a simpler alternative for just summarizing videos?`, a: `YT Summarizer has no configuration: paste a URL, get an overview, key points and takeaways in about a minute. No API key, no page injection to break when YouTube changes its markup, and no daily allowance to exhaust. A free summary every day, then one-time packs from $9 that never expire.` },
+    { q: `Is there a simpler alternative for just summarizing videos?`, a: `YT Summarizer has no configuration: paste a URL, get an overview, key points and takeaways in about a minute. No API key, and no page injection to break when YouTube changes its markup. A free summary every day, then $29 once for lifetime access.` },
   ],
   'tactiq-not-working': [
     { q: `Why doesn't Tactiq work properly on YouTube?`, a: `Tactiq is built primarily for live meeting transcription, where it captures captions in real time as people speak. YouTube is the opposite problem — the caption track already exists and can be fetched directly. A tool designed for the first pattern does not automatically handle the second well.` },
     { q: `Why is the Tactiq extension not appearing on a YouTube video page?`, a: `Extensions inject their interface after the page loads, and YouTube's single-page navigation means clicking between videos does not always retrigger it. Hard-reload the video URL, check site permissions for youtube.com, and disable other extensions to rule out conflicts.` },
     { q: `Can I get a YouTube transcript without any extension?`, a: `Yes, and it takes about fifteen seconds. Open the video, click the three-dot menu underneath, choose "Show transcript", then use the panel's own menu to toggle timestamps off before copying. No tool required.` },
     { q: `Does Tactiq work on iPhone?`, a: `No. Browser extensions do not run on iOS, so any extension-based workflow is unavailable on iPhone and iPad. The same applies on managed work laptops where the extension store is locked down by policy.` },
-    { q: `What if I want the summary rather than the raw transcript?`, a: `A 30,000-word transcript is not something you read. YT Summarizer returns structure instead — an overview, key points and takeaways in about a minute from a pasted URL, saved to a searchable library. It runs in any browser with nothing installed. A free summary every day, then one-time packs from $9.` },
+    { q: `What if I want the summary rather than the raw transcript?`, a: `A 30,000-word transcript is not something you read. YT Summarizer returns structure instead — an overview, key points and takeaways in about a minute from a pasted URL, saved to a searchable library. It runs in any browser with nothing installed. A free summary every day, then $29 once for lifetime access.` },
   ],
   'merlin-ai-youtube-not-working': [
     { q: `Why has Merlin stopped summarizing YouTube videos?`, a: `Most often the daily query allowance is exhausted. Summarizing a long video costs more than a short question, so a few long videos can use up a day's budget. Check remaining queries before assuming a fault — the allowance resets on a schedule.` },
     { q: `Why is the Merlin button missing on the video page?`, a: `Page injection failed. Hard-reload the video URL, since YouTube's single-page navigation does not always retrigger injection. Then check site permissions for youtube.com and disable other extensions, which compete to modify the same page.` },
     { q: `Why does the summary cover the start of the video and then go vague?`, a: `Transcript truncation on a long video. It produces no error — you get a summary, it is simply incomplete, and you cannot tell without knowing the content. Test any tool on a video whose ending you already know.` },
     { q: `Merlin used to give better summaries. What changed?`, a: `Check which model is selected. Tools with model switching inherit those changes — a model that is deprecated, rate-limited, or moved behind a higher tier will change your results without an obvious announcement.` },
-    { q: `Is there a summarizer that doesn't run out mid-session?`, a: `Yes. YT Summarizer uses one-time credits instead of a daily meter, so it is available on the day you have twelve videos to work through. A free summary every day, then 30 for $9, 200 for $19 or 1,000 for $49, credits never expire, one credit per video of any length.` },
+    { q: `Is there a summarizer that doesn't run out mid-session?`, a: `Yes. YT Summarizer's lifetime access allows up to 20 summaries a day, so it is available on the day you have twelve videos to work through. A free summary every day, then $29 once for lifetime access, with every video of any length counted as one summary.` },
   ],
   'youtube-transcript-not-loading': [
     { q: `Why is the YouTube transcript panel stuck loading or blank?`, a: `Usually a loading or session problem rather than missing captions. Hard-reload the page and wait for the player to be ready before reopening the panel. If that fails, test in an incognito window with extensions disabled — ad blockers and privacy tools sometimes block caption requests.` },
     { q: `How do I tell "not loading" from "no captions exist"?`, a: `Open the three-dot menu under the video. If "Show transcript" is missing entirely, the video has no caption track and nothing will fix it. If the panel opens but spins or stays empty, it is a loading, session, extension or network problem and is worth troubleshooting.` },
     { q: `The video plays but the transcript never loads on my work network. Why?`, a: `Some networks allow YouTube's main content while filtering auxiliary requests, which produces exactly this combination. Test on a phone hotspot — if the transcript loads there, the network is the constraint rather than your browser.` },
     { q: `Why does the transcript work on some videos and not others?`, a: `Videos without automatic captions never get a track: music-heavy uploads, recordings with heavy background noise, very recent publishes still processing, some accents, and languages with weaker speech recognition support. Creators can also disable captions outright.` },
-    { q: `Can I get a summary without opening the transcript panel at all?`, a: `Yes. YT Summarizer handles retrieval and structuring from the video URL, returning an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then one-time credit packs from $9 with credits that never expire.` },
+    { q: `Can I get a summary without opening the transcript panel at all?`, a: `Yes. YT Summarizer handles retrieval and structuring from the video URL, returning an overview, key points and takeaways in about a minute. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.` },
   ],
   'youtube-summarizer-not-working-android': [
     { q: `Why doesn't my YouTube summarizer extension work on Android?`, a: `Chrome for Android does not support extensions at all, so extension-based summarizers are simply absent there. It never worked on your phone — the extension only exists in desktop Chrome. Web-based summarizers work normally on Android.` },
     { q: `Can Android use extensions at all?`, a: `Some Android browsers do support them, which is an option iPhone users do not have. Be realistic about the trade-off: you are switching your daily browser for one tool, and extensions built for desktop layouts often behave awkwardly on a narrow screen.` },
     { q: `How do I summarize a YouTube video from the Android app?`, a: `Tap Share, copy the link, then paste it into a web-based summarizer. This works with any tool that takes a URL. It does not work with extension-based tools, because there is nothing on mobile to paste the link into.` },
     { q: `Why does a summary fail partway on mobile but work on desktop?`, a: `Battery optimization and data-saver modes can interrupt requests that take a while, and summarizing a long video is one. Disable data saver for your browser and keep the screen on while it processes.` },
-    { q: `What summarizer works reliably on Android?`, a: `A web-based one, since there is no extension involved. YT Summarizer runs in whatever browser you already use, with the same account and library as on desktop — so a summary made on your phone is there on your laptop later. A free summary every day, then one-time packs from $9.` },
+    { q: `What summarizer works reliably on Android?`, a: `A web-based one, since there is no extension involved. YT Summarizer runs in whatever browser you already use, with the same account and library as on desktop — so a summary made on your phone is there on your laptop later. A free summary every day, then $29 once for lifetime access.` },
   ],
   'youtube-summarizer-blocked-at-school-or-work': [
     { q: `Why can't I install a YouTube summarizer extension on my work laptop?`, a: `Managed Chrome and Edge profiles let administrators allow-list which extensions may be installed, and most organizations run a short list. You cannot override this locally, and attempting to circumvent a security control on a work device is a bad idea. Use a tool that is not an extension instead.` },
@@ -6867,7 +6867,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `How do I cancel my Eightify subscription?`, a: `Sign in, open Account, Billing or Subscription, and select cancel or downgrade. If you subscribed through an app store rather than the website, you must cancel in that store instead. Keep the confirmation email.` },
     { q: `Does uninstalling the Eightify extension cancel my subscription?`, a: `No. Removing the extension stops the tool appearing but billing continues. You must cancel through your account settings separately — this catches people out regularly.` },
     { q: `What happens after I cancel Eightify?`, a: `You normally keep paid features until the end of the period you have already paid for, then revert to the free weekly summary cap. Copy anything you want to keep, since extension tools do not usually store summaries long-term.` },
-    { q: `What should I use instead of Eightify?`, a: `Depends why you left. For no recurring charge, a one-time-credit tool like YT Summarizer (free daily, then from $9, never expiring). For free, Summarize.tech or NotebookLM. For iPhone use, any web-based tool, since extensions cannot run on iOS.` },
+    { q: `What should I use instead of Eightify?`, a: `Depends why you left. For no recurring charge, a one-time-price tool like YT Summarizer (free daily, then $29 for lifetime access). For free, Summarize.tech or NotebookLM. For iPhone use, any web-based tool, since extensions cannot run on iOS.` },
   ],
   'glarity-not-working': [
     { q: `Why is Glarity not working on YouTube?`, a: `Usually the summary panel failed to inject after a YouTube layout change, an API key is missing or out of credit, or another extension is blocking the requests. Reload the video page first — that fixes the injection case, which is most common.` },
@@ -6891,13 +6891,13 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Why can't I see YouTube's AI summary feature?`, a: `Availability depends on your region, your account, whether you are on app or web, and the specific video. Google rolls these features out gradually, so the feature genuinely may not exist for you yet — there is no setting that enables it.` },
     { q: `How do I turn on YouTube's AI summaries?`, a: `You cannot. It is a server-side rollout rather than a toggle. Update the app, restart it, sign in, and test on a popular long English-language video — availability skews toward those — but if it is not there, waiting is the only option.` },
     { q: `Is YouTube's AI summary available on every video?`, a: `No. Even for accounts that have the feature, it appears on some videos and not others depending on captions, length and category. That inconsistency is its main practical weakness.` },
-    { q: `What can I use instead of YouTube's built-in AI summary?`, a: `Any dedicated summarizer works on every public captioned video regardless of region or account. YT Summarizer returns structured key points and saves them to a library — free daily summaries, then one-time credits from $9 that never expire.` },
+    { q: `What can I use instead of YouTube's built-in AI summary?`, a: `Any dedicated summarizer works on every public captioned video regardless of region or account. YT Summarizer returns structured key points and saves them to a library — free daily summaries, then $29 once for lifetime access.` },
   ],
   'out-of-free-summaries-what-next': [
-    { q: `What happens when I run out of free YouTube summaries?`, a: `Depends on the tool. Eightify resets weekly, Glasp daily, NoteGPT monthly. Summarize.tech and NotebookLM stay free with no meaningful cap. Paid options split into subscriptions and one-time credit packs.` },
-    { q: `Is it worth paying for a YouTube summarizer?`, a: `Under about 3 videos a month, no — use a free tool. Between 4 and 15 a month, either model works. If your usage is bursty (heavy some months, none others), one-time credits win clearly because subscriptions charge identically in quiet months.` },
-    { q: `What is the cheapest way to keep summarizing after the free limit?`, a: `Summarize.tech and NotebookLM are genuinely free. If you want structured output without a subscription, one-time credits work out cheapest over any period longer than about two months — a $19 pack of 200 summaries is under 10 cents each and never expires.` },
-    { q: `How do I compare summarizer pricing properly?`, a: `Compare cost per summary at your actual usage, not headline price. An $8/month plan is $96 a year regardless of use; used for 3 videos in a slow month that is $2.67 per summary. Fixed credits do not have that problem.` },
+    { q: `What happens when I run out of free YouTube summaries?`, a: `Depends on the tool. Eightify resets weekly, Glasp daily, NoteGPT monthly. Summarize.tech and NotebookLM stay free with no meaningful cap. Paid options split into subscriptions and one-time prices, such as YT Summarizer's $29 lifetime access.` },
+    { q: `Is it worth paying for a YouTube summarizer?`, a: `Under about 3 videos a month, no — use a free tool. Between 4 and 15 a month, either model works. If your usage is bursty (heavy some months, none others), a one-time price wins clearly because subscriptions charge identically in quiet months.` },
+    { q: `What is the cheapest way to keep summarizing after the free limit?`, a: `Summarize.tech and NotebookLM are genuinely free. If you want structured output without a subscription, a one-time price works out cheapest over any period longer than about three months — YT Summarizer's lifetime access is $29 once, with up to 20 summaries a day.` },
+    { q: `How do I compare summarizer pricing properly?`, a: `Compare cost per summary at your actual usage, not headline price. An $8/month plan is $96 a year regardless of use; used for 3 videos in a slow month that is $2.67 per summary. A one-time price does not have that problem.` },
   ],
 
   // ===== Batch 2: competitor-brand cluster =====
@@ -6905,12 +6905,12 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Is NoteGPT worth it in 2026?`, a: `It is worth it if you summarize across formats — YouTube, PDFs, slides — and want extras like mind maps and flashcards. It is poor value if you only summarize YouTube, because you pay monthly for features you never use and still face usage quotas.` },
     { q: `What is the main complaint about NoteGPT?`, a: `Quota limits. Plans marketed as unlimited carry internal usage quotas, so paying users can be stopped mid-session with an "insufficient quota" message. This is the most frequently raised issue in user reviews.` },
     { q: `Is NoteGPT good for YouTube summaries specifically?`, a: `The output quality is solid, but for YouTube-only use a focused tool is cheaper and avoids the quota structure. NoteGPT's advantage is breadth across content types, which is irrelevant if you only paste video links.` },
-    { q: `What is the best alternative to NoteGPT?`, a: `For YouTube specifically, YT Summarizer uses one-time credits (free daily, then from $9, never expiring, no subscription). NotebookLM is the strongest free alternative for research across multiple sources.` },
+    { q: `What is the best alternative to NoteGPT?`, a: `For YouTube specifically, YT Summarizer charges once (free daily, then $29 for lifetime access, no subscription). NotebookLM is the strongest free alternative for research across multiple sources.` },
   ],
   'notegpt-pricing': [
     { q: `How much does NoteGPT cost?`, a: `NoteGPT is a subscription with a limited free tier and paid tiers billed monthly or annually, typically working out to roughly $100 or more per year. Check their pricing page for current figures, as plans in this category change often.` },
     { q: `Does NoteGPT's unlimited plan really have no limits?`, a: `No. Usage quotas apply to specific operations even on plans marketed as unlimited, which is why paying users sometimes hit "insufficient quota" errors. "Unlimited" describes the plan name rather than genuinely uncapped usage.` },
-    { q: `Is there a one-time payment option for NoteGPT?`, a: `No, NoteGPT is subscription-only. If you want to avoid recurring billing for YouTube summaries, tools using one-time credit packs — such as YT Summarizer at $19 to $49 — are the alternative.` },
+    { q: `Is there a one-time payment option for NoteGPT?`, a: `No, NoteGPT is subscription-only. If you want to avoid recurring billing for YouTube summaries, tools with a one-time price — such as YT Summarizer at $29 for lifetime access — are the alternative.` },
     { q: `Is NoteGPT cheaper than Eightify?`, a: `Generally no. Eightify typically runs about $60–120 a year versus roughly $100+ for NoteGPT, though NoteGPT covers more content types. Compare against what you actually use rather than headline price.` },
   ],
   'notegpt-free-limits': [
@@ -6923,25 +6923,25 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Which is better, NoteGPT or Eightify?`, a: `Eightify is better for pure YouTube use — faster, cleaner, and summaries appear directly on the video page. NoteGPT is better if you also summarize PDFs and slides, or want mind maps and flashcards. Both are subscriptions that meter usage.` },
     { q: `Is Eightify cheaper than NoteGPT?`, a: `Usually yes — Eightify typically runs about $60–120 a year against roughly $100+ for NoteGPT. But NoteGPT covers more content types, so compare on what you will actually use rather than headline price.` },
     { q: `Do NoteGPT or Eightify work on iPhone?`, a: `NoteGPT does, because it is a web app. Eightify does not, because it is a browser extension and extensions do not run on iOS. If mobile matters, that alone decides it.` },
-    { q: `Is there an alternative to both without a subscription?`, a: `Yes. YT Summarizer is YouTube-focused like Eightify and web-based like NoteGPT, but uses one-time credit packs — free daily summaries, then from $9 with credits that never expire and no recurring charge.` },
+    { q: `Is there an alternative to both without a subscription?`, a: `Yes. YT Summarizer is YouTube-focused like Eightify and web-based like NoteGPT, but charges once — free daily summaries, then $29 for lifetime access and no recurring charge.` },
   ],
   'cancel-notegpt-subscription': [
     { q: `How do I cancel my NoteGPT subscription?`, a: `Sign in, open your account or profile menu, find Billing or Subscription, and choose cancel or downgrade. If you subscribed through an app store rather than the website, you must cancel in that store instead.` },
     { q: `Will I lose my notes if I cancel NoteGPT?`, a: `Access to saved notes typically reverts to free-tier limits after cancellation, so export or copy anything you rely on before the paid period ends. This is the step people most often regret skipping.` },
     { q: `Can I get a refund from NoteGPT?`, a: `Refund eligibility depends on their current terms and how recently you were charged. If you were caught by an unexpected renewal, contact support directly and cite the charge date — many services refund recent accidental renewals even when not strictly required.` },
-    { q: `What should I use instead of NoteGPT?`, a: `If quotas drove you away, a one-time-credit tool avoids the problem: YT Summarizer gives free daily summaries then packs from $9 with no expiry and nothing to cancel. If cost was the issue, Summarize.tech and NotebookLM are free.` },
+    { q: `What should I use instead of NoteGPT?`, a: `If quotas drove you away, a one-time-credit tool avoids the problem: YT Summarizer gives free daily summaries then lifetime access for $29, with up to 20 summaries a day and nothing to cancel. If cost was the issue, Summarize.tech and NotebookLM are free.` },
   ],
   'eightify-review': [
     { q: `Is Eightify worth the subscription?`, a: `Worth it if you use desktop Chrome daily and summarize YouTube often — the in-page experience is the smoothest in the category. Poor value if you watch mostly on your phone (extensions do not run on iOS), your work laptop blocks extensions, or your usage is seasonal.` },
     { q: `Does Eightify work on iPhone?`, a: `No. Eightify is a browser extension, and iOS does not support Chrome extensions. For phone use you need a web-based summarizer that runs as an ordinary website.` },
     { q: `How good is Eightify's summary quality?`, a: `Genuinely good — clean, well-structured key points with timestamps, delivered quickly. Output quality is not the weak point; the limitations are the subscription model, the weekly free cap, and being desktop-only.` },
-    { q: `What is the best Eightify alternative?`, a: `For a similar YouTube focus without a subscription, YT Summarizer uses one-time credits (free daily, then from $9, never expiring) and works on any device including phones. For free, Summarize.tech and NotebookLM are the main options.` },
+    { q: `What is the best Eightify alternative?`, a: `For a similar YouTube focus without a subscription, YT Summarizer charges once (free daily, then $29 for lifetime access) and works on any device including phones. For free, Summarize.tech and NotebookLM are the main options.` },
   ],
   'eightify-pricing': [
     { q: `How much does Eightify cost?`, a: `Eightify is a subscription, typically in the $5–10 per month range depending on plan and billing period, which works out to roughly $60–120 a year. There is no one-time purchase option.` },
     { q: `Does Eightify have a free version?`, a: `There is a free tier allowing a small number of summaries per week, resetting weekly. It is designed for evaluation rather than regular use, and it often fails silently at the cap rather than showing a clear message.` },
     { q: `Is Eightify worth the money?`, a: `It depends on consistency of use. At roughly $8 a month, 20 videos costs 40 cents per summary; three videos in a slow month costs $2.67 each. Subscriptions reward steady monthly use and punish seasonal use.` },
-    { q: `Is there a cheaper alternative to Eightify?`, a: `Yes. Summarize.tech and NotebookLM are free. YT Summarizer uses one-time credits — $19 for 200 summaries works out under 10 cents each with no renewal, versus roughly $96 a year for a typical Eightify plan.` },
+    { q: `Is there a cheaper alternative to Eightify?`, a: `Yes. Summarize.tech and NotebookLM are free. YT Summarizer charges once — $29 for lifetime access with no renewal, versus roughly $96 a year for a typical Eightify plan.` },
   ],
   'eightify-free-limits': [
     { q: `Is Eightify free?`, a: `Eightify is free to try but not free to use regularly. The free tier allows a small number of YouTube summaries per week, then stops until the weekly reset. Continued use requires a subscription; there is no one-time purchase.` },
@@ -6959,16 +6959,16 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `What is the difference between Glasp and NoteGPT?`, a: `Glasp is a highlighting tool — you read and mark passages, and it builds a searchable library. NoteGPT is an AI summarizer that reads for you across video, PDFs and slides. Glasp is for curating; NoteGPT is for skipping the reading.` },
     { q: `Which is better for YouTube, Glasp or NoteGPT?`, a: `NoteGPT, if your goal is a summary without watching. Glasp requires you to work through the transcript yourself, and its AI summaries are capped on the free tier and secondary to the highlighting workflow.` },
     { q: `Are Glasp and NoteGPT free?`, a: `Both have free tiers with limits — Glasp caps daily summaries, NoteGPT applies monthly quotas. Neither is genuinely unlimited on free, and NoteGPT's quotas persist on paid plans.` },
-    { q: `Is there a better option for YouTube only?`, a: `If YouTube is your sole use case and you want it on mobile without a subscription, YT Summarizer is web-based with one-time credits — free daily, then from $9, never expiring. Glasp cannot run on phones; NoteGPT bills monthly.` },
+    { q: `Is there a better option for YouTube only?`, a: `If YouTube is your sole use case and you want it on mobile without a subscription, YT Summarizer is web-based with a one-time price — free daily, then $29 for lifetime access. Glasp cannot run on phones; NoteGPT bills monthly.` },
   ],
   'summarize-tech-review': [
     { q: `Is Summarize.tech actually free?`, a: `Yes, genuinely free with no account, no extension and no payment — you paste a URL and get a summary. That is rare in this category, where most "free" offerings are trials of 3–10 summaries.` },
     { q: `How good is Summarize.tech's output?`, a: `Adequate for a quick gist. You get section-by-section paragraph summaries rather than structured overview-and-key-points, so it tells you roughly what was discussed more than what was concluded. Fine for triage, thin for study notes.` },
     { q: `Does Summarize.tech handle long videos?`, a: `Less consistently than paid tools. On very long content, check whether the summary covers the final third before relying on it — silent truncation is a common failure mode across free tools.` },
-    { q: `When should I use something other than Summarize.tech?`, a: `When you need structured key points you will revise from, a saved library across many videos, or reliable coverage of multi-hour content. YT Summarizer covers those without a subscription — 1 free summary a day, then one-time credits from $9.` },
+    { q: `When should I use something other than Summarize.tech?`, a: `When you need structured key points you will revise from, a saved library across many videos, or reliable coverage of multi-hour content. YT Summarizer covers those without a subscription — 1 free summary a day, then $29 once for lifetime access.` },
   ],
   'summarize-tech-alternative': [
-    { q: `What is the best Summarize.tech alternative?`, a: `NotebookLM is the best free upgrade, offering structured output and the ability to ask questions of the video. YT Summarizer is the best option if you want structured key points and a saved library without a monthly subscription — free every day, then credits from $9 that never expire.` },
+    { q: `What is the best Summarize.tech alternative?`, a: `NotebookLM is the best free upgrade, offering structured output and the ability to ask questions of the video. YT Summarizer is the best option if you want structured key points and a saved library without a monthly subscription — free every day, then $29 once for lifetime access.` },
     { q: `Why do people look for a Summarize.tech alternative?`, a: `Three reasons: they want structured key points rather than paragraph blocks, they want summaries saved instead of lost on refresh, or long videos are not being covered properly.` },
     { q: `Is there a free alternative to Summarize.tech?`, a: `Yes — NotebookLM is free and more capable, though it takes more setup per video. Glarity is a free browser extension that puts summaries on the YouTube page, but it is desktop-only.` },
     { q: `Is Summarize.tech good enough to keep using?`, a: `If free is your priority and you mainly need a quick gist before deciding whether to watch, yes — nothing matches its zero-friction experience. Upgrade only if output structure or a saved library is what you are missing.` },
@@ -6979,13 +6979,13 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Why is Eightify not working?`, a: `The three most common causes are: the video has no captions (Eightify reads the transcript, not the audio), you have reached the free tier's weekly summary limit, or the browser extension broke after a Chrome or YouTube update. Test a short popular English video — if that works, the problem is the original video rather than the tool.` },
     { q: `Why does Eightify say it cannot summarize this video?`, a: `Almost always missing captions. Open the video description, click "...more" and look for "Show transcript". If that button is absent, the video has no caption track and no transcript-based summarizer can process it.` },
     { q: `Does Eightify have a limit on free summaries?`, a: `Yes. The free tier caps summaries per week, and it often fails quietly rather than showing a clear message when you hit the cap — which reads like a bug. Paid plans raise the limit.` },
-    { q: `What is a good alternative if Eightify keeps breaking?`, a: `A web-based tool avoids the extension failure mode entirely, since nothing is injected into the YouTube page. YT Summarizer works in any browser including mobile, has no weekly cap, and uses one-time credits from $9 that never expire instead of a subscription.` },
+    { q: `What is a good alternative if Eightify keeps breaking?`, a: `A web-based tool avoids the extension failure mode entirely, since nothing is injected into the YouTube page. YT Summarizer works in any browser including mobile, has no weekly cap, and charges $29 once for lifetime access instead of a subscription.` },
   ],
   'notegpt-not-working-quota': [
     { q: `Why does NoteGPT say "insufficient quota" when I am on a paid plan?`, a: `NoteGPT's plans carry internal usage quotas even when marketed as unlimited, so a paid subscriber can still be blocked mid-session. Check the usage dashboard to see which specific counter is exhausted — it is often a different one from the feature you were using.` },
     { q: `How do I fix NoteGPT not summarizing a YouTube video?`, a: `Check the video has captions ("Show transcript" under "...more" in the description), confirm you have quota remaining, and test the same short video in another browser to rule out a session or cookie problem. Long videos consume more quota and may fail where short ones succeed.` },
-    { q: `Does NoteGPT have unlimited summaries?`, a: `Plans are marketed as unlimited but include quota limits in practice, which is the most frequently reported complaint about the service. If uninterrupted usage matters to you, a tool with one-time credits avoids the issue because nothing resets or runs out unexpectedly.` },
-    { q: `What is the best NoteGPT alternative without quotas?`, a: `For YouTube specifically, YT Summarizer uses one-time credit packs — free summaries every day, then 30 for $9, 200 for $19, or 1,000 for $49 — with credits that never expire and no monthly reset. NotebookLM is the best genuinely free alternative for research use.` },
+    { q: `Does NoteGPT have unlimited summaries?`, a: `Plans are marketed as unlimited but include quota limits in practice, which is the most frequently reported complaint about the service. If uninterrupted usage matters to you, pick a tool that states its limit up front, so nothing runs out unexpectedly.` },
+    { q: `What is the best NoteGPT alternative without quotas?`, a: `For YouTube specifically, YT Summarizer charges once — a free summary every day, then $29 for lifetime access with up to 20 summaries a day, stated up front. NotebookLM is the best genuinely free alternative for research use.` },
   ],
   'glasp-summary-not-working': [
     { q: `Why is my Glasp YouTube summary not working?`, a: `Usually one of three things: you have hit the free daily summary limit, the video has no captions, or the extension's sidebar failed to load after a YouTube layout update. Reload the video page first — that fixes the sidebar case, which is the most common.` },
@@ -6997,19 +6997,19 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `What does "no transcript available" mean on YouTube?`, a: `It means the video has no caption track at all. The four causes are: the creator disabled captions, the video is too new for auto-captions to have generated (usually 1–4 hours), the spoken language is not well supported by YouTube's speech recognition, or the video contains no speech.` },
     { q: `How do I fix a YouTube video with no transcript?`, a: `If the video is recent, wait 1–4 hours for auto-captions to generate. If the creator disabled captions, there is no fix — the text does not exist on YouTube's side, so no transcript tool or summarizer can retrieve it. Your options are a different video, or a tool that transcribes audio directly rather than reading YouTube's captions.` },
     { q: `How do I check whether a YouTube video has a transcript?`, a: `Open the video, click "...more" in the description, and scroll to the bottom. If a "Show transcript" button appears, captions exist. If it is missing, the video has no caption track.` },
-    { q: `Can I still summarize a video with no captions?`, a: `Not with transcript-based tools, which is nearly all of them. You would need a service that runs speech recognition on the audio itself. For any public captioned video, YT Summarizer produces a structured summary in about a minute — 1 free summary a day, then one-time credits from $9.` },
+    { q: `Can I still summarize a video with no captions?`, a: `Not with transcript-based tools, which is nearly all of them. You would need a service that runs speech recognition on the audio itself. For any public captioned video, YT Summarizer produces a structured summary in about a minute — 1 free summary a day, then $29 once for lifetime access.` },
   ],
   'youtube-summary-cut-off-long-videos': [
     { q: `Why is my YouTube summary cut off or incomplete?`, a: `The transcript exceeded the AI model's context window, so only the beginning was processed. A two-hour podcast produces roughly 20,000–25,000 words, and many tools silently drop everything past their limit while still returning a confident, complete-looking summary.` },
     { q: `How do I know if my summary was truncated?`, a: `Check whether it references anything from the final third of the video, and whether it ends with a genuine conclusion or just stops mid-argument. If every point clusters in the first half, the rest was never processed.` },
-    { q: `Which tools handle videos over 2 hours properly?`, a: `Tools that chunk the transcript before summarizing rather than truncating it. Free-tier chatbots and lightweight extensions are the most likely to cut long videos silently. YT Summarizer processes the full transcript, and because pricing is one-time credits, a three-hour video costs the same single credit as a five-minute clip.` },
+    { q: `Which tools handle videos over 2 hours properly?`, a: `Tools that chunk the transcript before summarizing rather than truncating it. Free-tier chatbots and lightweight extensions are the most likely to cut long videos silently. YT Summarizer processes the full transcript, and every video counts as one summary, so a three-hour video costs the same as a five-minute clip.` },
     { q: `Can I work around truncation manually?`, a: `Yes — get the full transcript, paste it in halves or thirds, summarize each part, then summarize those summaries. Slower, but nothing is lost. Asking the model "what conclusions are drawn in the final twenty minutes?" is a quick way to test whether it saw the whole thing.` },
   ],
   'chatgpt-wont-open-youtube-link': [
     { q: `Why won't ChatGPT open my YouTube link?`, a: `ChatGPT cannot process video or audio — it only reads text, and YouTube's player does not expose spoken content as readable text. So pasting a URL gives you either a refusal, a summary of just the title and description, or an invented summary based on the title alone.` },
     { q: `How can I tell if ChatGPT made up a YouTube summary?`, a: `A hallucinated summary is vague, could describe any video with that title, and contains no specific numbers, names, or examples. Ask what was said at a particular timestamp — if it cannot answer or invents something, it never saw the content.` },
     { q: `How do I get ChatGPT to summarize a YouTube video properly?`, a: `Supply the transcript. Open the video, click "...more" then "Show transcript", copy the text (or use a free transcript tool to get it without timestamps), and paste it into ChatGPT with a prompt asking for an overview, key points, and takeaways. It takes about 4–6 minutes per video.` },
-    { q: `Is there a faster way than pasting transcripts into ChatGPT?`, a: `Yes — a dedicated summarizer does the transcript extraction for you. YT Summarizer takes the URL and returns a structured summary in about a minute, with no prompt to write. free daily summaries, then one-time credits from $9 that never expire.` },
+    { q: `Is there a faster way than pasting transcripts into ChatGPT?`, a: `Yes — a dedicated summarizer does the transcript extraction for you. YT Summarizer takes the URL and returns a structured summary in about a minute, with no prompt to write. free daily summaries, then $29 once for lifetime access.` },
   ],
   'youtube-summarizer-not-working-iphone': [
     { q: `Why does my YouTube summarizer not work on iPhone?`, a: `It is almost certainly extension-based, and browser extensions do not run on iOS Safari or the iPhone Chrome app. This is a platform limitation rather than a bug, so reinstalling will not help. Web-based summarizers work normally on iPhone.` },
@@ -7052,16 +7052,16 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
   'best-free-youtube-summarizer-tool': [
     { q: "What is the best completely free YouTube summarizer?", a: "Summarize.tech — no account, no install, unlimited basic summaries. The output is a plain section-by-section overview rather than structured key points, which is the tradeoff for being fully free." },
     { q: "Is there a free YouTube summarizer without signup?", a: "Yes. Summarize.tech works with no account at all, and YT Summarizer gives 1 free summary a day with no account. Most other tools, including NoteGPT and Eightify, require a free account or an extension install before summarizing." },
-    { q: "How many free summaries does YT Summarizer include?", a: "One free summary a day, no account needed. After that, pricing is one-time credit packs from $9 that never expire — there is no subscription." },
+    { q: "How many free summaries does YT Summarizer include?", a: "One free summary a day, no account needed. After that, pricing is $29 once for lifetime access — there is no subscription." },
     { q: "Do free YouTube summarizers work on long videos?", a: "Mostly no. Free tools and chatbot workflows tend to truncate videos over about an hour. If you regularly summarize podcasts or lectures, use a tool that processes the full transcript in chunks." },
   ],
   'best-ai-youtube-summarizers-2026-8-tools-compared': [
-    { q: `What is the best AI YouTube video summarizer in 2026?`, a: `YT Summarizer offers the best value for regular YouTube use — one-time credit packs from $9 that never expire, no subscription, and it handles 2h+ videos without truncating. NotebookLM is the best genuinely free option for research across multiple sources, and Summarize.tech is the fastest free tool with no account required.` },
+    { q: `What is the best AI YouTube video summarizer in 2026?`, a: `YT Summarizer offers the best value for regular YouTube use — $29 once for lifetime access, no subscription, and it handles 2h+ videos without truncating. NotebookLM is the best genuinely free option for research across multiple sources, and Summarize.tech is the fastest free tool with no account required.` },
     { q: `What is the best AI YouTube summariser for UK users?`, a: `The same tools serve both spellings — there is no separate UK version. For YouTube video summaries, the best AI summariser depends on how often you use it: a pay-once tool like YT Summarizer works out cheapest for regular use with no subscription, Summarize.tech is the best genuinely free option for occasional rough overviews, and ChatGPT gives the most control over output format if you don't mind pasting the transcript yourself.` },
     { q: `Which YouTube summarizer is actually free?`, a: `Summarize.tech (no account, basic paragraph output) and NotebookLM (free, deeper research features) are genuinely free. Glarity is a free extension. Most others advertise a "free tier" that is really a trial of 3–10 summaries before a paywall.` },
     { q: `Do AI summarizers work on videos longer than 2 hours?`, a: `Some do, many silently fail. In testing, several tools summarized only the first portion of a 2h 10m podcast while presenting the output as complete. Tools that chunk the full transcript handle long videos correctly; general chatbots and lightweight extensions frequently truncate without warning.` },
     { q: `How accurate are AI YouTube summaries?`, a: `Good for structure, arguments, and overall content; less reliable on specifics like figures, names, and attribution in multi-speaker videos. Treat a summary as a guide to the video rather than a citable source, and verify any number or quote against the original before relying on it.` },
-    { q: `Is a one-time payment summarizer cheaper than a subscription?`, a: `Over any period longer than about two months, yes. Most subscriptions run $5–15/month ($60–180/year) regardless of usage. A one-time pack (for example $19 for 200 summaries) works out under 10 cents per summary and never renews, which suits irregular usage like exam season or research sprints.` },
+    { q: `Is a one-time payment summarizer cheaper than a subscription?`, a: `Over any period longer than about two months, yes. Most subscriptions run $5–15/month ($60–180/year) regardless of usage. A one-time price (for example YT Summarizer's $29 lifetime access) never renews, which suits irregular usage like exam season or research sprints.` },
   ],
   'can-chatgpt-summarize-youtube-videos': [
     { q: `Can ChatGPT watch YouTube videos?`, a: `No. ChatGPT cannot process video or audio — it can only read transcript text you provide. Anything shown visually rather than spoken (diagrams, code on screen, charts) will be missing from any transcript-based summary.` },
@@ -7070,7 +7070,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Can ChatGPT summarize a YouTube video from just the link?`, a: `No. In most configurations ChatGPT cannot open YouTube URLs, and when it appears to, it often summarizes only the title and description — or invents a summary. You need to paste the video's transcript into the chat for a real summary.` },
     { q: `How do I get a YouTube summary with ChatGPT?`, a: `Copy the video's transcript (via YouTube's "Show transcript" button or a free tool like YT Transcript), paste it into ChatGPT with a prompt asking for an overview, key points, and takeaways, then verify anything important against the video. It takes about 4–6 minutes per video.` },
     { q: `Why does ChatGPT cut off summaries of long YouTube videos?`, a: `Long transcripts exceed ChatGPT's context window, especially on the free tier. A 2-hour podcast can run 25,000+ words, and ChatGPT may silently summarize only the first portion. Dedicated summarizers chunk the full transcript so nothing is dropped.` },
-    { q: `What's the fastest way to summarize a YouTube video?`, a: `A dedicated web tool. Paste the URL into YT Summarizer and you get a structured summary in about a minute — no transcript copying, no prompt writing. a summary a day is free with no account needed, then one-time credit packs start at $9 with no subscription.` },
+    { q: `What's the fastest way to summarize a YouTube video?`, a: `A dedicated web tool. Paste the URL into YT Summarizer and you get a structured summary in about a minute — no transcript copying, no prompt writing. a summary a day is free with no account needed, then lifetime access is $29 once with no subscription.` },
     { q: `Can Gemini or Claude summarize YouTube videos?`, a: `Gemini has partial native YouTube access — it works on some videos, accounts, and regions but not others. Claude works like ChatGPT: it needs the transcript pasted in. Neither matches the reliability of a purpose-built summarizer for regular use.` },
   ],
   'youtube-transcript-tools-that-still-work-in-2026': [
@@ -7086,20 +7086,20 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
   ],
   'glasp-alternative-youtube-summarizer': [
     { q: `Does Glasp summarize YouTube videos automatically?`, a: `Not primarily. Glasp is a social highlighting tool — it surfaces the transcript and lets you highlight and save passages yourself. It has some AI features, but its core workflow is manual curation, not one-click summarization.` },
-    { q: `What's the best Glasp alternative for automatic YouTube summaries?`, a: `YT Summarizer, if you want AI-generated structured summaries without reading the transcript: paste a URL, get overview, key points, and takeaways in about a minute. free daily summaries, then one-time packs from $9 — no subscription.` },
+    { q: `What's the best Glasp alternative for automatic YouTube summaries?`, a: `YT Summarizer, if you want AI-generated structured summaries without reading the transcript: paste a URL, get overview, key points, and takeaways in about a minute. free daily summaries, then $29 once for lifetime access — no subscription.` },
     { q: `Should I use Glasp and a summarizer together?`, a: `They pair well. Use a summarizer for speed — triaging videos and extracting key points — and Glasp when you want to curate exact quotes and build a shareable highlight library. They solve different problems.` },
   ],
   'best-notegpt-alternative-2026': [
     { q: `Why are people switching away from NoteGPT?`, a: `The most cited complaint on review sites is quota limits on plans marketed as unlimited — paying users hitting "insufficient quota" errors mid-session. Subscription fatigue is the second driver: another monthly renewal whether you used the tool or not.` },
-    { q: `What's the best NoteGPT alternative for YouTube summaries?`, a: `YT Summarizer, if YouTube is your main use case: one-time credit packs (200 for $19, 1,000 for $49), credits that never expire, no subscription, and no quota resets. NotebookLM is the best free alternative for deep research across multiple sources.` },
-    { q: `Is there a YouTube summarizer with truly no usage limits?`, a: `With one-time credits, the concept of a "limit" changes: you buy a fixed number of summaries and they're yours forever — no weekly cap, no monthly reset, no fair-use clause. YT Summarizer works this way; you only ever buy more when you've actually used what you paid for.` },
+    { q: `What's the best NoteGPT alternative for YouTube summaries?`, a: `YT Summarizer, if YouTube is your main use case: $29 once for lifetime access, up to 20 summaries a day, no subscription, and the limit stated up front. NotebookLM is the best free alternative for deep research across multiple sources.` },
+    { q: `Is there a YouTube summarizer with truly no usage limits?`, a: `Rarely, so be wary of plans that claim it: most "unlimited" plans have a cap somewhere in the terms. What you can find is a limit stated up front. YT Summarizer's $29 lifetime plan allows up to 20 summaries a day, about 600 a month, and says so next to the price. Free tools like Summarize.tech have no meaningful cap but give simpler output.` },
     { q: `Does NoteGPT have a free alternative?`, a: `Yes — NotebookLM (free, best for research), Glarity (free extension), and Summarize.tech (free, basic output). Each has tradeoffs in output structure or device compatibility, covered in the comparison above.` },
   ],
   'how-much-do-youtube-summarizers-cost-2026': [
-    { q: `How much does a YouTube summarizer cost?`, a: `Most charge $5–15/month ($60–180/year). Free options exist with basic output (Summarize.tech, Glarity). YT Summarizer uses one-time packs instead: $19 for 200, or $49 for 1,000 — paid once, credits never expire.` },
-    { q: `What's the cheapest YouTube summarizer for regular use?`, a: `Over any period longer than about two months, one-time credits beat subscriptions. YT Summarizer's $19 pack works out to under 10 cents per summary and never renews; a $9/month subscription costs $108/year regardless of usage.` },
+    { q: `How much does a YouTube summarizer cost?`, a: `Most charge $5–15/month ($60–180/year). Free options exist with basic output (Summarize.tech, Glarity). YT Summarizer charges once instead: $29 for lifetime access, with up to 20 summaries a day and no subscription.` },
+    { q: `What's the cheapest YouTube summarizer for regular use?`, a: `Over any period longer than about three months, a one-time price beats a subscription. YT Summarizer's lifetime access is $29 once and never renews; a $9/month subscription costs $108 a year regardless of usage.` },
     { q: `Are free YouTube summarizers good enough?`, a: `For an occasional gist, yes. The genuinely free tools produce paragraph-style overviews rather than structured notes, and extension-based ones don't work on mobile or managed devices. Regular users typically outgrow them at exactly the moment they need the tool most.` },
-    { q: `Is a YouTube summarizer subscription worth it?`, a: `Only if you use it consistently every month. Subscription value collapses in slow months — you pay the same for two summaries as for two hundred. If your usage is bursty (exam season, research sprints), pay-once credits fit better because unused credits carry over forever.` },
+    { q: `Is a YouTube summarizer subscription worth it?`, a: `Only if you use it consistently every month. Subscription value collapses in slow months — you pay the same for two summaries as for two hundred. If your usage is bursty (exam season, research sprints), a one-time price fits better because quiet months cost nothing.` },
   ],
   'youtube-summarizer-for-doctors-and-medical-professionals': [
     { q: `Can I trust AI summaries for clinical decisions?`, a: `No. Use summaries to triage and navigate medical lectures, but confirm any dose, contraindication, or guideline threshold against the original video and an authoritative reference before it informs patient care.` },
@@ -7298,119 +7298,120 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
   ],
   'youtube-summarizer-vs-notebooklm': [
     { q: `Is NotebookLM better than YT Summarizer?`, a: `For multi-source research and study guides, NotebookLM is better and free. For fast single-video summaries with one paste and no Google account, YT Summarizer is more direct. They suit different jobs.` },
-    { q: `Is NotebookLM free and is YT Summarizer free?`, a: `NotebookLM is free. YT Summarizer has a free tier of 1 summary a day (no account needed), then one-time packs (no subscription, credits never expire).` },
+    { q: `Is NotebookLM free and is YT Summarizer free?`, a: `NotebookLM is free. YT Summarizer has a free tier of 1 summary a day (no account needed), then $29 once for lifetime access (no subscription).` },
     { q: `Can I use both?`, a: `Yes, and many people do — NotebookLM for deep research across videos and documents, YT Summarizer for quick, structured summaries of individual videos throughout the day.` },
   ],
   'yt-summarizer-review': [
-    { q: `Is YT Summarizer free?`, a: `There's a free tier with a summary a day and no card required. After that you buy one-time packs (200/$19, 1,000/$49) that never expire — no subscription.` },
-    { q: `Is YT Summarizer worth it?`, a: `For regular users who want structured summaries and dislike subscriptions, yes — you pay once and own the credits. If you need unlimited free use, a free tool may suit you better.` },
+    { q: `Is YT Summarizer free?`, a: `There's a free tier: 1 summary a day, with no account and no card. For more, lifetime access is $29 one-time, with up to 20 summaries a day and no subscription.` },
+    { q: `Is YT Summarizer worth it?`, a: `For regular users who want structured summaries and dislike subscriptions, yes — you pay $29 once and keep access. If one summary a day is enough, the free tier may be all you need.` },
     { q: `Do I need to install anything?`, a: `No. It's a web app — paste a YouTube URL in your browser, no extension and no login required to try it.` },
   ],
   'ytsummarizer-pricing-is-it-worth-it': [
-    { q: `Is YT Summarizer a subscription?`, a: `No. Every pack is a one-time payment — no monthly fees or recurring charges. You buy a number of summaries (credits) and they never expire.` },
-    { q: `What do the packs cost?`, a: `Free is 1 summary a day, no account needed. Paid packs are one-time: Starter 30 for $9, Pro 200 for $19 (recommended), and Power 1,000 for $49. These are founding-member prices.` },
+    { q: `Is YT Summarizer a subscription?`, a: `No. Lifetime access is one payment of $29, with no monthly fees and nothing that renews. There's also a free summary every day, no account needed.` },
+    { q: `What does YT Summarizer cost?`, a: `Free is 1 summary a day, no account needed. The only paid option is lifetime access: $29 one-time for up to 20 summaries a day, forever, with every summary saved to a searchable library.` },
     { q: `Is the free tier really free forever?`, a: `Yes. The daily allowance refreshes every day and does not expire — 1 summary a day, no account needed. No card is required and there is no trial period that ends.` },
-    { q: `Which pack is the best value?`, a: `Pro, clearly. At $19 for 200 summaries it works out to 9.5 cents each, against 30 cents each on the $9 Starter pack. Starter is a low-commitment way in rather than good value — above roughly 45 summaries, Pro is cheaper in absolute terms too. Power is 4.9 cents each.` },
-    { q: `Do I need to pay if I only watch a couple of videos a day?`, a: `No. One summary a day is exactly what the free allowance covers. The case paid credits solve is bursty usage — nothing for a week, then twelve in an afternoon — because the daily allowance does not bank.` },
-    { q: `Do credits expire, and is there a refund?`, a: `Credits never expire — use them today or next year. There's a 30-day money-back guarantee as long as you've used fewer than 3 summaries.` },
+    { q: `What does "lifetime" mean?`, a: `You keep access for as long as YT Summarizer runs, with no further payments.` },
+    { q: `What if I hit 20 summaries in a day?`, a: `Your allowance resets the next day. Twenty a day is about 600 a month, far more than most people use.` },
+    { q: `Do I need to pay if I only watch a couple of videos a day?`, a: `If it's one a day, no — that's exactly what the free allowance covers. If it's two or three a day, the free allowance won't stretch that far because it doesn't bank, and that's the case lifetime access is for.` },
+    { q: `Is there a refund?`, a: `Yes. There's a 30-day money-back guarantee as long as you've used fewer than 3 summaries. If you bought credits before December 2026, they still work and never expire.` },
   ],
   'youtube-summarizer-vs-summarize-tech': [
     { q: `Is Summarize.tech free?`, a: `Yes, Summarize.tech is free — paste a URL and get a simple section-by-section summary. There's no library and the output is basic, but it costs nothing for an occasional gist.` },
     { q: `Why pay for YT Summarizer if Summarize.tech is free?`, a: `For structured key points and takeaways, a searchable library, and cleaner output you'll actually reuse. If you only need an occasional free gist, Summarize.tech is enough.` },
-    { q: `Does YT Summarizer have a free option?`, a: `Yes — free daily summaries, then one-time packs from $9 (no subscription, credits never expire).` },
+    { q: `Does YT Summarizer have a free option?`, a: `Yes — free daily summaries, then $29 once for lifetime access (no subscription).` },
   ],
   'youtube-summarizer-vs-notta': [
     { q: `Is Notta a YouTube summarizer?`, a: `Notta is primarily a meeting and audio transcription tool with AI summaries; summarizing YouTube is a secondary capability. For YouTube specifically, a dedicated summarizer is more direct.` },
-    { q: `Which is cheaper for summarizing YouTube?`, a: `YT Summarizer over time — its packs are one-time ($19–$49) and never expire, versus Notta's recurring subscription (~$13.99/mo Pro) with a free tier capped at 10 summaries a month.` },
+    { q: `Which is cheaper for summarizing YouTube?`, a: `YT Summarizer over time — its lifetime access is a one-time $29, versus Notta's recurring subscription (~$13.99/mo Pro) with a free tier capped at 10 summaries a month.` },
     { q: `When should I choose Notta?`, a: `When your real need is transcribing your own meetings, interviews, or recordings, especially across languages. For that job Notta is the better tool.` },
   ],
   'youtube-summarizer-vs-mindgrasp': [
     { q: `Does Mindgrasp have a free plan?`, a: `No permanent free tier — only a 4-day trial that requires a credit card. Paid plans run $5.99–$10.99/month. YT Summarizer, by contrast, has a free tier with no card.` },
     { q: `Which is better for students?`, a: `Mindgrasp if you want an all-in-one study suite (notes, flashcards, quizzes across videos and PDFs). YT Summarizer if you mainly summarize YouTube videos and want to avoid a monthly subscription.` },
-    { q: `Which is cheaper?`, a: `For the YouTube-summarizing job, YT Summarizer's pay-once packs are cheaper over a school year than $5.99–$10.99 every month, since credits never expire.` },
+    { q: `Which is cheaper?`, a: `For the YouTube-summarizing job, YT Summarizer's $29 lifetime access is cheaper over a school year than $5.99–$10.99 every month, and it doesn't renew.` },
   ],
   'youtube-summarizer-vs-glarity': [
     { q: `Is Glarity free?`, a: `Yes, Glarity is a free browser extension with unlimited basic summaries and an optional Plus plan. You install it and it summarizes on the YouTube page.` },
     { q: `Why use YT Summarizer instead of a free extension?`, a: `If you can't or don't want to install an extension (managed devices, mobile), prefer cleaner structured output, or want a searchable library, the web app fits better — nothing to install and no permissions to grant.` },
-    { q: `Does YT Summarizer need an extension?`, a: `No. It's a web app — paste a URL in any browser, including on your phone. There's a free tier (a summary a day) then one-time packs.` },
+    { q: `Does YT Summarizer need an extension?`, a: `No. It's a web app — paste a URL in any browser, including on your phone. There's a free tier (a summary a day), then $29 once for lifetime access.` },
   ],
   'eightify-vs-summarize-tech': [
     { q: `Is Eightify free?`, a: `Eightify offers a limited free allowance, then requires a subscription. The output is polished and lives on the YouTube page via a browser extension.` },
     { q: `Is Summarize.tech better than Eightify?`, a: `Summarize.tech is free but basic; Eightify is polished but paid. For an occasional free gist, Summarize.tech wins; for frequent, polished, in-browser use, Eightify is nicer if you accept the subscription.` },
-    { q: `Is there an option that's polished but not a subscription?`, a: `Yes — a pay-once tool like YT Summarizer gives structured summaries and a saved library on a one-time model (free tier, then packs from $9 that never expire), with no extension to install.` },
+    { q: `Is there an option that's polished but not a subscription?`, a: `Yes — a pay-once tool like YT Summarizer gives structured summaries and a saved library on a one-time model (free tier, then lifetime access for $29), with no extension to install.` },
   ],
   'youtube-summarizer-vs-perplexity': [
     { q: `Can Perplexity summarize YouTube videos?`, a: `Yes. Paste the video URL into Perplexity and ask for a summary, and it pulls the transcript and writes one. You may need to ask specifically for key points or timestamps, and pick a stronger model on the free tier. It only works when the video has a transcript available.` },
-    { q: `Is YT Summarizer or Perplexity cheaper for YouTube summaries?`, a: `For YouTube summaries specifically, YT Summarizer is cheaper: a free tier (1 summary a day, no account needed), then one-time packs from $9, with credits that never expire and no subscription. Perplexity Pro is $20 a month, which is good value only if you use its full research engine, not just video summaries.` },
+    { q: `Is YT Summarizer or Perplexity cheaper for YouTube summaries?`, a: `For YouTube summaries specifically, YT Summarizer is cheaper: a free tier (1 summary a day, no account needed), then $29 once for lifetime access, with no subscription. Perplexity Pro is $20 a month, which is good value only if you use its full research engine, not just video summaries.` },
     { q: `Why use a dedicated summarizer if Perplexity already does it?`, a: `Consistency and reliability. A dedicated tool returns the same structured format every time, with no prompt to write and no daily query caps, and it is built around the YouTube transcript pipeline that general engines sometimes fail to fetch.` },
   ],
   'youtube-summarizer-vs-sider': [
     { q: `Can Sider summarize YouTube videos?`, a: `Yes. With the Sider browser extension installed, open a video and use the summarize button in the sidebar — it reads the transcript and returns key points with timestamps, then lets you ask follow-up questions about the video. It works wherever the extension runs and the video has a transcript available.` },
-    { q: `Is YT Summarizer or Sider cheaper for YouTube summaries?`, a: `For YouTube summaries specifically, YT Summarizer is usually cheaper over time: a free tier (1 summary a day, no account needed), then one-time packs from $9 with credits that never expire and no subscription. Sider is a recurring subscription for the whole AI assistant, which is good value only if you use its full feature set, not just video summaries.` },
+    { q: `Is YT Summarizer or Sider cheaper for YouTube summaries?`, a: `For YouTube summaries specifically, YT Summarizer is usually cheaper over time: a free tier (1 summary a day, no account needed), then $29 once for lifetime access, with up to 20 summaries a day and no subscription. Sider is a recurring subscription for the whole AI assistant, which is good value only if you use its full feature set, not just video summaries.` },
     { q: `Do I need a browser extension to use YT Summarizer?`, a: `No. It's a web app — paste a URL in any browser, including on a phone or a work laptop where extensions are blocked. Sider, by contrast, is built around a browser extension and sidebar, so it lives on the YouTube page itself.` },
   ],
   'youtube-summarizer-vs-copilot': [
     { q: `Can Microsoft Copilot summarize YouTube videos?`, a: `Yes — inside the Microsoft Edge browser. Open a video, click the Copilot icon in the sidebar, and ask it to summarize; it reads the video's captions and returns an overview you can ask follow-up questions about. It is free with a Microsoft account, but it only works in Edge and needs the video to have a caption track.` },
-    { q: `Is YT Summarizer or Copilot better for YouTube summaries?`, a: `Copilot is better if you already use Edge and summarize occasionally, since it is free and built in. YT Summarizer is better if you use any other browser, want structured summaries saved to a searchable library, or need reliability on long and caption-light videos. YT Summarizer is a pay-once web app — a free tier, then packs from $9 that never expire, with no subscription.` },
+    { q: `Is YT Summarizer or Copilot better for YouTube summaries?`, a: `Copilot is better if you already use Edge and summarize occasionally, since it is free and built in. YT Summarizer is better if you use any other browser, want structured summaries saved to a searchable library, or need reliability on long and caption-light videos. YT Summarizer is a pay-once web app — a free tier, then lifetime access for $29, with no subscription.` },
     { q: `Does Copilot's YouTube summary work without captions?`, a: `Not reliably. Copilot summarizes the transcript, not the video itself, so it depends on the caption track. Testing in 2026 found accuracy above 90% for subtitled videos but only 60–75% on details for videos without a clean transcript, so always verify important facts against the source.` },
   ],
   'youtube-summarizer-vs-youtube-built-in-ai': [
     { q: `Does YouTube have a built-in AI summary feature?`, a: `Yes, as of 2026 — but in limited form. An Ask button appears under some English-language academic videos for Premium members, and Ask YouTube conversational search expanded on July 6, 2026 to all signed-in U.S. desktop users aged 13 and up. There is still no universal summarize button on every video.` },
     { q: `Do I need YouTube Premium to use YouTube's AI summaries?`, a: `Not for all of them anymore. Ask YouTube dropped its Premium-only restriction on July 6, 2026 for signed-in U.S. desktop users. The on-video Ask tool and AI Overviews in search have been Premium early-access features. Premium itself is $15.99 a month for an individual U.S. plan.` },
-    { q: `Is a dedicated YouTube summarizer still worth it in 2026?`, a: `For most people, yes — because of coverage rather than quality. YouTube's AI is limited to certain videos, users, regions, and devices, and its answers are not saved anywhere. A dedicated tool works on any public video with a transcript, in any browser or country, and saves a structured summary you can search later. YT Summarizer has a free tier of 1 summary a day (no account needed), then pay-once packs from $9 with credits that never expire.` },
+    { q: `Is a dedicated YouTube summarizer still worth it in 2026?`, a: `For most people, yes — because of coverage rather than quality. YouTube's AI is limited to certain videos, users, regions, and devices, and its answers are not saved anywhere. A dedicated tool works on any public video with a transcript, in any browser or country, and saves a structured summary you can search later. YT Summarizer has a free tier of 1 summary a day (no account needed), then pay-once lifetime access for $29.` },
   ],
   'youtube-summarizer-vs-recall': [
     { q: "Is Recall better than YT Summarizer?", a: "It depends on what you need. Recall is better if you want a permanent, connected knowledge base with spaced-repetition quizzes and AI chat across everything you save. YT Summarizer is better if you want the key points of a specific video in seconds with no extension, no account to try, and no subscription. They solve different problems." },
     { q: "How much does Recall cost in 2026?", a: "Recall has a free tier with 10 AI summaries per month plus unlimited saves and notes. Plus is $10 per month billed yearly and unlocks unlimited summaries, the knowledge graph, AI chat, and spaced repetition. Max is $38 per month billed yearly for bulk actions and model choice. There is a 30-day refund window and a 20 percent student discount." },
-    { q: "Is there a YouTube summarizer without a monthly subscription?", a: "Yes. YT Summarizer uses one-time credit packs instead of a subscription: free summaries every day, then 30 for $9, 200 for $19, or 1,000 for $49. Credits never expire and one credit covers a video of any length, so a 3-hour podcast costs the same as a 10-minute clip." },
+    { q: "Is there a YouTube summarizer without a monthly subscription?", a: "Yes. YT Summarizer charges once instead of a subscription: a free summary every day, then $29 for lifetime access with up to 20 summaries a day. Every video of any length counts as one summary, so a 3-hour podcast uses the same allowance as a 10-minute clip." },
   ],
   'ai-browsers-vs-youtube-summarizers-atlas-comet': [
     { q: "Can ChatGPT Atlas summarize YouTube videos?", a: "Yes. Atlas has a ChatGPT sidebar that can summarize the page you are viewing, including a YouTube video page. The main limitation is availability: as of January 2026 Atlas was still macOS-only, with no Windows, iOS, or Android release." },
     { q: "Is Perplexity Comet free in 2026?", a: "Yes. Comet went free worldwide on October 2, 2025 after launching in July 2025 as a $200-per-month Max perk. There is an optional Comet Plus add-on at $5 a month, and Perplexity Pro and Max remain $20 and $200 a month." },
     { q: "Do I still need a YouTube summarizer if I use an AI browser?", a: "If you summarize videos occasionally and are happy switching browsers, probably not. You still need one if you work on a locked-down machine that will not allow a new browser install, summarize on a phone, or want summaries kept in a searchable library rather than buried in chat history." },
     { q: "Are AI browsers safe for summarizing videos?", a: "They carry a broader privacy surface than a single-purpose tool because they observe your whole browsing session. Atlas's memory features attracted security scrutiny in late 2025, including reported prompt-injection risks where a malicious page attempts to plant instructions the assistant later follows." },
-    { q: "What is the cheapest way to summarize YouTube videos in 2026?", a: "Comet is free and is the cheapest option outright. Among paid tools, one-time credit packs beat subscriptions for most people: YT Summarizer is free summaries every day, then $9 for 30, $19 for 200, or $49 for 1,000, with credits that never expire." },
+    { q: "What is the cheapest way to summarize YouTube videos in 2026?", a: "Comet is free and is the cheapest option outright. Among paid tools, a one-time price beats a subscription for most people: YT Summarizer is a free summary every day, then $29 once for lifetime access, with up to 20 summaries a day." },
   ],
   'can-grok-summarize-youtube-videos': [
     { q: "Can Grok summarize YouTube videos?", a: "Yes, Grok will return a summary when you paste a YouTube URL, but it is not watching the video - xAI's Grok 4.5 model card lists input modalities as text and image only. The summary is built from the caption track, description and surrounding web text, so it degrades on videos with no captions." },
     { q: "Does Grok actually watch the video or just read the transcript?", a: "It reads text. xAI's release notes through August 4, 2026 list video generation features but no video input capability, and Grok 4.5 accepts only text and image inputs. Claims that Grok gained video-watching in March 2026 are not supported by xAI's own documentation." },
     { q: "How much does Grok cost in 2026?", a: "Grok has a free tier at $0, SuperGrok at $30 a month, and SuperGrok Plus at $100 a month, verified on x.ai/pricing in August 2026. The pricing page also lists SuperGrok Lite, SuperGrok Heavy, Business and Enterprise tiers without published consumer prices." },
     { q: "What is the most reliable way to summarize a long YouTube video with Grok?", a: "Download the transcript yourself and paste the full text into Grok rather than pasting the URL. Grok 4.5 has a 500,000-token context window, which holds a three-hour podcast transcript of roughly 30,000 words in a single message with room to ask follow-up questions." },
-    { q: "Is there a YouTube summarizer without a monthly subscription?", a: "Yes. YT Summarizer uses one-time credit packs instead of a subscription: free summaries every day, then 30 for $9, 200 for $19, or 1,000 for $49. Credits never expire and one credit covers a video of any length, so a three-hour lecture costs the same as a five-minute clip." },
+    { q: "Is there a YouTube summarizer without a monthly subscription?", a: "Yes. YT Summarizer charges once instead of a subscription: a free summary every day, then $29 for lifetime access with up to 20 summaries a day. Every video of any length counts as one summary, so a three-hour lecture uses the same allowance as a five-minute clip." },
   ],
   'aisumvid-vs-ytsummarizer': [
-    { q: "Is AISumvid better than YT Summarizer?", a: "It depends on how many videos you summarize. AISumvid gives 3 free videos a day and a $29 lifetime plan with unlimited daily videos, which is cheaper for heavy daily use if the service keeps running. YT Summarizer gives 1 free summary a day and one-time packs from $9, which is cheaper for a few videos a week." },
+    { q: "Is AISumvid better than YT Summarizer?", a: "It depends on your busiest day and how much you want to know who you're paying. Both sell a $29 lifetime plan. AISumvid gives 3 free videos a day and says its lifetime plan has no daily cap. YT Summarizer gives 1 free summary a day and allows up to 20 a day on its lifetime plan, with a named maker and a 30-day refund policy." },
     { q: "How much does AISumvid cost in 2026?", a: "In November 2026 AISumvid had a free plan with 3 videos a day and a $29 one-time lifetime plan with unlimited videos a day, shown as reduced from $99. An $8 a month plan was marked as coming soon." },
-    { q: "Is a lifetime deal better than buying credits?", a: "Only if you use it heavily and the company lasts. At YT Summarizer's $19-pack rate, $29 buys about 300 summaries, so a $29 lifetime plan only saves money after a few hundred videos. Below that, credits cost less and don't depend on the service staying open." },
-    { q: "Does YT Summarizer have a lifetime plan?", a: "No. YT Summarizer sells one-time credit packs: $9 for 30 summaries, $19 for 200 and $49 for 1,000. Credits never expire and there is no subscription. An earlier $29 lifetime offer was replaced by these packs in 2026." },
+    { q: "Is a $29 lifetime plan worth it?", a: "Usually, if you'll use it for more than a few months and the company lasts: $29 once is about what two or three months of a typical subscription costs. Check who runs the service and whether there's a refund policy before you buy, because a lifetime plan is only worth as much as the company behind it." },
+    { q: "Does YT Summarizer have a lifetime plan?", a: "Yes. Since December 2026 YT Summarizer's only paid option is lifetime access for $29 one-time, with up to 20 summaries a day and no subscription. It replaced the earlier credit packs ($9, $19 and $49), which are no longer sold." },
     { q: "Which has the better free tier, AISumvid or YT Summarizer?", a: "AISumvid, on volume: 3 videos a day against YT Summarizer's 1 summary a day. Both let you try them without paying, and YT Summarizer's free summary needs no account or credit card." },
   ],
   'tubeonai-vs-ytsummarizer': [
     { q: "Is TubeOnAI's lifetime deal still available?", a: "Not in November 2026. TubeOnAI's AppSumo lifetime deal, with $59, $149 and $379 tiers, showed as sold out, and TubeOnAI's own pricing page listed a free plan and subscriptions from $9 a month." },
     { q: "How much does TubeOnAI cost?", a: "TubeOnAI has a free plan with 400 credits and 3 channel subscriptions, and paid plans at $9, $19 and $29 a month, or $80, $170 and $260 a year, each with a 7-day free trial (pricing page, November 2026)." },
-    { q: "Is there a cheaper alternative to TubeOnAI for YouTube videos?", a: "For YouTube videos only, YT Summarizer usually costs less: 1 free summary a day, then one-time packs of $9 for 30 summaries, $19 for 200 or $49 for 1,000, with no subscription and credits that never expire." },
+    { q: "Is there a cheaper alternative to TubeOnAI for YouTube videos?", a: "For YouTube videos only, YT Summarizer usually costs less: 1 free summary a day, then $29 once for lifetime access with up to 20 summaries a day, and no subscription." },
     { q: "Can TubeOnAI summarize podcasts and PDFs?", a: "Yes. TubeOnAI covers YouTube videos, podcasts, PDFs, articles and uploads, and can summarize new videos from channels you follow automatically. YT Summarizer only summarizes YouTube videos." },
     { q: "Should I use TubeOnAI or YT Summarizer?", a: "Use TubeOnAI if you want one subscription for videos, podcasts and documents, with channel auto-summaries. Use YT Summarizer if you summarize YouTube videos now and then and want to pay once instead of monthly." },
   ],
   'strawberry-vs-ytsummarizer': [
     { q: "How much is Strawberry's lifetime plan?", a: "Strawberry's lifetime plan costs $199 one-time (November 2026). It includes everything in Pro plus priority support and early access to new features. Pro otherwise costs $5 a month billed annually or $12 billed monthly." },
     { q: "Is Strawberry free?", a: "Yes, with limits: 3 hover summaries a day on videos under 15 minutes and 3 detailed summaries a day on videos under 60 minutes. Strawberry is a Chrome extension for YouTube.com and you sign in with email or Google." },
-    { q: "Is Strawberry's $199 lifetime worth it?", a: "Only for heavy daily use. $199 is a little over three years of Strawberry Pro on annual billing, and it would buy roughly 2,000 YT Summarizer summaries at the $19-pack rate." },
-    { q: "Does YT Summarizer need a browser extension?", a: "No. YT Summarizer is a web app: paste a YouTube link in any browser, including on a phone. Your first summary each day is free with no account, then one-time packs start at $9 for 30 summaries." },
-    { q: "Should I pick Strawberry or YT Summarizer?", a: "Pick Strawberry if you browse YouTube in desktop Chrome every day and want hover summaries and chat with channels. Pick YT Summarizer if you want summaries without an extension or subscription, on any device, from $9 once." },
+    { q: "Is Strawberry's $199 lifetime worth it?", a: "Only for heavy daily use. $199 is a little over three years of Strawberry Pro on annual billing, and almost seven times YT Summarizer's $29 lifetime plan." },
+    { q: "Does YT Summarizer need a browser extension?", a: "No. YT Summarizer is a web app: paste a YouTube link in any browser, including on a phone. Your first summary each day is free with no account, then lifetime access is $29 once, with up to 20 summaries a day." },
+    { q: "Should I pick Strawberry or YT Summarizer?", a: "Pick Strawberry if you browse YouTube in desktop Chrome every day and want hover summaries and chat with channels. Pick YT Summarizer if you want summaries without an extension or subscription, on any device, for $29 once." },
   ],
   'youtube-summary-with-chatgpt-and-claude-vs-ytsummarizer': [
     { q: "Is YouTube Summary with ChatGPT & Claude free?", a: "Glasp's extension of that name is described as free on its Chrome Web Store listing and has over a million users. A separate extension with the same name, sold at youtubesummaryapp.com, is free to use with ChatGPT or Claude and offers a $19.99 one-time upgrade." },
     { q: "What does the $19.99 lifetime upgrade include?", a: "On the youtubesummaryapp.com extension, the $19.99 one-time upgrade shows summaries directly on the YouTube page using your own OpenAI or Anthropic API key, so API usage is billed to you separately." },
     { q: "Is YouTube Summary with ChatGPT & Claude made by Glasp?", a: "The popular one is: Glasp Inc. publishes it. The extension sold at youtubesummaryapp.com is a different listing from a different publisher, with 656 users in November 2026." },
     { q: "Do I need a ChatGPT account to summarize YouTube videos?", a: "Not with every tool. Extensions like these hand the transcript to ChatGPT or Claude, so the summary happens in that chatbot. YT Summarizer writes the summary itself, with 1 free summary a day and no account needed." },
-    { q: "What is the best YouTube summarizer without an extension or API key?", a: "YT Summarizer is one option: a web app where you paste a YouTube link in any browser, including on a phone. It gives 1 free summary a day, then one-time packs of $9 for 30 summaries, $19 for 200 or $49 for 1,000." },
+    { q: "What is the best YouTube summarizer without an extension or API key?", a: "YT Summarizer is one option: a web app where you paste a YouTube link in any browser, including on a phone. It gives 1 free summary a day, then $29 once for lifetime access, with up to 20 summaries a day." },
   ],
   'pay-as-you-go-youtube-summarizers': [
-    { q: "Is there a pay-as-you-go YouTube summarizer?", a: "Yes. YT Summarizer, AI Takeaway, Condensr and Bite all sell credits instead of a subscription. YT Summarizer charges one credit per video of any length, with packs of $9 for 30, $19 for 200 and $49 for 1,000 summaries, and the credits never expire." },
-    { q: "Which YouTube summarizer is cheapest per video?", a: "In November 2026, YT Summarizer's $49 pack worked out at 4.9 cents a summary and its $19 pack at 9.5 cents, the lowest per-video prices among the credit-based tools we checked. For a small pack, AI Takeaway's $10 for about 50 takeaways (20 cents each) beats YT Summarizer's $9 for 30 (30 cents each)." },
-    { q: "Do YouTube summarizer credits expire?", a: "Not with YT Summarizer, AI Takeaway or Condensr: all three say their credits never expire. Bite's site doesn't state an expiry for its credit packs, so check before you buy." },
-    { q: "What is the cheapest way to summarize a 3-hour YouTube podcast?", a: "Use a tool that charges per video, not per minute. A 3-hour podcast costs one YT Summarizer credit (4.9 to 30 cents) or one AI Takeaway takeaway (15 to 20 cents), against about 6 Condensr credits ($1.50 to $3) or 108 Bite credits." },
+    { q: "Is there a pay-as-you-go YouTube summarizer?", a: "Yes. AI Takeaway, Condensr and Bite all sell credits instead of a subscription. YT Summarizer used to sell credit packs too, but since December 2026 it charges $29 once for lifetime access, with up to 20 summaries a day." },
+    { q: "Which YouTube summarizer is cheapest per video?", a: "Among the credit-based tools we checked in November 2026, AI Takeaway was cheapest per video, at 15 to 20 cents a takeaway. If you'll summarize more than about 150 to 200 videos in total, YT Summarizer's $29 one-time lifetime access works out cheaper, and it gets cheaper per video the longer you use it." },
+    { q: "Do YouTube summarizer credits expire?", a: "Not with AI Takeaway or Condensr: both say their credits never expire. Bite's site doesn't state an expiry for its credit packs, so check before you buy. YT Summarizer no longer sells credits; credits bought before December 2026 still work and never expire." },
+    { q: "What is the cheapest way to summarize a 3-hour YouTube podcast?", a: "Use a tool that doesn't charge by length. A 3-hour podcast counts as one summary on YT Summarizer (one of your 20 a day on its $29 lifetime plan) or one AI Takeaway takeaway (15 to 20 cents), against about 6 Condensr credits ($1.50 to $3) or 108 Bite credits." },
     { q: "Can I summarize a YouTube video that has no captions?", a: "Not with YT Summarizer or AI Takeaway, which both need a transcript. Condensr uses its own transcription engine instead of YouTube's captions, so it can summarize videos without them." },
   ],
 }

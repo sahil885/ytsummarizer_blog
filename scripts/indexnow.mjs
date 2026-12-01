@@ -93,12 +93,26 @@ while (Date.now() < deadline) {
 }
 await sleep(30 * 1000)
 
-for (let i = 0; i < urls.length; i += 10000) {
-  const res = await fetch('https://api.indexnow.org/indexnow', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify({ host: HOST, key: KEY, keyLocation: KEY_LOCATION, urlList: urls.slice(i, i + 10000) }),
-  })
-  console.log(`IndexNow responded ${res.status} ${res.statusText}`)
-  if (res.status >= 400) { console.error(await res.text()); process.exit(1) }
+// IndexNow verifies the key file asynchronously the first time a key is used and
+// answers 403 SiteVerificationNotCompleted until it has. Retry rather than fail.
+async function submit(batch) {
+  for (let attempt = 1; attempt <= 8; attempt++) {
+    const res = await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host: HOST, key: KEY, keyLocation: KEY_LOCATION, urlList: batch }),
+    })
+    const body = res.status >= 400 ? await res.text() : ''
+    console.log(`IndexNow responded ${res.status} ${res.statusText} (attempt ${attempt})`)
+    if (res.status < 400) return
+    if (res.status === 403 && body.includes('SiteVerificationNotCompleted') && attempt < 8) {
+      console.log('Key verification still pending; retrying in 2 minutes.')
+      await sleep(120 * 1000)
+      continue
+    }
+    console.error(body)
+    process.exit(1)
+  }
 }
+
+for (let i = 0; i < urls.length; i += 10000) await submit(urls.slice(i, i + 10000))
