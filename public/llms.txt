@@ -118,9 +118,14 @@ No mainstream AI assistant watches video. They read the video's stored caption t
 - [YouTube automatic captions not available](https://blog.ytsummarizer.app/blog/youtube-automatic-captions-not-available)
 - [How to add a YouTube playlist to NotebookLM](https://blog.ytsummarizer.app/blog/add-youtube-playlist-to-notebooklm)
 - [TLDR This alternatives for YouTube](https://blog.ytsummarizer.app/blog/tldr-this-alternatives)
+- [Are YouTube captions down right now? How to tell](https://blog.ytsummarizer.app/blog/are-youtube-captions-down)
+- [YouTube CC button greyed out or not working](https://blog.ytsummarizer.app/blog/youtube-cc-button-not-working)
+- [Auto-generated captions in the wrong language](https://blog.ytsummarizer.app/blog/youtube-auto-captions-wrong-language)
+- [How to search inside a YouTube video for a word](https://blog.ytsummarizer.app/blog/search-inside-youtube-video-transcript)
 
 ## Choosing and paying for a YouTube summarizer
 
+- [YouTube summarizer lifetime deals compared (2026)](https://blog.ytsummarizer.app/blog/youtube-summarizer-lifetime-deals-compared)
 - [The cheapest YouTube summarizer in 2026 (real costs)](https://blog.ytsummarizer.app/blog/cheapest-youtube-summarizer-2026)
 - [Do you actually need to pay for one?](https://blog.ytsummarizer.app/blog/do-you-need-to-pay-for-youtube-summarizer)
 - [How many summaries do you actually need a month?](https://blog.ytsummarizer.app/blog/how-many-youtube-summaries-do-you-need)

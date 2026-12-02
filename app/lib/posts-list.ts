@@ -6,6 +6,14 @@ export type PostListEntry = {
 }
 
 export const allPosts: PostListEntry[] = [
+  // Batch 9 (Dec 2026): lifetime-deal buying intent, plus captions-cluster gaps from
+  // 28-day GSC data ("youtube cc not working", "captions not working today", transcript search).
+  { slug: 'youtube-summarizer-lifetime-deals-compared', title: "YouTube Summarizer Lifetime Deals (2026): 5 Compared, and What to Check", description: "YouTube summarizer lifetime deals run from $19.99 to $199. What each includes, the catches — API bills, sold-out deals, daily limits — and how to judge one.", date: '2026-12-02' },
+  { slug: 'are-youtube-captions-down', title: "Are YouTube Captions Down Right Now? How to Tell in 2 Minutes", description: "Captions failing on every video? How to tell a YouTube-wide outage from a problem with your device, app or network — and what to do in each case.", date: '2026-12-02' },
+  { slug: 'youtube-cc-button-not-working', title: "YouTube CC Button Not Working or Greyed Out? What It Means", description: "CC greyed out, missing, or clicking it does nothing? What each one means on YouTube, the fixes for desktop, phone and TV, and when there is no fix.", date: '2026-12-02' },
+  { slug: 'search-inside-youtube-video-transcript', title: "How to Search Inside a YouTube Video for a Word or Phrase", description: "Find the exact moment someone says something in a YouTube video: search the transcript with Ctrl+F, jump to the timestamp, and what to do on a phone.", date: '2026-12-02' },
+  { slug: 'youtube-auto-captions-wrong-language', title: "YouTube Auto-Generated Captions in the Wrong Language? Why and How to Fix", description: "Auto-captions showing gibberish in another language? Usually the video's language is set wrong in YouTube Studio. The fix for creators, and what viewers can do.", date: '2026-12-02' },
+
   // Batch 8 (Nov 2026): gaps from 28-day GSC data around the captions cluster,
   // which now carries most of the blog's 31.5k impressions.
   { slug: 'youtube-subtitles-not-showing', title: "YouTube Subtitles Not Showing? Fixes for Phone, TV and Browser", description: "Subtitles turned on but nothing appears — or they vanish on your phone or TV? The settings that hide them, device-specific fixes, and how to tell if the video simply has none.", date: '2026-11-26' },
@@ -826,7 +834,7 @@ const CTA_VARIANTS: Array<{ test: RegExp; copy: CtaCopy }> = [
   {
     // Caption / transcript mechanics. Reader wants the text to work; the bridge is
     // that having the text still leaves them 9,000 words to read.
-    test: /(caption|subtitle|transcript|timestamps|no-transcript|error-loading|not-loading|doesnt-match|only-showing-partial|copy-youtube)/,
+    test: /(caption|subtitle|transcript|youtube-cc-|timestamps|no-transcript|error-loading|not-loading|doesnt-match|only-showing-partial|copy-youtube)/,
     copy: {
       topHeadline: 'Got the transcript? That is still 9,000 words to read',
       topSub: 'Turn any video into key points in about a minute · Free every day · No subscription',

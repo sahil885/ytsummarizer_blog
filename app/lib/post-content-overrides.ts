@@ -6482,9 +6482,238 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     metaDescription: 'Glasp is a highlighter first and a summarizer second. Six alternatives built for YouTube summaries — free and paid — compared on output, long videos and pricing.',
   },
 
+  // ===== Batch 9 (Dec 2026): lifetime-deal buying intent + captions cluster gaps from GSC =====
+  'youtube-summarizer-lifetime-deals-compared': {
+    title: "YouTube Summarizer Lifetime Deals (2026): 5 Compared, and What to Check",
+    metaDescription: "YouTube summarizer lifetime deals run from $19.99 to $199. What each includes, the catches — API bills, sold-out deals, daily limits — and how to judge one.",
+    date: '2026-12-02',
+    content: `
+      <p><strong>Quick answer:</strong> You can still buy a YouTube summarizer once instead of paying monthly, but the deals differ far more than their prices suggest. AISumvid and YT Summarizer both charge $29: AISumvid advertises unlimited daily use, while YT Summarizer caps you at 20 summaries a day but names its maker and states a refund policy. Strawberry's lifetime plan is $199 for a full Chrome extension. The $19.99 upgrade to the youtubesummaryapp.com extension still leaves you paying OpenAI or Anthropic for every summary. And TubeOnAI's $59 AppSumo deal was sold out when we checked.</p>
+      <p>Prices below were checked on each tool's own site in November 2026, and YT Summarizer's in December 2026. Disclosure: this blog is run by YT Summarizer, so weigh what we say about our own tool accordingly.</p>
+
+      <h2>The lifetime deals, side by side</h2>
+      <table>
+        <tr><th>Tool</th><th>One-time price</th><th>What it includes</th><th>Free to try</th><th>The catch</th></tr>
+        <tr><td>YT Summarizer</td><td>$29</td><td>Up to 20 summaries a day, every summary saved to a searchable library</td><td>1 summary a day, no account</td><td>A daily limit, and the video needs captions</td></tr>
+        <tr><td>AISumvid</td><td>$29, shown as down from $99</td><td>Unlimited videos a day, per its site; future Pro features</td><td>3 videos a day</td><td>Doesn't name who runs it; no refund policy on its homepage; countdown pricing</td></tr>
+        <tr><td>Strawberry</td><td>$199</td><td>Everything in Pro, plus priority support and early access to new features</td><td>3 hover and 3 detailed summaries a day</td><td>Chrome extension only, and about seven times the price</td></tr>
+        <tr><td>YouTube Summary with ChatGPT &amp; Claude (youtubesummaryapp.com)</td><td>$19.99</td><td>Summaries shown on the YouTube page</td><td>Free version opens summaries in ChatGPT or Claude</td><td>Runs on your own API key, so OpenAI or Anthropic bills you per summary</td></tr>
+        <tr><td>TubeOnAI (AppSumo)</td><td>$59, $149 or $379 tiers</td><td>Monthly credits and channel subscriptions</td><td>Free plan with 400 credits</td><td>Sold out in November 2026; subscriptions only until it returns</td></tr>
+      </table>
+
+      <h2>Six things to check before you pay once</h2>
+      <ol>
+        <li><strong>Who runs it.</strong> A lifetime plan is worth exactly as long as the company keeps the service running. "Lifetime" almost always means the lifetime of the product, not yours. A named maker and a track record are the minimum.</li>
+        <li><strong>The refund policy.</strong> Look for a written refund window before you pay. AppSumo deals come with AppSumo's own window (TubeOnAI's listing showed 60 days); direct deals vary, and some don't mention refunds at all.</li>
+        <li><strong>The real daily limit.</strong> "Unlimited" is hard to sustain on a one-time price, because every summary costs the seller AI and transcript fees for as long as you use it. Search the terms for "fair use" or "limit". A limit stated up front is easier to plan around than one you discover mid-session.</li>
+        <li><strong>Ongoing costs.</strong> Some "lifetime" upgrades run on your own OpenAI or Anthropic API key, so you keep paying for every summary on top of the one-time price.</li>
+        <li><strong>Countdowns and scarcity.</strong> "Today only" and "92 of 100 slots left" exist to stop you comparing. A deal worth buying is still worth buying after a week on the free tier.</li>
+        <li><strong>Where it runs.</strong> Extension-only tools don't work on iPhone, in Chrome on Android, or on locked-down work laptops. If you summarize on your phone, a web app is the safer thing to buy for life. See <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a>.</li>
+      </ol>
+
+      <h2>Is a lifetime deal better than a subscription?</h2>
+      <p>On cost, usually. Typical YouTube summarizer subscriptions run $9–15 a month, which is $108–180 a year, so a $29 lifetime plan pays for itself in two to four months. The risk sits on the other side: with a subscription you can leave the day the tool gets worse, while with a lifetime plan you've already paid. That's why the six checks above matter more than the price. For every pricing model compared, see <a href="/blog/how-much-do-youtube-summarizers-cost-2026">what YouTube summarizers cost in 2026</a>.</p>
+
+      <h2>Which one fits you</h2>
+      <ul>
+        <li><strong>You want summaries inside the YouTube feed in desktop Chrome, for years:</strong> Strawberry's lifetime plan, if $199 is fine. See <a href="/blog/strawberry-vs-ytsummarizer">Strawberry compared</a>.</li>
+        <li><strong>You need more than 20 summaries on some days:</strong> AISumvid's unlimited claim fits, if you're comfortable not knowing who runs it. See <a href="/blog/aisumvid-vs-ytsummarizer">AISumvid compared</a>.</li>
+        <li><strong>You already pay for the OpenAI or Anthropic API:</strong> the $19.99 extension upgrade is cheap for you. See <a href="/blog/youtube-summary-with-chatgpt-and-claude-vs-ytsummarizer">the two extensions with that name</a>.</li>
+        <li><strong>You want a named maker, a refund policy and a searchable library on any device:</strong> YT Summarizer.</li>
+      </ul>
+      <p><a href="${P}">YT Summarizer</a> gives you one free summary a day with no account, so you can judge the output on your own videos before paying anything. Lifetime access is $29 once: up to 20 summaries a day, forever, with a full refund within 30 days if you've used fewer than 3 summaries.</p>
+    `,
+  },
+
+  'are-youtube-captions-down': {
+    title: "Are YouTube Captions Down Right Now? How to Tell in 2 Minutes",
+    metaDescription: "Captions failing on every video? How to tell a YouTube-wide outage from a problem with your device, app or network — and what to do in each case.",
+    date: '2026-12-02',
+    content: `
+      <p><strong>Quick answer:</strong> Test a second video that you know has captions, on a second device on a different network. If captions fail everywhere, the problem is probably on YouTube's side and the only fix is to wait. If they work on the other device, the problem is local: your browser, app, extensions or network. If they fail on one video only, that video's caption track is the problem.</p>
+
+      <h2>The 2-minute test</h2>
+      <ol>
+        <li>Open a recent video from a large channel that captions everything — most major news and education channels do — and turn CC on.</li>
+        <li>Try the same video on another device. Your phone on mobile data is ideal, because it changes the device, the app and the network in one go.</li>
+        <li>Compare the results with the table below.</li>
+      </ol>
+      <table>
+        <tr><th>What you see</th><th>What it means</th></tr>
+        <tr><td>Captions fail on every video, on every device</td><td>Probably YouTube's side. Wait and retry.</td></tr>
+        <tr><td>Captions fail on one device only</td><td>Local: browser, app, extension or cache.</td></tr>
+        <tr><td>Captions work on mobile data but not on your Wi-Fi</td><td>Your network: a VPN, DNS filter, or school or work firewall blocking caption requests.</td></tr>
+        <tr><td>Captions fail on one video only</td><td>That video's track is missing, still processing or broken.</td></tr>
+      </table>
+
+      <h2>How to confirm it's YouTube</h2>
+      <p>YouTube has no public status page for captions. The quickest signals are TeamYouTube's account on X, which acknowledges known issues, and outage trackers that collect user reports. A burst of reports in the last hour that mention captions or subtitles is a reasonable confirmation.</p>
+      <p>Caption problems are often partial — one platform, such as the TV app, or one feature, such as auto-generated captions — so "YouTube is working" doesn't rule one out.</p>
+
+      <h2>If it's only you</h2>
+      <ul>
+        <li><strong>Browser:</strong> open the video in an incognito or private window. If captions work there, an extension (often an ad blocker or video enhancer) is interfering. Clearing the site data for youtube.com fixes a stuck caption setting.</li>
+        <li><strong>App:</strong> update the YouTube app, then restart it. On Android, clearing the app's cache helps; on iPhone, reinstalling does the same job.</li>
+        <li><strong>Network:</strong> switch off any VPN and try again. School and work networks sometimes let the video through but block the separate request that loads captions, which shows up as "error loading captions".</li>
+        <li><strong>Account:</strong> caption preferences are saved to your account, so try signed out. If that works, reset the caption options in the player's settings.</li>
+      </ul>
+
+      <h2>If it's one video</h2>
+      <p>No CC button means the video has no caption track at all — see <a href="/blog/youtube-cc-button-not-working">the CC button greyed out or missing</a>. A CC button that leads to an error means the track exists but didn't load; that's covered step by step in <a href="/blog/youtube-error-loading-captions">YouTube "error loading captions"</a>. Brand-new uploads may simply not have auto-captions yet — see <a href="/blog/how-long-youtube-takes-to-transcribe-video">how long YouTube takes to transcribe a video</a>.</p>
+
+      <h2>While you wait</h2>
+      <p>Most YouTube-side caption problems clear without you doing anything. If captions still fail on several devices a day later, it's unlikely to be an outage — go back to the local checks above, or work through <a href="/blog/youtube-captions-not-working">the full list of causes</a>.</p>
+      <p>One honest caveat: transcript and summary tools read the same caption track, so during a YouTube-wide caption outage they may fail too. Once captions are back, <a href="${P}">YT Summarizer</a> turns a video's captions into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then $29 once for lifetime access.</p>
+    `,
+  },
+
+  'youtube-cc-button-not-working': {
+    title: "YouTube CC Button Not Working or Greyed Out? What It Means",
+    metaDescription: "CC greyed out, missing, or clicking it does nothing? What each one means on YouTube, the fixes for desktop, phone and TV, and when there is no fix.",
+    date: '2026-12-02',
+    content: `
+      <p><strong>Quick answer:</strong> A greyed-out or missing CC button means the video has no caption track you can use, and no setting on your side can switch one on. If the button works but nothing appears, a display setting is hiding the captions. If captions switch on and you see "error loading captions", the track exists but failed to load.</p>
+
+      <h2>Greyed out or missing: the video has no captions</h2>
+      <p>The CC button only works when a caption track exists. A video ends up without one when:</p>
+      <ul>
+        <li><strong>The creator never added captions and YouTube didn't generate any.</strong> Auto-captions are skipped on many music videos, noisy recordings and videos in languages YouTube doesn't auto-caption. See <a href="/blog/youtube-automatic-captions-not-available">automatic captions not available</a>.</li>
+        <li><strong>The video is brand new.</strong> Auto-captions usually appear within minutes to a few hours of upload. See <a href="/blog/how-long-youtube-takes-to-transcribe-video">how long YouTube takes to transcribe a video</a>.</li>
+        <li><strong>The creator removed or unpublished the track.</strong> Only the creator can restore it.</li>
+        <li><strong>It's a live stream.</strong> Live captions depend on the channel's setup, and many streams have none until after they end.</li>
+      </ul>
+
+      <h2>The button works, but nothing appears</h2>
+      <p>This is a display problem rather than a missing track. The usual causes are a caption style with 0% opacity or a colour that matches the background, the wrong subtitle track selected, or your phone's own caption settings overriding YouTube. The fixes for each device are in <a href="/blog/youtube-subtitles-not-showing">YouTube subtitles not showing</a>.</p>
+
+      <h2>Clicking CC does nothing at all</h2>
+      <ul>
+        <li><strong>On a computer:</strong> press <strong>C</strong> on your keyboard while the video has focus — it toggles captions without the button. If the player's controls ignore clicks, reload the page or try a private window to rule out extensions.</li>
+        <li><strong>On a phone:</strong> tap the video once to bring up the controls before tapping CC, and update the app if the button stays unresponsive.</li>
+        <li><strong>On Shorts:</strong> there's no CC button in the usual place; look for Captions in the three-dot menu instead.</li>
+        <li><strong>On a smart TV:</strong> press up or select to reveal the player controls, then choose the CC or settings icon. Some TVs also need a system-wide caption setting switched on before apps will show captions.</li>
+      </ul>
+
+      <h2>It says "error loading captions"</h2>
+      <p>That means the button and the track are fine but the request failed — often an extension, a network filter or a temporary YouTube problem. Step-by-step fixes are in <a href="/blog/youtube-error-loading-captions">YouTube "error loading captions"</a>, and if it's happening on every video, check <a href="/blog/are-youtube-captions-down">whether YouTube captions are down</a>.</p>
+
+      <h2>If you just need what was said</h2>
+      <p>When a video has no caption track, transcript tools and AI summarizers can't help either, because they read that same track — your options are asking the creator or using speech-to-text, covered in <a href="/blog/summarize-youtube-video-without-transcript">summarizing a video with no transcript</a>. When the track exists but the player won't show it, <a href="https://yttranscript.app">YT Transcript</a> pulls the full text, and <a href="${P}">YT Summarizer</a> turns it into key points in about a minute — one free summary a day with no account needed, then $29 once for lifetime access.</p>
+    `,
+  },
+
+  'search-inside-youtube-video-transcript': {
+    title: "How to Search Inside a YouTube Video for a Word or Phrase",
+    metaDescription: "Find the exact moment someone says something in a YouTube video: search the transcript with Ctrl+F, jump to the timestamp, and what to do on a phone.",
+    date: '2026-12-02',
+    content: `
+      <p><strong>Quick answer:</strong> Open the video's transcript — the three-dot menu below the player, or "...more" in the description, then <strong>Show transcript</strong> — and use your browser's find (<strong>Ctrl+F</strong> on Windows, <strong>Cmd+F</strong> on a Mac). Matching lines highlight in the transcript panel; click a line to jump to that moment in the video. The panel has no search box of its own, and phones have no find option inside the app, so use a transcript tool there.</p>
+
+      <h2>On a computer</h2>
+      <ol>
+        <li>Open the video on youtube.com.</li>
+        <li>Open the transcript: click the three-dot menu below the player and choose <strong>Show transcript</strong>, or expand the description with <strong>"...more"</strong> and scroll to the transcript button.</li>
+        <li>Press Ctrl+F (Cmd+F) and type a word you expect to hear.</li>
+        <li>Step through the matches, then click the highlighted line. The video jumps to that timestamp.</li>
+      </ol>
+      <p>Search for one distinctive word rather than a whole phrase. Automatic captions often mishear names, jargon and numbers, so an exact phrase fails where a single word would match. If a name won't match, search for a word said just before or after it.</p>
+
+      <h2>On a phone</h2>
+      <p>The YouTube app shows the transcript inside the expanded description, but it has no way to search it — you can only scroll. Two workarounds:</p>
+      <ul>
+        <li><strong>Open the video in your phone's browser</strong> instead of the app, open the transcript, and use the browser's find-in-page option (in Chrome's menu, or "Find on Page" from Safari's share or address-bar menu).</li>
+        <li><strong>Paste the URL into a transcript tool</strong> such as <a href="https://yttranscript.app">YT Transcript</a>, which shows the whole transcript as text you can search, copy or save.</li>
+      </ul>
+
+      <h2>Searching across several videos</h2>
+      <p>YouTube's own search box finds videos, not moments inside them. If you need to find which of a channel's videos mentions something, get the transcripts as text and search them together in a document or notes app — far faster than opening each video's panel in turn.</p>
+
+      <h2>Why the search sometimes finds nothing</h2>
+      <ul>
+        <li><strong>The word was misheard.</strong> Auto-captions spell unfamiliar names phonetically. Try a nearby word. See <a href="/blog/youtube-transcript-doesnt-match-audio">transcript doesn't match the audio</a>.</li>
+        <li><strong>Find isn't reaching the panel.</strong> Make sure the transcript panel is open and has loaded before you search. More causes in <a href="/blog/youtube-transcript-search-not-working">YouTube transcript search not working</a>.</li>
+        <li><strong>There's no transcript at all.</strong> No captions means nothing to search — see <a href="/blog/youtube-no-transcript-available-fix">"no transcript available" explained</a>.</li>
+        <li><strong>The panel shows only part of the transcript.</strong> Then the word may be in the part that's missing. See <a href="/blog/youtube-transcript-only-showing-partial">transcript only showing part of the video</a>.</li>
+      </ul>
+
+      <h2>When you want the gist rather than one moment</h2>
+      <p>Searching works when you know the word you're after. When you want to know what a long video covers before deciding which part to watch, <a href="${P}">YT Summarizer</a> turns it into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then $29 once for lifetime access.</p>
+    `,
+  },
+
+  'youtube-auto-captions-wrong-language': {
+    title: "YouTube Auto-Generated Captions in the Wrong Language? Why and How to Fix",
+    metaDescription: "Auto-captions showing gibberish in another language? Usually the video's language is set wrong in YouTube Studio. The fix for creators, and what viewers can do.",
+    date: '2026-12-02',
+    content: `
+      <p><strong>Quick answer:</strong> YouTube uses the video's language setting to decide which language to transcribe. If a creator leaves the setting on English for a video spoken in Spanish, the automatic captions try to read Spanish speech as English and come out as phonetic nonsense. Creators fix it in YouTube Studio by setting the correct video language. Viewers can't fix the track itself, but should first rule out auto-translate, which causes most "wrong language" complaints.</p>
+
+      <h2>First, rule out auto-translate</h2>
+      <p>Open the player's settings and look at the subtitle option. If it shows a translation from one language into another, the captions are fine and auto-translate is switched on — it stays on across videos until you turn it off. That case is covered in <a href="/blog/youtube-auto-translate-captions-wrong">auto-translated captions wrong or nonsense</a>. If it shows a single "(auto-generated)" track in a language nobody in the video is speaking, read on.</p>
+
+      <h2>Why auto-captions come out in the wrong language</h2>
+      <ul>
+        <li><strong>The video language is set wrong.</strong> The most common cause, and often an accident: a channel's upload default carries the wrong language onto every new video.</li>
+        <li><strong>The video mixes languages.</strong> Automatic captions transcribe one language per video, so the parts in a second language come out garbled.</li>
+        <li><strong>Heavy accents or code-switching.</strong> Speakers moving between languages mid-sentence confuse speech recognition even when the setting is right.</li>
+        <li><strong>The language isn't supported for automatic captions.</strong> Then YouTube either produces nothing or a poor track. See <a href="/blog/youtube-automatic-captions-not-available">automatic captions not available</a>.</li>
+      </ul>
+
+      <h2>The fix for creators</h2>
+      <ol>
+        <li>In YouTube Studio, open <strong>Content</strong> and select the video.</li>
+        <li>On the details page, open the language section (under <strong>Show more</strong>, "Language and captions certification") and set <strong>Video language</strong> to the language actually spoken.</li>
+        <li>Save. YouTube regenerates the automatic captions in the new language, which can take a while on long videos.</li>
+        <li>Fix the source of the problem too: check the default video language in your channel's <strong>upload defaults</strong> so future uploads start correct.</li>
+      </ol>
+      <p>For videos that mix languages, upload your own caption file rather than relying on automatic captions. If the upload fails, see <a href="/blog/youtube-caption-track-failed-to-update">"your caption track failed to update"</a>.</p>
+
+      <h2>What viewers can do</h2>
+      <ul>
+        <li><strong>Check for another track.</strong> Some videos carry a creator-uploaded track alongside the broken automatic one.</li>
+        <li><strong>Tell the creator.</strong> A comment saying "auto-captions are in the wrong language — the video language setting may be wrong" is usually all it takes, since most creators don't watch with captions.</li>
+        <li><strong>Don't rely on tools that read the captions.</strong> Transcript tools and AI summarizers read the same track, so a wrong-language track produces a wrong transcript and a wrong summary.</li>
+      </ul>
+
+      <h2>When the captions are right</h2>
+      <p>For the many videos where the track is fine, <a href="${P}">YT Summarizer</a> turns it into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then $29 once for lifetime access. For more caption problems, see <a href="/blog/youtube-captions-not-working">why YouTube captions stop working</a>.</p>
+    `,
+  },
+
 }
 
 export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
+  // ===== Batch 9 (Dec 2026) =====
+  'youtube-summarizer-lifetime-deals-compared': [
+    { q: `Is there a lifetime deal for a YouTube summarizer?`, a: `Yes. In late 2026, YT Summarizer and AISumvid both sold lifetime access for $29, Strawberry sold a $199 lifetime plan, and the youtubesummaryapp.com extension had a $19.99 one-time upgrade that runs on your own API key. TubeOnAI's AppSumo lifetime deal was sold out.` },
+    { q: `What does "lifetime" mean on a software deal?`, a: `Almost always the lifetime of the product, not yours: you keep access for as long as the company keeps the service running, with no further payments. That's why who runs it matters as much as the price.` },
+    { q: `Are lifetime deals on AI tools risky?`, a: `The main risks are the company shutting down, limits appearing later, and upgrades that still bill you per use through your own API key. Check who runs it, whether there's a written refund policy, and what the daily limit really is before you pay.` },
+    { q: `Is YT Summarizer's lifetime deal unlimited?`, a: `No. Lifetime access is $29 once for up to 20 summaries a day, about 600 a month, and the limit is stated next to the price. There's a full refund within 30 days if you've used fewer than 3 summaries.` },
+  ],
+  'are-youtube-captions-down': [
+    { q: `Are YouTube captions down right now?`, a: `Test a video you know has captions on a second device on a different network, such as your phone on mobile data. If captions fail everywhere, it's probably YouTube's side; if they work on the other device, the problem is your browser, app or network.` },
+    { q: `Does YouTube have a status page for captions?`, a: `No public one. The quickest signals are TeamYouTube's account on X, which acknowledges known issues, and outage trackers that collect user reports.` },
+    { q: `Why do captions work on my phone but not my computer?`, a: `Then the problem is local to the computer: usually a browser extension, a stuck caption setting saved to the site, or a network filter. Try a private window, then clear youtube.com's site data.` },
+    { q: `How long do YouTube caption problems last?`, a: `Most YouTube-side problems clear without you doing anything. If captions still fail on several devices a day later, it's unlikely to be an outage — work through the local causes instead.` },
+  ],
+  'youtube-cc-button-not-working': [
+    { q: `Why is the CC button greyed out on YouTube?`, a: `The video has no caption track you can use. The creator didn't add captions and YouTube didn't generate any — common on music videos, noisy recordings and brand-new uploads — or the creator removed the track.` },
+    { q: `Can I force captions on a video that has none?`, a: `No. Only the creator can add a caption track. Without one, transcript tools and summarizers can't help either, because they read that same track.` },
+    { q: `What is the keyboard shortcut for YouTube captions?`, a: `Press C while the video has focus on a computer. It toggles captions on and off without the CC button.` },
+    { q: `Why does CC work on my phone but not on my TV?`, a: `TV apps keep their own caption setting, and some TVs also need a system-wide caption setting switched on before any app shows captions. Reveal the player controls and use the CC or settings icon.` },
+  ],
+  'search-inside-youtube-video-transcript': [
+    { q: `Can you search what is said in a YouTube video?`, a: `Yes. Open the video's transcript, press Ctrl+F (Cmd+F on a Mac) and type a word. Matching lines highlight, and clicking one jumps the video to that moment.` },
+    { q: `Why doesn't the YouTube transcript have a search bar?`, a: `The transcript panel has no search box of its own. Your browser's find-in-page works on it instead, as long as the panel is open and loaded.` },
+    { q: `How do I search a YouTube transcript on my phone?`, a: `The app can't search it. Open the video in your phone's browser and use find-in-page, or paste the URL into a transcript tool and search the text there.` },
+    { q: `Why can't I find a word I know was said?`, a: `Automatic captions often mishear names, jargon and numbers. Search for a single nearby word instead of the exact phrase.` },
+  ],
+  'youtube-auto-captions-wrong-language': [
+    { q: `Why are YouTube's automatic captions in the wrong language?`, a: `Usually the video's language is set wrong in YouTube Studio, so YouTube transcribes the speech as if it were another language. Mixed-language videos and heavy code-switching cause it too.` },
+    { q: `How do I change the language of automatic captions on my video?`, a: `In YouTube Studio, open the video's details, set Video language to the language actually spoken and save. YouTube regenerates the automatic captions, which can take a while on long videos. Check your upload defaults so it doesn't happen again.` },
+    { q: `Is it auto-translate or the captions themselves?`, a: `Check the subtitle option in the player's settings. If it shows a translation from one language into another, auto-translate is on and the original captions are fine. A single auto-generated track in the wrong language is a language-setting problem.` },
+    { q: `Can viewers fix wrong-language auto captions?`, a: `No — only the creator can change the video language. Check for another track, and leave a comment letting the creator know.` },
+  ],
   // ===== Batch 8 (Nov 2026) =====
   'youtube-subtitles-not-showing': [
     { q: `Why are my YouTube subtitles turned on but not showing?`, a: `Usually a display setting: a caption style with 0% font opacity or a colour matching the background, the wrong subtitle track selected, or a phone-level caption preference overriding YouTube. Reset the caption options to default in the player's gear menu.` },
