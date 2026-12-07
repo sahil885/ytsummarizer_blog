@@ -167,7 +167,7 @@ const postFaqs: Record<string, Array<{ q: string; a: string }>> = {
   ],
   'notegpt-vs-ytsummarizer-honest-comparison-2026': [
     { q: 'Is NoteGPT or YT Summarizer better for students?', a: 'NoteGPT is better for students who want summaries integrated into a full study workflow — it generates mind maps, flashcards, and note templates. YT Summarizer is better for students who already have a note system (Notion, Obsidian) and just want clean summaries to paste into it.' },
-    { q: 'How much does each tool cost?', a: 'NoteGPT uses a freemium + subscription model starting around $7/month up to $19/month for the full feature set. YT Summarizer charges $29 once for lifetime access (no subscription) — pay once, use forever. The break-even point is roughly 3 months of NoteGPT use.' },
+    { q: 'How much does each tool cost?', a: 'NoteGPT is a subscription: Pro is $9.99 a month ($108 a year), Unlimited $29 a month ($239 a year) and Max $99 a month ($829 a year), as of December 2026. YT Summarizer charges $29 once for lifetime access (no subscription) — pay once, use forever. Against NoteGPT Pro, the break-even point is roughly 3 months.' },
     { q: 'Can I use both NoteGPT and YT Summarizer?', a: 'Yes, and some users do. NoteGPT for dedicated study sessions where you want mind maps and flashcards. YT Summarizer for everything else — news, podcasts, quick reviews. The pay-once cost makes it reasonable to have both if your use cases genuinely differ.' },
     { q: 'Which tool has better summary quality?', a: 'Both produce strong summaries on standard videos. NoteGPT tends to give longer, more detailed output with visual structures. YT Summarizer tends to give tighter, more copyable bullet summaries. Quality is comparable; the right choice depends on whether you want rich study outputs or clean summaries.' },
   ],
@@ -1318,7 +1318,7 @@ const posts: Record<string, { title: string; content: string; date: string; meta
       <h4>YT Summarizer — Pay-Once, No Subscription</h4>
       <p>The only tool in this market that combines good output quality, no subscription, and no usage caps. Pay once — no weekly reset, no monthly fee, no tiered pricing. Works on any device with a browser (no extension installation required). <a href="https://ytsummarizer.app" style="color: var(--accent); font-weight: 600;">Try the free tier to test output quality before buying.</a></p>
       <p><strong>Output format:</strong> Structured bullet points, organized by topic. Clean enough to paste directly into Notion or Obsidian. Handles long videos (2+ hours) without truncating — important for lectures and conference recordings.</p>
-      <p><strong>The math on subscription alternatives:</strong> Eightify unlimited costs $96-144/year. NoteGPT unlimited costs $84-180/year. YT Summarizer's lifetime access is $29 once. The one-time price pays for itself against any subscription in two to four months.</p>
+      <p><strong>The math on subscription alternatives:</strong> Eightify unlimited costs $96-144/year. NoteGPT costs $108-239/year for its Pro and Unlimited plans on annual billing. YT Summarizer's lifetime access is $29 once. The one-time price pays for itself against any subscription in two to four months.</p>
 
       <h4>Summarize.tech — Free, Unlimited, Lower Quality</h4>
       <p>Completely free, no account, no caps. Paste a URL, get a paragraph summary. The quality gap compared to paid tools is real — summaries are shallower, miss nuance, and don't structure output into bullet points. For quick "should I watch this?" decisions, it's excellent. For actual study notes or research work, the unstructured output requires too much manual reorganization to be efficient.</p>
@@ -1330,7 +1330,7 @@ const posts: Record<string, { title: string; content: string; date: string; meta
       <p>Eightify's unlimited plan removes the 3/week cap. Output quality is good — timestamped chapter summaries are genuinely useful for navigating long videos. The subscription model means you pay every month whether you use it or not. For heavy daily users, the subscription is defensible. For intermittent users (who hit the free cap only during busy periods), a one-time tool is more economical.</p>
       <p><strong>Who should consider it:</strong> Daily users who want the best Chrome extension UX and don't mind monthly billing.</p>
 
-      <h4>NoteGPT — $7-19/Month, Features Beyond Summaries</h4>
+      <h4>NoteGPT — From $9.99/Month, Features Beyond Summaries</h4>
       <p>NoteGPT goes beyond summarization — mind maps, flashcards, Q&A on video content. If you want an all-in-one study workflow, the extra features justify the monthly cost. For pure summarization, you're paying for features you don't use. See our <a href="/blog/best-youtube-summarizers-for-students-2026-free-paid" style="color: var(--accent); font-weight: 600;">student-focused comparison</a> for the full NoteGPT breakdown.</p>
 
       <h3>Free With Caps (What Most Tools Actually Offer)</h3>
@@ -1604,7 +1604,7 @@ const posts: Record<string, { title: string; content: string; date: string; meta
       <p>The cost comparison: $29 once for lifetime access vs. $8-15/month subscription. Over a 3-year degree: $29 vs. $288–540 in subscriptions. Over a 2-year Masters: $29 vs. $192–360. See the full breakdown: <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription" style="color: var(--accent); font-weight: 600;">YouTube summarizer pricing compared</a>.</p>
 
       <h2>Subscription Options Worth Considering</h2>
-      <h3>NoteGPT ($7-19/month)</h3>
+      <h3>NoteGPT (from $9.99/month)</h3>
       <p>The only subscription tool worth considering for students, because it adds genuinely study-specific features: mind maps, flashcard generation, and note templates. If you want summaries integrated into a full study system — not just summaries to paste elsewhere — NoteGPT offers value beyond the base summarization. The key question is whether you'll use those features consistently enough to justify the ongoing cost.</p>
       <p>Verdict: worth it during intensive study semesters. Not worth maintaining over breaks or low-use periods. Compare directly: <a href="/blog/notegpt-vs-ytsummarizer-honest-comparison-2026" style="color: var(--accent); font-weight: 600;">NoteGPT vs YT Summarizer</a>.</p>
       <h3>Eightify ($8-10/month)</h3>
@@ -8993,7 +8993,7 @@ tags: [tag1, tag2]
       <p>Neither approach is wrong — but they attract different users. If you already have a note system (Notion, Obsidian, Apple Notes, a physical notebook), you probably don't need another one, and NoteGPT's extra features are overhead. If you're actively trying to build a study stack around video content, those same features are the main value.</p>
 
       <h2>Pricing: The Biggest Practical Difference</h2>
-      <p><strong>NoteGPT:</strong> Freemium model. Free tier includes a limited number of summaries and basic features. Paid plans start around $7/month and go up to roughly $19/month for the full feature set. You pay every month, forever, for as long as you use it.</p>
+      <p><strong>NoteGPT:</strong> Freemium model. Free tier includes a limited number of summaries and basic features. Paid plans run from $9.99 a month (Pro) to $29 a month (Unlimited) and $99 a month (Max), with about 30% off on annual billing (December 2026). You pay every month, forever, for as long as you use it.</p>
       <p><strong>YT Summarizer:</strong> 1 free summary a day with no signup. The upgrade is <strong>pay-once pricing (no subscription)</strong>: $29 once for lifetime access, with up to 20 summaries a day.</p>
 
       <h3>The Math Over 12 Months</h3>
@@ -9001,34 +9001,34 @@ tags: [tag1, tag2]
         <thead>
           <tr style="background: #f5f5f5;">
             <th style="padding: 0.75rem; text-align: left; border: 1px solid #ddd;">Time Period</th>
-            <th style="padding: 0.75rem; text-align: left; border: 1px solid #ddd;">NoteGPT Mid Tier</th>
+            <th style="padding: 0.75rem; text-align: left; border: 1px solid #ddd;">NoteGPT Pro (monthly)</th>
             <th style="padding: 0.75rem; text-align: left; border: 1px solid #ddd;">YT Summarizer</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">1 month</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$12</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$10</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">$29 (one-time)</td>
           </tr>
           <tr style="background: #fafafa;">
             <td style="padding: 0.75rem; border: 1px solid #ddd;">3 months</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$36</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$30</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">$29 (one-time)</td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">6 months</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$72</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$60</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">$29 (one-time)</td>
           </tr>
           <tr style="background: #fafafa;">
             <td style="padding: 0.75rem; border: 1px solid #ddd;">12 months</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$144</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$120</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">$29 (one-time)</td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">3 years</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$432</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">~$360</td>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">$29 (one-time)</td>
           </tr>
         </tbody>

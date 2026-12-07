@@ -6,6 +6,9 @@ export type PostListEntry = {
 }
 
 export const allPosts: PostListEntry[] = [
+  // Batch 10 (Dec 2026): "connect youtube to chatgpt" (GSC position 72, no page targeting it).
+  { slug: 'connect-youtube-to-chatgpt', title: "How to Connect YouTube to ChatGPT (2026): What Works and What Doesn't", description: "There's no official YouTube connector for ChatGPT. What third-party apps and connectors actually do, what access they ask for, and the simplest way to get a video into ChatGPT.", date: '2026-12-07' },
+
   // Batch 9 (Dec 2026): lifetime-deal buying intent, plus captions-cluster gaps from
   // 28-day GSC data ("youtube cc not working", "captions not working today", transcript search).
   { slug: 'youtube-summarizer-lifetime-deals-compared', title: "YouTube Summarizer Lifetime Deals (2026): 5 Compared, and What to Check", description: "YouTube summarizer lifetime deals run from $19.99 to $199. What each includes, the catches — API bills, sold-out deals, daily limits — and how to judge one.", date: '2026-12-02' },
@@ -134,7 +137,7 @@ export const allPosts: PostListEntry[] = [
   // notegpt 10k-100k/mo, eightify 1k-10k, glasp 1k-10k. Bare brand terms are
   // unwinnable; these target the modifier long-tail (review/pricing/free/vs/cancel).
   { slug: 'notegpt-review', title: "NoteGPT Review 2026: Honest Pros, Cons, and the Quota Problem", description: "An honest NoteGPT review for 2026 — what it does well across YouTube, PDFs and slides, and the quota complaints that dominate user feedback. Plus who should pick something else.", date: '2026-08-16' },
-  { slug: 'notegpt-pricing', title: 'NoteGPT Pricing 2026: Plans, Quotas, and What "Unlimited" Actually Means', description: "NoteGPT pricing explained for 2026 — the free tier, paid plan structure, and the usage quotas that apply even on unlimited plans. Plus how the yearly cost compares to one-time tools.", date: '2026-08-16' },
+  { slug: 'notegpt-pricing', title: 'NoteGPT Pricing (2026): Pro, Unlimited and Max Plans, and What "Unlimited" Means', description: 'NoteGPT costs $9.99–$99 a month or $108–$829 a year. What each plan includes, what "Unlimited" really covers, the 24-hour refund rule, and lifetime-deal options.', date: '2026-08-16' },
   { slug: 'notegpt-free-limits', title: "Is NoteGPT Free? What the Free Plan Actually Includes (2026)", description: "NoteGPT's free plan explained — what you get, the monthly quota, and where it stops. Plus genuinely free alternatives for YouTube summaries if the limit is too tight.", date: '2026-08-16' },
   { slug: 'notegpt-vs-eightify', title: "NoteGPT vs Eightify (2026): Which YouTube Summarizer Is Actually Better?", description: "NoteGPT vs Eightify compared for 2026 — breadth versus focus, quotas versus weekly caps, pricing, and output quality. Which to pick, and when neither is the right answer.", date: '2026-08-16' },
   { slug: 'cancel-notegpt-subscription', title: "How to Cancel NoteGPT (and What to Use Instead)", description: "Cancelling NoteGPT? How to stop the subscription, what happens to your saved notes, refund considerations, and the alternatives worth moving to — including options with no subscription.", date: '2026-08-16' },

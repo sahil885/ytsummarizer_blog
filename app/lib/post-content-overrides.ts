@@ -3181,33 +3181,43 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'notegpt-pricing': {
-    title: 'NoteGPT Pricing 2026: Plans, Quotas, and What "Unlimited" Actually Means',
-    metaDescription: "NoteGPT pricing explained for 2026 — the free tier, paid plan structure, and the usage quotas that apply even on unlimited plans. Plus how the yearly cost compares to one-time tools.",
+    title: 'NoteGPT Pricing (2026): Pro, Unlimited and Max Plans, and What "Unlimited" Means',
+    metaDescription: 'NoteGPT costs $9.99–$99 a month or $108–$829 a year. What each plan includes, what "Unlimited" really covers, the 24-hour refund rule, and lifetime-deal options.',
     date: '2026-08-16',
     content: `
-      <p><strong>Quick answer:</strong> NoteGPT is a subscription with a limited free tier and several paid tiers. The critical detail is that usage quotas apply to specific operations even on higher plans marketed as unlimited — so "unlimited" describes plan naming rather than genuinely uncapped usage. Budget for the annual figure, not the monthly one: a roughly $9–15/month plan is $108–180 a year whether you use it every month or not.</p>
+      <p><strong>Quick answer:</strong> NoteGPT is subscription-only. Its pricing page lists three paid plans: Pro at $9.99 a month (or $108 a year), Unlimited at $29 a month (or $239 a year) and Max at $99 a month (or $829 a year). "Unlimited" covers the basic features — basic transcription, summaries, mind maps and chat with basic models — while premium features draw on a fixed monthly credit allowance. Plans renew automatically, refunds are offered only within 24 hours of purchase, and there is no lifetime plan.</p>
+      <p><em>Prices checked on NoteGPT's pricing page on 7 December 2026. NoteGPT runs frequent promotions, so check the page before you buy.</em></p>
 
-      <h2>How the pricing is structured</h2>
-      <ul>
-        <li><strong>Free tier:</strong> a limited monthly allowance, enough to evaluate output quality but not for regular use.</li>
-        <li><strong>Paid tiers:</strong> monthly or annual billing, with annual discounted. Higher tiers raise limits and unlock features rather than removing limits entirely.</li>
-        <li><strong>Quotas within plans:</strong> different operations (video summaries, document processing, AI chat) draw on separate counters, which is why you can exhaust one while others remain.</li>
-      </ul>
+      <h2>NoteGPT plans at a glance</h2>
+      <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
+        <thead>
+          <tr><th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Plan</th><th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Billed monthly</th><th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Billed annually</th><th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">What's capped</th></tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Pro</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$9.99/month</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$108/year ($9/month)</td><td style="padding: 0.75rem; border: 1px solid #ddd;">1,000 basic uses and 100 premium credits a month; 5 YouTube videos at once</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Unlimited</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$29/month</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$239/year (about $19.92/month)</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Unlimited basic use; 2,800 premium credits a month; 10 YouTube videos at once</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Max</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$99/month</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$829/year (about $69/month)</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Unlimited basic use; 10,000 premium credits a month; 20 YouTube videos at once</td></tr>
+        </tbody>
+      </table>
+      <p>When we checked, the annual prices were shown as a limited-time 30% saving. NoteGPT also lists education pricing and group discounts for three or more people.</p>
 
-      <h2>The question most people are actually asking</h2>
-      <p>Searches for NoteGPT pricing usually come from one of two places: deciding whether to start, or working out why a paid plan stopped working. If it is the second, the answer is almost always a quota rather than a billing fault — covered in <a href="/blog/notegpt-not-working-quota">NoteGPT "insufficient quota" fixes</a>.</p>
+      <h2>What "Unlimited" actually covers</h2>
+      <p>On NoteGPT, "Unlimited" applies to the basic quota: basic transcription, summaries, mind maps, translation and chat with basic models. Premium features — premium transcription, premium AI models, generated audio, images, video and slides — come out of a fixed monthly credit allowance (2,800 credits on Unlimited). That's why paying users can still hit a limit: the premium credits ran out, not the plan. If that's what brought you here, see <a href="/blog/notegpt-not-working-quota">NoteGPT "insufficient quota" fixes</a>.</p>
+      <p>For YouTube, every paid plan lists unlimited length for videos with subtitles, and a length cap for videos without them: 120 minutes on Pro, 210 minutes on Unlimited and Max.</p>
+
+      <h2>Renewals and refunds</h2>
+      <p>NoteGPT plans renew automatically on each billing date until you cancel, and the annual plan renews the following year. Its pricing page says purchases are refundable within 24 hours, and that promotional purchases are not refundable. If you're trying it out, set a reminder before the renewal date — and see <a href="/blog/cancel-notegpt-subscription">how to cancel NoteGPT</a>.</p>
+
+      <h2>Does NoteGPT have a lifetime deal?</h2>
+      <p>No. NoteGPT's pricing page lists monthly, annual, education and group plans only, with no one-time or lifetime option. If you see a "lifetime" AI note-taker deal advertised, check the product name: at least one similarly named note-taking app sells one, but it isn't NoteGPT. For YouTube summaries without a subscription, the one-time options are compared in <a href="/blog/youtube-summarizer-lifetime-deals-compared">YouTube summarizer lifetime deals</a>.</p>
 
       <h2>Yearly cost in context</h2>
       <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
         <thead>
-          <tr style="background: #f9f9f9;">
-            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Tool</th>
-            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Model</th>
-            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Cost over a year</th>
-          </tr>
+          <tr><th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Tool</th><th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Model</th><th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Cost over a year</th></tr>
         </thead>
         <tbody>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NoteGPT</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription + quotas</td><td style="padding: 0.75rem; border: 1px solid #ddd;">~$100+</td></tr>
+          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">NoteGPT</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$108–$829 (annual billing)</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Eightify</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Subscription</td><td style="padding: 0.75rem; border: 1px solid #ddd;">~$60–120</td></tr>
           <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Summarize.tech</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free</td><td style="padding: 0.75rem; border: 1px solid #ddd;">$0</td></tr>
           <tr style="background: #fff8f9;"><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>YT Summarizer</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>One-time lifetime access</strong></td><td style="padding: 0.75rem; border: 1px solid #ddd;"><strong>$29 once</strong></td></tr>
@@ -3217,7 +3227,6 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>When NoteGPT's price is justified</h2>
       <p>If you genuinely use the multi-format features — summarizing PDFs and slide decks alongside video, generating flashcards and mind maps — the subscription buys a workspace, and comparing it to a YouTube-only tool is unfair. If you only ever paste YouTube links, you are renting a suite to use one feature.</p>
       <p>For that narrower case, <a href="${P}">YT Summarizer</a> costs $29 once for lifetime access — up to 20 summaries a day, no renewal. Full landscape: <a href="/blog/how-much-do-youtube-summarizers-cost-2026">how much YouTube summarizers cost in 2026</a>.</p>
-      <p><em>Always verify current prices on NoteGPT's own pricing page; plan structures in this category change frequently.</em></p>
     `,
   },
 
@@ -6680,9 +6689,58 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     `,
   },
 
+  // ===== Batch 10 (Dec 2026) =====
+  'connect-youtube-to-chatgpt': {
+    title: "How to Connect YouTube to ChatGPT (2026): What Works and What Doesn't",
+    metaDescription: "There's no official YouTube connector for ChatGPT. What third-party apps and connectors actually do, what access they ask for, and the simplest way to get a video into ChatGPT.",
+    date: '2026-12-07',
+    content: `
+      <p><strong>Quick answer:</strong> As of December 2026 we couldn't find an official YouTube integration for ChatGPT from either OpenAI or Google. What exists are third-party ChatGPT apps and connectors, mostly built for creators who want ChatGPT to read their own channel's data — stats, comments, uploads — and they ask you to sign in with your Google account. If all you want is for ChatGPT to understand a video, you don't need a connector at all: give it the video's transcript.</p>
+
+      <h2>Why ChatGPT can't just open a YouTube link</h2>
+      <p>ChatGPT doesn't watch video. To work with one, it needs the words, and a YouTube link alone doesn't reliably give it those: the page it can see doesn't include the transcript. That's why pasting a link often produces a vague answer built from the title and description. The full explanation is in <a href="/blog/chatgpt-wont-open-youtube-link">why ChatGPT won't open a YouTube link</a>.</p>
+
+      <h2>Option 1: paste the transcript (works on every plan)</h2>
+      <ol>
+        <li>Get the transcript: on youtube.com, open the three-dot menu below the video and choose <strong>Show transcript</strong>, or paste the URL into <a href="https://yttranscript.app">YT Transcript</a> to get clean text in one step.</li>
+        <li>Paste it into ChatGPT with a clear instruction — what you want back, how long, and in what format. Ready-made prompts are in <a href="/blog/best-youtube-summary-prompt">the best prompts for summarizing a YouTube video</a>.</li>
+        <li>Ask follow-up questions. ChatGPT now has the actual content, so its answers come from what was said.</li>
+      </ol>
+      <p>One catch: a two-hour video is roughly 20,000 words, which can overflow the conversation and leave ChatGPT working from part of it. See <a href="/blog/youtube-summary-cut-off-long-videos">why summaries of long videos get cut off</a>.</p>
+
+      <h2>Option 2: third-party apps and connectors</h2>
+      <p>Several companies offer ChatGPT apps or MCP connectors that link ChatGPT to YouTube. Most are aimed at creators: they pull analytics, comments or video lists from a channel you sign in with, and some can draft or post content. Whether you can install one depends on your ChatGPT plan, your region and, on work accounts, your admin, and adding your own custom connector is treated as a developer feature.</p>
+      <p>Before you connect anything, check four things:</p>
+      <ul>
+        <li><strong>What access it asks for.</strong> Read-only analytics access is very different from permission to manage videos or post on your behalf.</li>
+        <li><strong>Who runs it.</strong> You're giving a third party access to your Google account, not just to ChatGPT.</li>
+        <li><strong>Whether it reads any public video or only your own channel.</strong> Many only see the channel you sign in with, which doesn't help if you want to summarize someone else's video.</li>
+        <li><strong>How to disconnect it.</strong> You can review and remove third-party access in your Google account's security settings.</li>
+      </ul>
+      <p>We haven't tested these apps, so we don't recommend specific ones.</p>
+
+      <h2>Option 3: summarize first, then ask ChatGPT</h2>
+      <p>If your goal is to understand videos rather than manage a channel, the quickest route is a dedicated summarizer. <a href="${P}">YT Summarizer</a> turns any public video with captions into an overview, key points and takeaways in about a minute, with nothing to connect. Paste that summary into ChatGPT if you want to discuss it further. One summary a day is free with no account needed; after that, lifetime access is $29 once.</p>
+
+      <h2>Which to use</h2>
+      <ul>
+        <li><strong>You want ChatGPT to summarize or answer questions about a video:</strong> paste the transcript, or summarize first.</li>
+        <li><strong>You run a channel and want ChatGPT to work with your analytics or comments:</strong> a third-party connector, after checking the four points above.</li>
+        <li><strong>You do this every day:</strong> a summarizer saves the copy-and-paste step each time. See <a href="/blog/can-chatgpt-summarize-youtube-videos">can ChatGPT summarize YouTube videos</a> for how the methods compare.</li>
+      </ul>
+    `,
+  },
+
 }
 
 export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
+  // ===== Batch 10 (Dec 2026) =====
+  'connect-youtube-to-chatgpt': [
+    { q: `Can I connect YouTube to ChatGPT?`, a: `Not through an official integration — as of December 2026 we couldn't find one from OpenAI or Google. Third-party apps and connectors exist, mostly for creators who want ChatGPT to read their own channel's analytics or comments.` },
+    { q: `Can ChatGPT watch YouTube videos?`, a: `No. ChatGPT works with text, and a YouTube link doesn't reliably give it the transcript. Paste the transcript into the chat, or summarize the video first and paste the summary.` },
+    { q: `Is it safe to give a ChatGPT app access to my YouTube account?`, a: `Check what access it asks for, who runs it, and whether it only reads data or can also manage videos. You can review and remove third-party access in your Google account's security settings.` },
+    { q: `What is the easiest way to get a YouTube video into ChatGPT?`, a: `Copy the transcript — from YouTube's Show transcript option or a transcript tool — and paste it with a clear instruction. For long videos, summarize first so the conversation doesn't overflow.` },
+  ],
   // ===== Batch 9 (Dec 2026) =====
   'youtube-summarizer-lifetime-deals-compared': [
     { q: `Is there a lifetime deal for a YouTube summarizer?`, a: `Yes. In late 2026, YT Summarizer and AISumvid both sold lifetime access for $29, Strawberry sold a $199 lifetime plan, and the youtubesummaryapp.com extension had a $19.99 one-time upgrade that runs on your own API key. TubeOnAI's AppSumo lifetime deal was sold out.` },
@@ -7137,10 +7195,11 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `What is the best alternative to NoteGPT?`, a: `For YouTube specifically, YT Summarizer charges once (free daily, then $29 for lifetime access, no subscription). NotebookLM is the strongest free alternative for research across multiple sources.` },
   ],
   'notegpt-pricing': [
-    { q: `How much does NoteGPT cost?`, a: `NoteGPT is a subscription with a limited free tier and paid tiers billed monthly or annually, typically working out to roughly $100 or more per year. Check their pricing page for current figures, as plans in this category change often.` },
-    { q: `Does NoteGPT's unlimited plan really have no limits?`, a: `No. Usage quotas apply to specific operations even on plans marketed as unlimited, which is why paying users sometimes hit "insufficient quota" errors. "Unlimited" describes the plan name rather than genuinely uncapped usage.` },
-    { q: `Is there a one-time payment option for NoteGPT?`, a: `No, NoteGPT is subscription-only. If you want to avoid recurring billing for YouTube summaries, tools with a one-time price — such as YT Summarizer at $29 for lifetime access — are the alternative.` },
-    { q: `Is NoteGPT cheaper than Eightify?`, a: `Generally no. Eightify typically runs about $60–120 a year versus roughly $100+ for NoteGPT, though NoteGPT covers more content types. Compare against what you actually use rather than headline price.` },
+    { q: `How much does NoteGPT cost?`, a: `As of December 2026: Pro is $9.99 a month or $108 a year, Unlimited is $29 a month or $239 a year, and Max is $99 a month or $829 a year. Annual prices were shown as a limited-time 30% saving.` },
+    { q: `Is NoteGPT Unlimited really unlimited?`, a: `For basic features, yes: basic transcription, summaries, mind maps, translation and chat with basic models. Premium features use a monthly allowance of 2,800 credits, which is why paying users can still hit a limit.` },
+    { q: `Does NoteGPT have a lifetime deal?`, a: `No. NoteGPT only sells monthly, annual, education and group plans. For YouTube summaries without a subscription, tools with a one-time price — such as YT Summarizer at $29 for lifetime access — are the alternative.` },
+    { q: `Can I get a refund from NoteGPT?`, a: `NoteGPT's pricing page says purchases are refundable within 24 hours, and promotional purchases are not refundable. Plans renew automatically until you cancel.` },
+    { q: `Is NoteGPT cheaper than Eightify?`, a: `Usually not. Eightify typically runs about $60–120 a year, against $108 to $829 for NoteGPT, though NoteGPT covers far more content types. Compare against what you actually use rather than the headline price.` },
   ],
   'notegpt-free-limits': [
     { q: `Is NoteGPT free?`, a: `NoteGPT has a free plan, but it is a limited monthly allowance rather than an unrestricted free tool. It is enough to evaluate output quality and handle occasional use; regular use exhausts it and prompts an upgrade.` },
@@ -7158,7 +7217,7 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `How do I cancel my NoteGPT subscription?`, a: `Sign in, open your account or profile menu, find Billing or Subscription, and choose cancel or downgrade. If you subscribed through an app store rather than the website, you must cancel in that store instead.` },
     { q: `Will I lose my notes if I cancel NoteGPT?`, a: `Access to saved notes typically reverts to free-tier limits after cancellation, so export or copy anything you rely on before the paid period ends. This is the step people most often regret skipping.` },
     { q: `Can I get a refund from NoteGPT?`, a: `Refund eligibility depends on their current terms and how recently you were charged. If you were caught by an unexpected renewal, contact support directly and cite the charge date — many services refund recent accidental renewals even when not strictly required.` },
-    { q: `What should I use instead of NoteGPT?`, a: `If quotas drove you away, a one-time-credit tool avoids the problem: YT Summarizer gives free daily summaries then lifetime access for $29, with up to 20 summaries a day and nothing to cancel. If cost was the issue, Summarize.tech and NotebookLM are free.` },
+    { q: `What should I use instead of NoteGPT?`, a: `If quotas drove you away, a tool with its limit stated up front avoids the problem: YT Summarizer gives free daily summaries then lifetime access for $29, with up to 20 summaries a day and nothing to cancel. If cost was the issue, Summarize.tech and NotebookLM are free.` },
   ],
   'eightify-review': [
     { q: `Is Eightify worth the subscription?`, a: `Worth it if you use desktop Chrome daily and summarize YouTube often — the in-page experience is the smoothest in the category. Poor value if you watch mostly on your phone (extensions do not run on iOS), your work laptop blocks extensions, or your usage is seasonal.` },
