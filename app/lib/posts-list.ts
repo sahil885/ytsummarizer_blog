@@ -6,6 +6,12 @@ export type PostListEntry = {
 }
 
 export const allPosts: PostListEntry[] = [
+  // Batch 11 (Dec 2026): YouTube Recap cluster — "why is my youtube recap in korean" etc., 2,500+ impressions
+  // in 28 days at positions 6-8 with no dedicated page; plus "[Foreign]" in captions.
+  { slug: 'why-is-my-youtube-recap-in-another-language', title: "Why Is My YouTube Recap in Korean (or Another Language)? What You Can Do", description: "YouTube Recap showing in Korean, Chinese, Japanese or Spanish? Why YouTube picks the language, why you can't change it once it's made, and what you can do instead.", date: '2026-12-14' },
+  { slug: 'youtube-recap-not-showing', title: "YouTube Recap Not Showing? Why It's Missing and How to Find It (2026)", description: "Can't find your 2026 YouTube Recap? Where it lives, the rules that hide it — paused watch history, Brand accounts, region, app version — and what to do.", date: '2026-12-14' },
+  { slug: 'youtube-captions-say-foreign', title: "Why Do YouTube Captions Say \"[Foreign]\"? What It Means", description: "Seeing \"[Foreign]\" in YouTube captions? It marks speech the automatic captions couldn't transcribe in the video's language. Why it happens and what creators and viewers can do.", date: '2026-12-14' },
+
   // Batch 10 (Dec 2026): "connect youtube to chatgpt" (GSC position 72, no page targeting it).
   { slug: 'connect-youtube-to-chatgpt', title: "How to Connect YouTube to ChatGPT (2026): What Works and What Doesn't", description: "There's no official YouTube connector for ChatGPT. What third-party apps and connectors actually do, what access they ask for, and the simplest way to get a video into ChatGPT.", date: '2026-12-07' },
 

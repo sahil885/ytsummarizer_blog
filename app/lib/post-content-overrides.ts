@@ -5151,6 +5151,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     date: '2026-09-22',
     content: `
       <p><strong>Quick answer:</strong> Auto-translate is a sticky setting — once you turn it on for one video it stays on for every video afterwards, silently translating things that did not need translating. That is the cause of most "why are my captions nonsense" cases. Turn it off in the player's caption settings. The deeper problem, when translation genuinely is needed, is that it translates the <em>automatic</em> captions, so any recognition error gets translated too.</p>
+      <p><em>Looking for your year-end YouTube Recap in the wrong language? That's a different feature with a different answer — see <a href="/blog/why-is-my-youtube-recap-in-another-language">why your YouTube Recap is in another language</a>.</em></p>
 
       <h2>First: turn the sticky setting off</h2>
       <p>Open the gear icon in the player, go to <strong>Subtitles/CC</strong>, and look for the auto-translate option. If a target language is set, clear it or select the original track. The setting persists across videos and sessions, which is why people find captions behaving oddly days after they last thought about it.</p>
@@ -6656,6 +6657,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     date: '2026-12-02',
     content: `
       <p><strong>Quick answer:</strong> YouTube uses the video's language setting to decide which language to transcribe. If a creator leaves the setting on English for a video spoken in Spanish, the automatic captions try to read Spanish speech as English and come out as phonetic nonsense. Creators fix it in YouTube Studio by setting the correct video language. Viewers can't fix the track itself, but should first rule out auto-translate, which causes most "wrong language" complaints.</p>
+      <p><em>Looking for your year-end YouTube Recap in the wrong language? That's a different feature with a different answer — see <a href="/blog/why-is-my-youtube-recap-in-another-language">why your YouTube Recap is in another language</a>.</em></p>
 
       <h2>First, rule out auto-translate</h2>
       <p>Open the player's settings and look at the subtitle option. If it shows a translation from one language into another, the captions are fine and auto-translate is switched on — it stays on across videos until you turn it off. That case is covered in <a href="/blog/youtube-auto-translate-captions-wrong">auto-translated captions wrong or nonsense</a>. If it shows a single "(auto-generated)" track in a language nobody in the video is speaking, read on.</p>
@@ -6731,9 +6733,144 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     `,
   },
 
+
+  // ===== Batch 11 (Dec 2026): YouTube Recap cluster (2,500+ impressions in 28 days, seasonal) + "[Foreign]" captions =====
+  'why-is-my-youtube-recap-in-another-language': {
+    title: "Why Is My YouTube Recap in Korean (or Another Language)? What You Can Do",
+    metaDescription: "YouTube Recap showing in Korean, Chinese, Japanese or Spanish? Why YouTube picks the language, why you can't change it once it's made, and what you can do instead.",
+    date: '2026-12-14',
+    content: `
+      <p><strong>Quick answer:</strong> YouTube doesn't simply use your app language for Recap. It picks the language it thinks you prefer from signals such as your region, the videos you watch, your app language and the language you type in — so a year of K-pop clips or K-dramas can produce a Recap in Korean. Google's help page says you can't change the language of a Recap once it's available, and you can't regenerate it. What you can do is report it, translate the cards with your phone's camera, or delete it.</p>
+
+      <h2>Why YouTube picked that language</h2>
+      <p>According to YouTube's help page for Recap, the language is chosen from signals including:</p>
+      <ul>
+        <li><strong>The content you watch.</strong> If a large share of your year was in Korean, Japanese, Chinese, Spanish or Thai, YouTube may decide that's the language you prefer.</li>
+        <li><strong>The language you type in.</strong> Searches and comments written in another language count too.</li>
+        <li><strong>Your region,</strong> which a VPN or time abroad can change.</li>
+        <li><strong>Your app language.</strong> It's one signal among several, which is why a Recap can differ from your phone and account settings.</li>
+      </ul>
+      <p>If someone else watches on your account — a partner, a child, a flatmate on the TV — their viewing feeds the same signals. One exception from Google: in India, Recap uses your Google Account language setting instead.</p>
+      <p>Recap is only offered in 17 languages: Arabic, Chinese, English, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish and Vietnamese.</p>
+
+      <h2>Can you change the language?</h2>
+      <p>Not for this year's Recap. Google says the language can't be changed once the Recap is available, and that a Recap can't be refreshed or edited. Some guides suggest switching your app or account language to fix it; that changes YouTube's language going forward, but by Google's own account it won't rewrite a Recap that already exists.</p>
+
+      <h2>What you can do instead</h2>
+      <ol>
+        <li><strong>Report it.</strong> Tap the three-dot icon at the top of any Recap card and choose <strong>Something wrong?</strong> It won't regenerate your Recap, but it's the official way to tell YouTube the language is wrong.</li>
+        <li><strong>Read it anyway.</strong> Point another phone's camera translator, such as Google Lens or the Google Translate app, at the cards — or screenshot a card and translate the image.</li>
+        <li><strong>Save the cards you like.</strong> Each card has a download icon at the bottom. Do it soon: Google deletes everyone's Recap after the end of the year.</li>
+        <li><strong>Delete it</strong> if you'd rather not see it: in the Recap player, tap the three-dot icon and choose <strong>Delete this Recap</strong>. If you change your mind, Google lets you restore it from My Activity while Recap is still available.</li>
+      </ol>
+
+      <h2>Making next year's Recap come out right</h2>
+      <p>Set your YouTube language to the one you want (tap your profile picture, then Language on the web, or find it in the app's settings), and keep your account to yourself where you can — a shared TV account is the most common source of someone else's viewing. You can't fully control the result, because what you watch is itself one of the signals.</p>
+
+      <h2>If you can't find your Recap at all</h2>
+      <p>A missing Recap is a different problem — usually paused watch history, an old app version or an account type that isn't eligible. See <a href="/blog/youtube-recap-not-showing">YouTube Recap not showing</a>.</p>
+
+      <p>For the videos themselves, <a href="${P}">YT Summarizer</a> turns any public YouTube video with captions into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then $29 once for lifetime access.</p>
+    `,
+  },
+
+  'youtube-recap-not-showing': {
+    title: "YouTube Recap Not Showing? Why It's Missing and How to Find It (2026)",
+    metaDescription: "Can't find your 2026 YouTube Recap? Where it lives, the rules that hide it — paused watch history, Brand accounts, region, app version — and what to do.",
+    date: '2026-12-14',
+    content: `
+      <p><strong>Quick answer:</strong> Your 2026 Recap lives on a <strong>"Your 2026 Recap is here!"</strong> banner when you tap your profile picture in the YouTube app, or at <strong>youtube.com/recap</strong>. It's available for about a month from 1 December 2026, and only while you're signed in to the account you actually watch on. If it isn't there, the usual reasons are not enough eligible watch history, watch history that was paused or set to auto-delete, an out-of-date app, or an account type that isn't eligible.</p>
+
+      <h2>Where to find it</h2>
+      <ol>
+        <li>Update the YouTube app to the latest version — Google lists this as a requirement.</li>
+        <li>Sign in with the account you watch on most.</li>
+        <li>Tap your profile picture at the bottom of the screen and look for the <strong>Your 2026 Recap is here!</strong> banner.</li>
+        <li>On a computer, go straight to youtube.com/recap.</li>
+      </ol>
+
+      <h2>Why it's missing</h2>
+      <table>
+        <tr><th>Reason</th><th>What to do</th></tr>
+        <tr><td>Not enough eligible watch history between January and November 2026</td><td>Nothing for this year. Recap needs views across multiple channels and videos.</td></tr>
+        <tr><td>Watch history paused during the year, or set to auto-delete after 3 months</td><td>Paused periods don't count, and an auto-delete setting of 3 months means no Recap. Change it in your Google activity controls for next year.</td></tr>
+        <tr><td>Signed in to the wrong account</td><td>Switch to the account you usually watch from — a second account won't have your history.</td></tr>
+        <tr><td>Delegate access to a Brand account</td><td>Managers and editors of a Brand account aren't eligible; only the primary owner is.</td></tr>
+        <tr><td>Under 13 (or your country's minimum age), or a supervised account</td><td>Not eligible.</td></tr>
+        <tr><td>Region or language not supported</td><td>Recap is available in 189 regions and 17 languages.</td></tr>
+        <tr><td>Old app version</td><td>Update the app, fully close it and reopen it.</td></tr>
+      </table>
+
+      <h2>What doesn't count toward Recap</h2>
+      <p>If your Recap appeared but seems thin or wrong, check what it leaves out: videos watched in Incognito mode, made-for-kids and age-restricted videos, content that's no longer public, YouTube TV, and activity such as likes and comments. Long videos and Shorts both count, on any device where you were signed in. Music listened to in the YouTube Music app gets its own separate Recap there. Google also notes that Recap uses AI to summarize your year, and AI can make mistakes.</p>
+
+      <h2>Deleted it by accident?</h2>
+      <p>Google describes a restore route: go to myactivity.google.com while signed in to the same account, open <strong>Other activity</strong>, find "YouTube user feedback", select <strong>View user feedback</strong>, and remove the "Deleted Recap" entry. Your Recap usually reappears within minutes, though it can take a few hours.</p>
+
+      <h2>In the wrong language?</h2>
+      <p>That's a separate issue with a separate answer — see <a href="/blog/why-is-my-youtube-recap-in-another-language">why your YouTube Recap is in another language</a>.</p>
+
+      <h2>Still missing?</h2>
+      <p>If you've checked everything above and it's still within the availability window, send feedback from the YouTube app and mention "Recap" in the description. Save any cards you want before the end of the year, when Google deletes everyone's Recap.</p>
+
+      <p>Missing YouTube features are a pattern — the AI summary comes and goes in the same way. See <a href="/blog/did-youtube-remove-ai-summary">did YouTube remove the AI summary?</a>. If it's the summary you're after, <a href="${P}">YT Summarizer</a> works on any public video with captions, whatever your account or region — one free summary a day with no account needed, then $29 once for lifetime access.</p>
+    `,
+  },
+
+  'youtube-captions-say-foreign': {
+    title: "Why Do YouTube Captions Say \"[Foreign]\"? What It Means",
+    metaDescription: "Seeing \"[Foreign]\" in YouTube captions? It marks speech the automatic captions couldn't transcribe in the video's language. Why it happens and what creators and viewers can do.",
+    date: '2026-12-14',
+    content: `
+      <p><strong>Quick answer:</strong> "[Foreign]" is a placeholder that YouTube's automatic captions insert when someone speaks in a language other than the one the captions are being generated in. Automatic captions transcribe one language per video, so speech in any other language gets the label instead of words. It's the same family as "[Music]" and "[Applause]": a description of sound, not a transcription of it.</p>
+
+      <h2>Why it happens</h2>
+      <ul>
+        <li><strong>The video mixes languages.</strong> A guest, a quoted clip or a song in another language gets marked "[Foreign]" while the main language transcribes normally.</li>
+        <li><strong>The video's language is set wrong.</strong> If a creator set the video to one language and speaks another, large stretches can come out as "[Foreign]" or as phonetic nonsense. See <a href="/blog/youtube-auto-captions-wrong-language">automatic captions in the wrong language</a>.</li>
+        <li><strong>Accents and code-switching.</strong> Speakers who switch languages mid-sentence confuse speech recognition even when the setting is right.</li>
+      </ul>
+
+      <h2>What creators can do</h2>
+      <ol>
+        <li>Check the video language in YouTube Studio (the video's details page) and set it to the main language actually spoken.</li>
+        <li>For videos that genuinely mix languages, upload your own caption file rather than relying on automatic captions, or edit the automatic track in Studio's Subtitles section to replace the "[Foreign]" lines.</li>
+        <li>If the upload fails, see <a href="/blog/youtube-caption-track-failed-to-update">"your caption track failed to update"</a>.</li>
+      </ol>
+
+      <h2>What viewers can do</h2>
+      <ul>
+        <li><strong>Check for another track.</strong> Some videos carry a creator-uploaded track that includes the other language.</li>
+        <li><strong>Don't expect auto-translate to help.</strong> Auto-translate works from the caption text, and "[Foreign]" has no text behind it to translate. See <a href="/blog/youtube-auto-translate-captions-wrong">auto-translated captions wrong</a>.</li>
+        <li><strong>Tell the creator.</strong> A short comment pointing out the "[Foreign]" sections is often all it takes.</li>
+      </ul>
+
+      <h2>What it means for transcripts and summaries</h2>
+      <p>Transcript tools and AI summarizers read the same caption track, so they see "[Foreign]" where those words should be — the parts in the other language are simply missing from the transcript and from any summary built on it. For videos in a single language, <a href="${P}">YT Summarizer</a> turns the captions into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then $29 once for lifetime access.</p>
+    `,
+  },
+
 }
 
 export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
+  // ===== Batch 11 (Dec 2026) =====
+  'why-is-my-youtube-recap-in-another-language': [
+    { q: `Why is my YouTube Recap in Korean?`, a: `YouTube picks your Recap's language from signals such as your region, the videos you watch, your app language and the language you type in. A lot of Korean content — K-pop, K-dramas — can be enough to make it Korean, even if your app is in English.` },
+    { q: `Can I change the language of my YouTube Recap?`, a: `Not once it's available. Google's help page says a Recap's language can't be changed, and a Recap can't be refreshed or edited. You can report it with the "Something wrong?" option in the three-dot menu on any card.` },
+    { q: `How do I translate my YouTube Recap?`, a: `Use a camera translator such as Google Lens or the Google Translate app on another phone, or screenshot a card and translate the image.` },
+    { q: `Why is my Recap in a different language from my phone?`, a: `Your app language is only one of the signals YouTube uses, alongside region, what you watch and what you type. In India, Recap uses your Google Account language setting instead.` },
+  ],
+  'youtube-recap-not-showing': [
+    { q: `Where do I find my YouTube Recap?`, a: `In the YouTube app, tap your profile picture and look for the "Your 2026 Recap is here!" banner, or go to youtube.com/recap. You need the latest app version and must be signed in to the account you watch on.` },
+    { q: `Why don't I have a YouTube Recap?`, a: `Usually not enough eligible watch history from January to November, watch history that was paused or set to auto-delete after 3 months, signing in with the wrong account, or an ineligible account such as a supervised account or delegate access to a Brand account.` },
+    { q: `How long is YouTube Recap available?`, a: `About a month from 1 December 2026. Google deletes everyone's Recap after the end of the year, so download any cards you want to keep.` },
+    { q: `Can I get my Recap back after deleting it?`, a: `Usually, while Recap is still available: in My Activity, open Other activity, view YouTube user feedback, and remove the "Deleted Recap" entry. It typically reappears within minutes to a few hours.` },
+  ],
+  'youtube-captions-say-foreign': [
+    { q: `Why do YouTube captions say [Foreign]?`, a: `Automatic captions transcribe one language per video. When someone speaks a different language, the captions insert "[Foreign]" instead of words.` },
+    { q: `Can I translate the [Foreign] parts of a YouTube video?`, a: `Not with auto-translate — there's no caption text behind "[Foreign]" to translate. Look for a creator-uploaded caption track, or ask the creator to add one.` },
+    { q: `How do I remove [Foreign] from my video's captions?`, a: `Check that the video language in YouTube Studio matches the main language spoken, then upload your own captions or edit the automatic track to replace the "[Foreign]" lines.` },
+  ],
   // ===== Batch 10 (Dec 2026) =====
   'connect-youtube-to-chatgpt': [
     { q: `Can I connect YouTube to ChatGPT?`, a: `Not through an official integration — as of December 2026 we couldn't find one from OpenAI or Google. Third-party apps and connectors exist, mostly for creators who want ChatGPT to read their own channel's analytics or comments.` },
