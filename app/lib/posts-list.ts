@@ -6,11 +6,14 @@ export type PostListEntry = {
 }
 
 export const allPosts: PostListEntry[] = [
+  // Batch 12 (Dec 2026): the official Ask YouTube route, target of the AI-summary cluster.
+  { slug: 'how-to-summarize-video-with-ask-youtube', title: "How to Summarize a YouTube Video With Ask YouTube (Free, 2026)", description: "YouTube can summarize a video for you: tap Ask below the player and choose the summarize prompt. Steps for phone, computer and TV, better prompts, and its limits.", date: '2026-12-22' },
+
   // Batch 11 (Dec 2026): YouTube Recap cluster — "why is my youtube recap in korean" etc., 2,500+ impressions
   // in 28 days at positions 6-8 with no dedicated page; plus "[Foreign]" in captions.
   { slug: 'why-is-my-youtube-recap-in-another-language', title: "Why Is My YouTube Recap in Korean (or Another Language)? What You Can Do", description: "YouTube Recap showing in Korean, Chinese, Japanese or Spanish? Why YouTube picks the language, why you can't change it once it's made, and what you can do instead.", date: '2026-12-14' },
-  { slug: 'youtube-recap-not-showing', title: "YouTube Recap Not Showing? Why It's Missing and How to Find It (2026)", description: "Can't find your 2026 YouTube Recap? Where it lives, the rules that hide it — paused watch history, Brand accounts, region, app version — and what to do.", date: '2026-12-14' },
-  { slug: 'youtube-captions-say-foreign', title: "Why Do YouTube Captions Say \"[Foreign]\"? What It Means", description: "Seeing \"[Foreign]\" in YouTube captions? It marks speech the automatic captions couldn't transcribe in the video's language. Why it happens and what creators and viewers can do.", date: '2026-12-14' },
+  { slug: 'youtube-recap-not-showing', title: "YouTube Recap Not Showing or \"No Recap Available\"? Why (2026)", description: "No YouTube Recap this year? The message usually means not enough eligible watch history. Every reason you might not have one, what you can fix, and where to look.", date: '2026-12-14' },
+  { slug: 'youtube-captions-say-foreign', title: "Why Do YouTube Captions Say \"Foreign\" or \"Heat\"? What It Means", description: "Random \"foreign\" or \"heat\" in YouTube captions? It's the automatic captions guessing at music, noise, silence or another language. Why it happens and how to fix it.", date: '2026-12-14' },
 
   // Batch 10 (Dec 2026): "connect youtube to chatgpt" (GSC position 72, no page targeting it).
   { slug: 'connect-youtube-to-chatgpt', title: "How to Connect YouTube to ChatGPT (2026): What Works and What Doesn't", description: "There's no official YouTube connector for ChatGPT. What third-party apps and connectors actually do, what access they ask for, and the simplest way to get a video into ChatGPT.", date: '2026-12-07' },
@@ -94,7 +97,7 @@ export const allPosts: PostListEntry[] = [
   // "what happened to youtube ai summary", "how long does youtube take to
   // transcribe", "youtube error loading captions", NotebookLM's exact import error.
   { slug: 'why-some-youtube-videos-have-no-ai-summary', title: "Why Do Some YouTube Videos Not Have an AI Summary? (2026)", description: "AI summary showing on one video and missing on the next? It is not random. The five things that decide whether a video gets one, and how to check yours in ten seconds.", date: '2026-09-15' },
-  { slug: 'did-youtube-remove-ai-summary', title: "Did YouTube Remove the AI Summary? What Actually Happened", description: "The AI summary was on your videos and now it is gone. Whether YouTube removed it, why it disappears for some accounts and not others, and how to get summaries regardless.", date: '2026-09-15' },
+  { slug: 'did-youtube-remove-ai-summary', title: "Did YouTube Remove the AI Summary? Where to Find It Now", description: "YouTube hasn't announced removing AI summaries. The official route is now the Ask YouTube button under the video. Where it is, who gets it, and why yours may be gone.", date: '2026-09-15' },
   { slug: 'how-long-youtube-takes-to-transcribe-video', title: "How Long Does YouTube Take to Transcribe a Video? (2026)", description: "Waiting on automatic captions that have not appeared? Typical processing times, what makes them slower, and how to tell 'still processing' from 'never coming'.", date: '2026-09-15' },
   { slug: 'did-youtube-remove-transcripts', title: "Did YouTube Remove Transcripts? No — Here's Where It Went", description: "Can't find 'Show transcript' any more? YouTube did not remove transcripts, but it has moved the button more than once and it does not appear on every video.", date: '2026-09-15' },
   { slug: 'youtube-error-loading-captions', title: "Why YouTube Says 'Error Loading Captions' (and How to Fix It)", description: "Getting an error when captions or the transcript try to load? The six causes in the order worth checking, and how to tell a temporary fault from a video with no captions.", date: '2026-09-15' },
@@ -136,7 +139,7 @@ export const allPosts: PostListEntry[] = [
   { slug: 'glarity-not-working', title: "Glarity Not Working on YouTube? Causes and Fixes (2026)", description: "Glarity summary not appearing on YouTube, stuck loading, or asking for an API key? The common causes — extension conflicts, YouTube updates, key configuration — and how to fix each.", date: '2026-08-23' },
   { slug: 'notebooklm-youtube-not-working', title: "NotebookLM Not Working With YouTube? Why Your Link Won't Import", description: "NotebookLM rejecting a YouTube URL or importing nothing? What NotebookLM actually needs from a video, which links fail, and the workaround when the import will not go through.", date: '2026-08-23' },
   { slug: 'sider-not-working', title: "Sider Not Working on YouTube? Causes and Fixes (2026)", description: "Sider sidebar not summarizing YouTube, missing on the page, or out of credits? The usual causes — daily credit allowance, extension conflicts, YouTube layout changes — with fixes.", date: '2026-08-23' },
-  { slug: 'youtube-ai-summary-not-working', title: "YouTube AI Summary Not Showing? Why It's Missing (2026)", description: "YouTube's built-in AI summaries and Ask YouTube missing from your app? Availability is limited by region, account and video. Why you may not see it, and what works everywhere instead.", date: '2026-08-23' },
+  { slug: 'youtube-ai-summary-not-working', title: "YouTube AI Summary Not Showing? 6 Checks to Get It Back (2026)", description: "No Ask button or AI summary under your YouTube videos? Six quick checks: sign-in, account type, age, country, app version and the video itself. Plus what to use meanwhile.", date: '2026-08-23' },
   { slug: 'out-of-free-summaries-what-next', title: "Out of Free Summaries? What Your Options Actually Are (2026)", description: "Hit the free limit on your YouTube summarizer? A clear comparison of what each tool charges next, which tools are genuinely free, and how to work out what your usage is really worth.", date: '2026-08-23' },
 
   // Batch 2 (Aug 2026): competitor-brand cluster. Keyword Planner (US):
@@ -175,7 +178,7 @@ export const allPosts: PostListEntry[] = [
   { slug: 'how-to-remove-timestamps-from-youtube-transcript', title: "Remove Timestamps From a YouTube Transcript in 2 Clicks", description: "YouTube has a hidden toggle that strips timestamps before you copy. Most people never find it and delete hundreds of lines by hand. Here is where it is, plus 3 backups.", date: '2026-07-28' },
   { slug: 'how-to-summarize-youtube-videos', title: 'How to Summarize a YouTube Video: Every Method Tested (2026 Guide)', description: 'How to summarize a YouTube video in 2026: the one-minute URL method, the free ChatGPT workflow, Gemini, NotebookLM, and extensions — tested, timed, and honestly compared.', date: '2026-07-12' },
   { slug: 'best-free-youtube-summarizer-tool', title: 'Best Free YouTube Summarizer in 2026: 7 Real Free Options Tested', description: 'The best free YouTube summarizers in 2026, tested: what each free tier really includes, hidden quotas and caps, and which free option fits your use — before you pay anything.', date: '2026-07-12' },
-  { slug: 'youtube-summarizer-vs-youtube-built-in-ai', title: "YT Summarizer vs YouTube's Built-In AI: Does YouTube Summarize Videos Now? (2026)", description: "YouTube shipped its own AI summaries in 2026, and Ask YouTube expanded beyond Premium on July 6. Does that make a dedicated summarizer redundant? The honest 2026 comparison on coverage, output, and price.", date: '2026-07-21' },
+  { slug: 'youtube-summarizer-vs-youtube-built-in-ai', title: "YT Summarizer vs YouTube's Built-In AI: Does YouTube Summarize Videos Now? (2026)", description: "YouTube's Ask button can now summarize select videos in most countries, free. Does that replace a dedicated summarizer? An honest look at coverage, limits and cost.", date: '2026-07-21' },
   { slug: 'youtube-summarizer-vs-copilot', title: "Can Microsoft Copilot Summarize YouTube Videos? Limits & Best Alternative (2026)", description: "Microsoft Copilot summarizes YouTube videos free inside the Edge sidebar, but only in Edge and only with captions. YT Summarizer is a pay-once web app that works in any browser. The honest 2026 head-to-head.", date: '2026-07-06' },
   { slug: 'best-notegpt-alternative-2026', title: "Best NoteGPT Alternative in 2026 (No Hidden Quotas, No Subscription)", description: "NoteGPT's 'unlimited' plans have quota limits that frustrate paying users. Here are the best NoteGPT alternatives for YouTube summaries in 2026 — including a $29 pay-once option with its limit stated up front.", date: '2026-07-03' },
   { slug: 'how-much-do-youtube-summarizers-cost-2026', title: "How Much Do YouTube Summarizers Cost in 2026? 8 Tools Compared", description: "Real prices for 8 YouTube summarizers: Eightify, NoteGPT, Mindgrasp, Notta, Glarity, Summarize.tech and more. Yearly cost, free tiers, and cost per summary.", date: '2026-07-03' },
@@ -857,7 +860,7 @@ const CTA_VARIANTS: Array<{ test: RegExp; copy: CtaCopy }> = [
   {
     // YouTube's own AI summary missing/removed. Strongest bridge on the site:
     // direct substitution for a feature that just vanished on them.
-    test: /(ai-summary|youtube-remove|have-no-ai-summary|built-in-ai)/,
+    test: /(ai-summary|ask-youtube|youtube-remove|have-no-ai-summary|built-in-ai)/,
     copy: {
       topHeadline: "YouTube's AI summary comes and goes. This one doesn't.",
       topSub: 'Works on any public video with captions · Free every day · No subscription',

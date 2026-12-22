@@ -2381,35 +2381,33 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   'youtube-summarizer-vs-youtube-built-in-ai': {
     title: `YT Summarizer vs YouTube's Built-In AI: Does YouTube Summarize Videos Now? (2026)`,
     date: '2026-07-21',
-    metaDescription: `YouTube shipped its own AI summaries in 2026, and Ask YouTube expanded to all signed-in US desktop users on July 6. Does that replace a dedicated summarizer? An honest look at coverage, limits, and cost.`,
+    metaDescription: `YouTube's Ask button can now summarize select videos in most countries, free. Does that replace a dedicated summarizer? An honest look at coverage, limits and cost.`,
     content: `
-      <p>For years the honest answer to "does YouTube summarize videos itself?" was no — you needed a third-party tool. In 2026 that stopped being true. YouTube now ships several AI features that do some version of summarization, and one of them expanded significantly on July 6, 2026. So it is worth asking the question directly: does YouTube's own AI make a dedicated summarizer redundant?</p>
+      <p>For years the honest answer to "does YouTube summarize videos itself?" was no — you needed a third-party tool. In 2026 that stopped being true. YouTube now has AI features that do some version of summarization, and they reach far more people than they did at the start of the year. So it is worth asking the question directly: does YouTube's own AI make a dedicated summarizer redundant?</p>
 
-      <p>The short answer is not yet — and the reason is coverage, not quality. Google's models are excellent. The limits are about which videos, which users, and which devices are eligible. Here is the honest breakdown.</p>
+      <p>For a quick gist, often yes: if the button is on your video, use it. The gaps are that it only appears on select videos, needs you to be signed in, and doesn't build you a library. <em>Updated 22 December 2026 from YouTube's help pages.</em></p>
 
       <h2>What YouTube's built-in AI actually does in 2026</h2>
 
-      <p>Three separate features get lumped together as "YouTube's AI summary," and they do genuinely different jobs:</p>
+      <p>Two separate features get lumped together as "YouTube's AI summary," and they do genuinely different jobs:</p>
 
       <ul>
-        <li><strong>Ask (conversational AI on the watch page)</strong> — a button beneath certain videos that lets you ask questions about what you are watching, or pick a suggested prompt, without leaving the page. It has been in early access for YouTube Premium members, is restricted to English, and appears only on what YouTube describes as some academic learning videos. It does not appear on Shorts.</li>
-        <li><strong>Ask YouTube (conversational search)</strong> — announced as a test in April 2026 for U.S. Premium members aged 18 and up, then expanded on July 6, 2026 to all signed-in U.S. desktop users aged 13 and up, dropping the Premium requirement. You type a natural-language question and YouTube returns an AI-written text summary alongside cited videos deep-linked to the relevant timestamp, with follow-ups in a persistent thread. Signed-out and supervised accounts are excluded entirely. YouTube says broader device and language support is planned for later in 2026.</li>
-        <li><strong>AI Overviews in search results</strong> — a carousel of relevant videos with AI summaries at the top of the results page, tested with U.S. Premium members and currently limited to a narrow set of query types such as shopping, travel, and activities in specific locations.</li>
+        <li><strong>Ask (conversational AI on the watch page)</strong> — a button beneath certain videos that lets you ask questions about what you are watching, or pick a suggested prompt, without leaving the page. One of the suggested prompts is to summarize the video. It works on Android, iPhone, computers and smart TVs for signed-in viewers who meet the minimum age, across most countries and around 80 languages, on "select videos and live streams". See <a href="/blog/how-to-summarize-video-with-ask-youtube">how to use it</a>.</li>
+        <li><strong>Ask YouTube (conversational search)</strong> — a separate search feature, available on all devices in 16 countries and territories including the U.S., Canada, Australia and New Zealand, with YouTube set to English. You type a natural-language question and YouTube returns an AI-written text summary alongside cited videos deep-linked to the relevant timestamp, with follow-ups in a persistent thread. It isn't available on supervised kid accounts.</li>
       </ul>
 
-      <p>Notice what none of these are: a "summarize this video" button on every video. That distinction is the entire comparison.</p>
+      <p>Neither puts a summary on every video. That distinction is the heart of the comparison.</p>
 
       <h2>Head-to-head</h2>
 
       <table>
         <tr><th>Factor</th><th>YouTube's built-in AI</th><th>YT Summarizer</th></tr>
-        <tr><td>Which videos</td><td>Some English academic/learning videos (Ask); search-driven results (Ask YouTube)</td><td>Any public video with a transcript</td></tr>
-        <tr><td>Where it works</td><td>U.S., English, desktop (rolling out wider)</td><td>Any country, any browser, desktop or phone</td></tr>
-        <tr><td>Account needed</td><td>Signed-in Google account; some features Premium-only</td><td>None to try</td></tr>
-        <tr><td>Shorts</td><td>Not supported</td><td>Supported</td></tr>
+        <tr><td>Which videos</td><td>Select videos and live streams, chosen by YouTube</td><td>Any public video with a transcript</td></tr>
+        <tr><td>Where it works</td><td>Most countries, on phones, computers and TVs</td><td>Any country, any browser, desktop or phone</td></tr>
+        <tr><td>Account needed</td><td>Signed-in Google account</td><td>None to try</td></tr>
         <tr><td>Output</td><td>Conversational answers in the page</td><td>Structured key points + takeaways</td></tr>
         <tr><td>Saved library</td><td>No</td><td>Yes, searchable</td></tr>
-        <tr><td>Cost</td><td>Free where eligible; Premium is $15.99/mo in the U.S.</td><td>1 free a day, then $29 once for lifetime access</td></tr>
+        <tr><td>Cost</td><td>Free where it appears</td><td>1 free a day, then $29 once for lifetime access</td></tr>
       </table>
 
       <h2>Where YouTube's built-in AI genuinely wins</h2>
@@ -2420,40 +2418,38 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <li><strong>Zero context switching.</strong> No new tab, no pasting a URL. The answer appears where you already are.</li>
         <li><strong>Deep-linked timestamps.</strong> Ask YouTube cites videos linked straight to the relevant section — you jump to the moment, not the video.</li>
         <li><strong>Discovery, not just digestion.</strong> Ask YouTube answers questions across many videos at once, which a single-video summarizer by definition cannot do. If your question is "which video should I even watch," this is the better tool.</li>
-        <li><strong>No extra cost if you already pay for Premium.</strong> If you subscribe for ad-free viewing anyway, the AI features are a free bonus on top.</li>
+        <li><strong>Free, with follow-up questions.</strong> You can keep asking about the video at no cost.</li>
       </ul>
 
-      <p>If you are a U.S.-based desktop viewer watching English academic content and you only summarize occasionally, YouTube's own AI may be all you need. That is a real answer, not a hedge.</p>
+      <p>If the button shows up on the videos you watch and you only summarize occasionally, YouTube's own AI may be all you need. That is a real answer, not a hedge.</p>
 
       <h2>Where it falls short</h2>
 
       <p>The gaps are structural rather than temporary annoyances:</p>
 
       <ul>
-        <li><strong>Coverage is the big one.</strong> "Some academic learning videos" excludes most of YouTube — conference talks, podcasts, product reviews, tutorials, interviews, and the long-tail content people most often want condensed.</li>
-        <li><strong>Geography and language.</strong> U.S., English, desktop. If you are outside the U.S., watching in another language, or on a phone, you are largely waiting on a rollout. Our <a href="/blog/youtube-summarizer-vs-gemini-which-saves-more-time">comparison with Gemini</a> runs into the same regional pattern.</li>
-        <li><strong>Sign-in is mandatory.</strong> Signed-out and supervised accounts are excluded from Ask YouTube outright, so shared machines, school accounts, and privacy-minded users are out.</li>
-        <li><strong>No Shorts.</strong> If short-form is where you spend time, see <a href="/blog/summarize-youtube-without-watching">summarizing Shorts</a> for what actually works.</li>
-        <li><strong>The output is ephemeral.</strong> This is the most underrated limitation. You get an answer in a panel, not a document. There is no library, no export, nothing to paste into your notes six weeks later when you actually need it.</li>
+        <li><strong>You can't predict coverage.</strong> YouTube picks which videos get the button and says availability may change, so you can't plan on it being there for a particular talk or podcast.</li>
+        <li><strong>Sign-in is mandatory.</strong> Signed-out viewers and supervised accounts don't get it, which rules out shared machines and some school accounts.</li>
+        <li><strong>The output doesn't last.</strong> This is the most underrated limitation. You get an answer in a chat panel, and YouTube says conversations linked to your account are deleted automatically after 45 days. There is no library to search six weeks later.</li>
       </ul>
 
       <h2>Where a dedicated summarizer still wins</h2>
 
       <p>YT Summarizer is deliberately narrower: paste any YouTube URL in any browser and get a structured summary of key points and takeaways. No extension, no sign-in required to try it — the same reasoning behind <a href="/blog/summarize-youtube-video-without-extension">summarizing without an extension</a>, which matters on managed work laptops where extensions are blocked outright.</p>
 
-      <p>The practical difference is that a summary becomes an artifact. It is saved, searchable, and exportable, which is what makes it useful for research, study, or client work rather than a one-off curiosity. If you want a multi-source research workspace instead, <a href="/blog/youtube-summarizer-vs-notebooklm">NotebookLM</a> is a better fit than either option here — it is a different job.</p>
+      <p>The practical difference is that a summary becomes an artifact. With lifetime access it is saved and searchable, which is what makes it useful for research, study, or client work rather than a one-off curiosity. If you want a multi-source research workspace instead, <a href="/blog/youtube-summarizer-vs-notebooklm">NotebookLM</a> is a better fit than either option here — it is a different job.</p>
 
       <h2>The pricing math, honestly</h2>
 
-      <p>YouTube Premium rose to $15.99/month for an individual U.S. plan in 2026, up from $13.99, with Family at $26.99 and Student at $8.99. That is roughly $192 a year — but it would be dishonest to call that the price of summarization. You are buying ad-free viewing, background play, downloads, and YouTube Music. The AI features are a bonus, and as of July 6 the main one no longer requires Premium at all.</p>
+      <p>YouTube's Ask button is free, and YouTube's help page doesn't list Premium as a requirement. On price alone, it wins.</p>
 
-      <p>YT Summarizer is priced the other way around: free daily summaries, then $29 once for lifetime access. There is no subscription, and every video of any length counts as one summary. There is a 30-day money-back guarantee. We break the models down further in <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
+      <p>YT Summarizer gives you one free summary a day, then costs $29 once for lifetime access. There is no subscription, and every video of any length counts as one summary. There is a 30-day money-back guarantee. We break the models down further in <a href="/blog/youtube-summarizer-pricing-free-vs-onetime-vs-subscription">free vs one-time vs subscription pricing</a>.</p>
 
       <h2>Which should you use?</h2>
 
-      <p><strong>Use YouTube's built-in AI if</strong> you are on U.S. desktop, signed in, watching English academic content, summarizing occasionally, and you do not need to keep the output.</p>
+      <p><strong>Use YouTube's built-in AI if</strong> the button appears on your videos, you're signed in, you summarize occasionally, and you do not need to keep the output.</p>
 
-      <p><strong>Use a dedicated summarizer if</strong> you are outside the U.S. or on mobile, watch content outside the narrow eligible set, need summaries you can save and search, or want it to work the same way every time regardless of which rollout wave you happen to be in.</p>
+      <p><strong>Use a dedicated summarizer if</strong> the button is often missing on what you watch, you don't want to sign in, you need summaries you can save and search, or you want it to work the same way every time.</p>
 
       <p>The realistic answer for most people is both. Let YouTube answer the quick "what is this about" question when the button happens to be there, and use a dedicated tool when the video matters enough to keep a record of it. <a href="${P}">Try YT Summarizer free</a> — a free summary a day, no card, no sign-up to start.</p>
 `,
@@ -4046,50 +4042,41 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'youtube-ai-summary-not-working': {
-    title: "YouTube AI Summary Not Showing? Why It's Missing (2026)",
-    metaDescription: "YouTube's built-in AI summaries and Ask YouTube missing from your app? Availability is limited by region, account and video. Why you may not see it, and what works everywhere instead.",
+    title: "YouTube AI Summary Not Showing? 6 Checks to Get It Back (2026)",
+    metaDescription: "No Ask button or AI summary under your YouTube videos? Six quick checks: sign-in, account type, age, country, app version and the video itself. Plus what to use meanwhile.",
     date: '2026-08-23',
     content: `
-      <p><strong>Quick answer:</strong> YouTube's own AI summary features roll out gradually and are not available to everyone. Availability depends on your region, your account, whether you are on the app or web, and which video you are watching — so the feature genuinely may not exist for you, and there is no setting that turns it on. This is a rollout limitation, not a fault you can fix.</p>
+      <p><strong>Quick answer:</strong> YouTube's AI summary sits behind the <strong>Ask</strong> button below the video, and the button only shows if you're signed in, old enough, on a standard account, in a supported country, and watching a video YouTube has made eligible. Start with sign-in, since that's the easiest one to miss. If all six checks below pass and it's still missing, the cause is on YouTube's side and there's nothing to fix.</p>
+      <p><em>Requirements checked on YouTube's help page on 22 December 2026.</em></p>
 
-      <h2>Why you cannot see it</h2>
-      <ul>
-        <li><strong>Regional rollout.</strong> Google ships these features to selected markets first, typically English-speaking ones.</li>
-        <li><strong>Account-level rollout.</strong> Even within a supported region, features appear for some accounts before others.</li>
-        <li><strong>Video-level availability.</strong> AI summaries appear on some videos and not others, depending on captions, length and category.</li>
-        <li><strong>App version.</strong> Older app builds do not have it — update, then restart the app.</li>
-        <li><strong>Premium gating.</strong> Some AI features have been Premium-only or trialled with Premium subscribers first.</li>
-      </ul>
-
-      <h2>What you can try</h2>
+      <h2>The six checks</h2>
       <ol>
-        <li>Update the YouTube app and restart it.</li>
-        <li>Test on a popular, long, English-language video — availability skews toward those.</li>
-        <li>Check on both mobile app and desktop web; rollout differs between them.</li>
-        <li>Confirm you are signed in.</li>
+        <li><strong>Are you signed in?</strong> YouTube limits the feature to signed-in users. A signed-out browser, a private window or a guest profile on a TV won't show it.</li>
+        <li><strong>Is it a standard account?</strong> Supervised kid accounts don't get it, and it isn't in the YouTube Kids app.</li>
+        <li><strong>Do you meet the age requirement?</strong> 13 or older, or the minimum age in your country. A wrong birth date on your Google Account can cause this.</li>
+        <li><strong>Are your country and language supported?</strong> The list is long, covering most of Europe, the Americas, Africa and Asia and around 80 languages, but it isn't everywhere. A VPN can put you in a country that isn't covered.</li>
+        <li><strong>Is the app up to date?</strong> Update it, close it fully and reopen it. Then try the same video in a desktop browser, because the feature works on Android, iPhone, computers and smart TVs.</li>
+        <li><strong>Is it just this video?</strong> YouTube offers it on "select videos and live streams". Try three or four popular videos before deciding it's broken.</li>
       </ol>
-      <p>If none of that surfaces it, the feature has not reached your account and waiting is the only option.</p>
 
-      <h2>How it compares when it does work</h2>
-      <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
-        <thead>
-          <tr style="background: #f9f9f9;">
-            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;"></th>
-            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">YouTube's AI summary</th>
-            <th style="padding: 0.75rem; border: 1px solid #ddd; text-align: left;">Dedicated summarizer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Availability</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Partial — region, account, video</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Any public captioned video</td></tr>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Depth</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Brief overview</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Structured key points and takeaways</td></tr>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Saved library</td><td style="padding: 0.75rem; border: 1px solid #ddd;">No</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Usually yes</td></tr>
-          <tr><td style="padding: 0.75rem; border: 1px solid #ddd;">Cost</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free where available</td><td style="padding: 0.75rem; border: 1px solid #ddd;">Free tier, then paid</td></tr>
-        </tbody>
+      <h2>What your result means</h2>
+      <table>
+        <tr><th>Result</th><th>What to do</th></tr>
+        <tr><td>Shows in the browser but not the app</td><td>Update or reinstall the app, and check both use the same account</td></tr>
+        <tr><td>Shows on some videos only</td><td>Working as designed. See <a href="/blog/why-some-youtube-videos-have-no-ai-summary">why some videos have no AI summary</a></td></tr>
+        <tr><td>Shows on one of your accounts but not another</td><td>Use the one that works. Users have reported this, and the button coming back by itself later</td></tr>
+        <tr><td>Missing everywhere, all six checks pass</td><td>Wait, or use another tool. We haven't found a setting that forces it on</td></tr>
       </table>
 
-      <p>Where YouTube's version is available and you only want a rough sense of a video, it is convenient and free — use it. The gap it leaves is consistency: you cannot rely on a feature that appears on some videos and not others, and it does not keep your summaries anywhere.</p>
-      <p><a href="${P}">YT Summarizer</a> works on any public captioned video regardless of region or account, returns structured output, and saves everything to a library — free daily summaries, then $29 once for lifetime access.</p>
-      <p>Full comparison: <a href="/blog/youtube-summarizer-vs-youtube-built-in-ai">YT Summarizer vs YouTube's built-in AI</a>.</p>
+      <h2>The button is there, but the summary fails</h2>
+      <p>Reload the page and ask again in different words, such as "list the main points of this video". On a live stream, YouTube says the tool only covers roughly the ten minutes before and after the point you're watching, so it can't summarize the whole broadcast. AI answers can also be wrong, so check anything important against the video.</p>
+
+      <h2>If you're looking for a summary in search results</h2>
+      <p>That's a different feature. <strong>Ask YouTube in search</strong> answers questions using many videos, and it's available in far fewer countries (16 countries and territories, with YouTube set to English, when we checked). Not having it doesn't mean the button under videos is missing too.</p>
+
+      <h2>What to use in the meantime</h2>
+      <p><a href="${P}">YT Summarizer</a> works from the video link, so none of the six checks apply. Paste any public video with captions and get an overview, key points and takeaways in about a minute. One summary a day is free with no account, and lifetime access is $29 once.</p>
+      <p>Related: <a href="/blog/did-youtube-remove-ai-summary">did YouTube remove the AI summary?</a> and <a href="/blog/how-to-summarize-video-with-ask-youtube">how to summarize a video with Ask YouTube</a>.</p>
     `,
   },
 
@@ -4645,26 +4632,26 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
     metaDescription: "AI summary showing on one video and missing on the next? It is not random. The five things that decide whether a video gets one, and how to check yours in ten seconds.",
     date: '2026-09-15',
     content: `
-      <p><strong>Quick answer:</strong> It is not random and it is not a bug. Whether a video gets an AI summary depends on the video, not on you — mainly whether it has a usable caption track, how long it is, what language it is in, and whether the feature has reached your account and country at all. The single most common reason is the simplest: no captions, nothing to summarize.</p>
+      <p><strong>Quick answer:</strong> YouTube only offers its AI summary, through the <strong>Ask</strong> button, on what it calls "select videos and live streams", and it doesn't publish the full rules. If the button shows on some videos and not others, your account is fine and the video is the reason. Missing captions, language, restrictions and length are the likeliest causes. If it's missing on every video, the cause is your account, starting with whether you're signed in.</p>
 
       <h2>1. The video has no caption track</h2>
-      <p>Every summary in this category is built from text, not from watching. If YouTube's automatic speech recognition never produced a transcript, there is nothing to summarize and the feature will not appear.</p>
-      <p>Check it in ten seconds: open the video, click the three-dot menu underneath, and look for <strong>Show transcript</strong>. Missing means no captions. This alone explains most cases, and it explains why the same tool works perfectly on the next video you try. Detail in <a href="/blog/youtube-no-transcript-available-fix">"no transcript available" on YouTube</a>.</p>
+      <p>Every summary in this category is built from text, not from watching. If YouTube's automatic speech recognition never produced a transcript, there is little for a summary to work from.</p>
+      <p>Check it in ten seconds: open the video, click the three-dot menu underneath, and look for <strong>Show transcript</strong>. Missing means no captions, which also stops most other summary tools on that video. Detail in <a href="/blog/youtube-no-transcript-available-fix">"no transcript available" on YouTube</a>.</p>
 
       <h2>2. The video is too short — or far too long</h2>
-      <p>Very short clips do not contain enough material for a summary to be worth generating. At the other end, multi-hour videos produce transcripts of 25,000 to 35,000 words, which get truncated or skipped rather than fully processed. A three-minute clip and a four-hour stream fail for opposite reasons.</p>
+      <p>Very short clips have little to summarize. At the other end, multi-hour videos produce transcripts of 25,000 to 35,000 words, which AI tools can truncate rather than process in full. YouTube hasn't said whether length decides eligibility, so treat this as a possible cause.</p>
 
       <h2>3. The language is not supported</h2>
-      <p>Automatic captioning quality varies enormously by language, and summary features are typically rolled out to a narrower set of languages than captioning itself. A video in a well-supported language gets both; one in a less-supported language may get neither, or get captions so rough that no summary is generated from them.</p>
+      <p>Automatic captioning quality varies enormously by language. YouTube lists around 80 supported languages for the Ask button, so most viewers are covered, but not all. A video in a well-supported language gets both; one in a less-supported language may get neither, or get captions so rough that no summary is generated from them.</p>
       <p>Heavy background music, overlapping speakers, poor microphones and strong accents all degrade recognition in the same way, which is why music-heavy and live-recorded content so often lacks both.</p>
 
       <h2>4. The video is restricted</h2>
       <p>Private, unlisted, members-only, purchased and most age-restricted videos do not expose their captions to anything outside your own logged-in session. You can watch them; a summarizer cannot read them. See <a href="/blog/private-age-restricted-video-summarize">why restricted videos cannot be summarized</a>.</p>
       <p>Live streams are a related case — the stored transcript does not exist until the broadcast ends and finishes processing, so summaries are unavailable during and shortly after. More in <a href="/blog/summarize-youtube-live-stream">summarizing live streams</a>.</p>
 
-      <h2>5. The feature has not reached your account</h2>
-      <p>YouTube's own AI summary is a gradual rollout, not a universal feature. Availability is limited by country, account type, age, subscription status, and whether you are on desktop or mobile. Two people can open the same video and only one sees it.</p>
-      <p>There is no setting that turns it on. If you are trying to work out whether the feature is missing or the video is ineligible, this is the difference: a feature that has not reached you is missing on <em>every</em> video, while an ineligible video fails while others work. That distinction is the fastest diagnosis available. We cover it fully in <a href="/blog/youtube-ai-summary-not-working">YouTube's AI summary not showing</a>.</p>
+      <h2>5. Your account isn't eligible, or you're signed out</h2>
+      <p>You need to be signed in, meet the minimum age (13 in most countries), and be in a supported country. Supervised kid accounts and the YouTube Kids app don't have it. Two people can open the same video and only one sees the button.</p>
+      <p>We haven't found a setting that turns it on. If you are trying to work out whether the feature is missing or the video is ineligible, this is the difference: a feature that has not reached you is missing on <em>every</em> video, while an ineligible video fails while others work. That distinction is the fastest diagnosis available. We cover it fully in <a href="/blog/youtube-ai-summary-not-working">YouTube's AI summary not showing</a>.</p>
 
       <h2>How to tell which one you have hit</h2>
       <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
@@ -4677,7 +4664,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
         <tbody>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Missing on every video you try</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">Rollout has not reached your account or region</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">Signed out, or your account, age or country isn't covered</td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Missing on one video, present on others</td>
@@ -4685,57 +4672,62 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Missing only on very long videos</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">Transcript length limits</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">Possibly length limits</td>
           </tr>
           <tr>
             <td style="padding: 0.75rem; border: 1px solid #ddd;">Was there yesterday, gone today</td>
-            <td style="padding: 0.75rem; border: 1px solid #ddd;">Rollout changed, not something you did</td>
+            <td style="padding: 0.75rem; border: 1px solid #ddd;">Check you're still signed in; otherwise a change on YouTube's side</td>
           </tr>
         </tbody>
       </table>
 
       <h2>What works on every video that has captions</h2>
-      <p>The advantage of a dedicated tool is coverage rather than cleverness. It does not depend on a rollout reaching your account, your country, or your device — if the video has a public transcript, it works.</p>
+      <p>The advantage of a dedicated tool is coverage rather than cleverness. It does not depend on your account, your country, or YouTube choosing the video — if the video has a public transcript, it works.</p>
       <p><a href="${P}">YT Summarizer</a> takes any public YouTube URL and returns an overview, key points and takeaways in about a minute, in any browser and on any device. It reads the full transcript rather than the opening portion, so long lectures and podcasts do not thin out halfway. A free summary every day, no account needed — then $29 once for lifetime access, with up to 20 summaries a day.</p>
       <p>The one thing it cannot do is invent captions that do not exist — no tool can. That limit belongs to the video.</p>
     `,
   },
 
   'did-youtube-remove-ai-summary': {
-    title: "Did YouTube Remove the AI Summary? What Actually Happened",
-    metaDescription: "The AI summary was on your videos and now it is gone. Whether YouTube removed it, why it disappears for some accounts and not others, and how to get summaries regardless.",
+    title: "Did YouTube Remove the AI Summary? Where to Find It Now",
+    metaDescription: "YouTube hasn't announced removing AI summaries. The official route is now the Ask YouTube button under the video. Where it is, who gets it, and why yours may be gone.",
     date: '2026-09-15',
     content: `
-      <p><strong>Quick answer:</strong> YouTube has not announced removing AI summaries. What people are experiencing is a rollout changing shape — the feature appears for a set of accounts, videos and regions, and that set moves. A feature you had last month genuinely can be absent this month without anything being removed, and without you having changed a setting. That is uncomfortable but it is the nature of a gradual rollout.</p>
+      <p><strong>Quick answer:</strong> We can't find any announcement that YouTube removed AI summaries. What YouTube's help pages describe today is a button called <strong>Ask YouTube</strong> under the video: tap it, then choose a prompt such as "summarize this video". If the summary you used to see has gone, look for that button first. It only appears on select videos and only when you're signed in, and YouTube says availability may change.</p>
+      <p><em>Checked against YouTube's help pages on 22 December 2026.</em></p>
 
-      <h2>Why it looks like removal</h2>
-      <p>Most software features arrive for everyone at once. Rollouts do not. They expand and contract while a company measures cost, quality and load, and individual accounts move in and out of the eligible group without notice. From inside one account, an expansion looks like a launch and a contraction looks like removal — but neither was announced, because neither was a decision about you.</p>
-      <p>This produces the pattern that drives people to search: it worked, then it didn't, nothing changed on your end, and no announcement explains it.</p>
+      <h2>Where to find the summary now</h2>
+      <ol>
+        <li>Sign in to YouTube. The feature isn't offered to signed-out viewers.</li>
+        <li>Open a video and look below the player for the <strong>Ask</strong> button with a sparkle icon. On a smart TV, press up or down on the remote to bring up the video details.</li>
+        <li>Pick the suggested prompt to summarize the video, or type "summarize this video".</li>
+      </ol>
+      <p>Step-by-step instructions, with better prompts to use, are in <a href="/blog/how-to-summarize-video-with-ask-youtube">how to summarize a video with Ask YouTube</a>.</p>
 
-      <h2>Things that are not the cause</h2>
-      <p>Before you spend time on fixes that will not work:</p>
+      <h2>Why yours may have disappeared</h2>
+      <table>
+        <tr><th>What you see</th><th>Likely reason</th></tr>
+        <tr><td>No Ask button on any video</td><td>You're signed out, on a supervised kid account, under the minimum age (13 in most countries), or in a country that isn't covered</td></tr>
+        <tr><td>Button on some videos but not others</td><td>Normal. YouTube only offers it on "select videos and live streams"</td></tr>
+        <tr><td>It was there last week and has gone everywhere</td><td>Probably a change on YouTube's side. Users have reported the button vanishing from one account while another still had it, then coming back</td></tr>
+        <tr><td>No button in the YouTube Kids app</td><td>It isn't available there</td></tr>
+      </table>
+
+      <h2>A quick test: is it the video or your account?</h2>
+      <p>Open three or four popular videos from different channels while signed in.</p>
       <ul>
-        <li><strong>A setting you turned off.</strong> There is no toggle for this feature. If you cannot find the setting, that is because it does not exist.</li>
-        <li><strong>Clearing your cache or reinstalling the app.</strong> Eligibility is account-side, not device-side.</li>
-        <li><strong>An extension conflict.</strong> YouTube's own summary is part of YouTube, not an extension — though extensions can break, which is a separate problem covered in <a href="/blog/youtube-summarizer-broken-after-update">summarizers breaking after an update</a>.</li>
-        <li><strong>Your subscription lapsing.</strong> Worth checking, since some AI features have been tied to Premium at various points, but a lapsed subscription usually removes more than one feature.</li>
+        <li><strong>No button on any of them:</strong> the cause is your account, country or app. Check that you're signed in, update the app, then try the same videos in a desktop browser.</li>
+        <li><strong>Button on some of them:</strong> the feature works for you and the other videos aren't eligible. See <a href="/blog/why-some-youtube-videos-have-no-ai-summary">why some videos have no AI summary</a>.</li>
       </ul>
 
-      <h2>First: is it the feature or the video?</h2>
-      <p>This is the diagnosis worth doing before anything else, and it takes two minutes. Open three or four unrelated videos — different channels, different lengths, all with captions available.</p>
-      <ul>
-        <li><strong>No summary on any of them</strong> → the rollout no longer includes your account. Nothing to fix.</li>
-        <li><strong>Summary on some but not others</strong> → the feature is fine; those specific videos are ineligible. Usually missing captions, length, language or restrictions. Full breakdown in <a href="/blog/why-some-youtube-videos-have-no-ai-summary">why some videos have no AI summary</a>.</li>
-      </ul>
+      <h2>Is there a setting to turn it back on?</h2>
+      <p>We haven't found one, and YouTube's help page doesn't mention one. Signing in to the right account is the only step you control that YouTube lists as a requirement. For the full set of checks, see <a href="/blog/youtube-ai-summary-not-working">YouTube AI summary not showing</a>.</p>
 
-      <h2>Is it coming back?</h2>
-      <p>Possibly, and nobody outside YouTube can tell you when. Rollouts do expand again, and features tied to subscription tiers move between them. What you cannot do is influence it, request it, or accelerate it — there is no waitlist and no setting.</p>
-      <p>Which is the practical problem with depending on it. A feature that can appear and disappear without announcement is fine as a convenience and poor as part of a workflow you rely on weekly.</p>
+      <h2>Do you need YouTube Premium?</h2>
+      <p>YouTube's help page lists signed-in users of the minimum age in supported countries and languages, and doesn't list Premium as a requirement. Earlier versions of the feature were tested with Premium members first, which is why older articles say you need it.</p>
 
-      <h2>The alternative that does not move</h2>
-      <p>A dedicated summarizer is not subject to any of this. It works on any public video with a transcript, in any country, on any device, for any account — because it is reading the caption track directly rather than waiting for a feature to be enabled for you.</p>
-      <p><a href="${P}">YT Summarizer</a> takes a URL and returns an overview, key points and takeaways in about a minute, saved to a library you can search later — which is the other thing YouTube's version does not do, since its output is not stored anywhere. A free summary every day, then $29 once for lifetime access, with up to 20 summaries a day and every video counted as one, whatever its length.</p>
-      <p>See also: <a href="/blog/youtube-ai-summary-not-working">YouTube's AI summary not working or not showing</a>, and <a href="/blog/youtube-summarizer-vs-youtube-built-in-ai">how the built-in feature compares to a dedicated tool</a>.</p>
+      <h2>If you need a summary that's always there</h2>
+      <p><a href="${P}">YT Summarizer</a> doesn't depend on a button appearing. Paste the link to any public video with captions and you get an overview, key points and takeaways in about a minute, with no sign-in for the first one. One summary a day is free. Lifetime access is $29 once, with up to 20 summaries a day and every summary saved to a searchable library. For a side-by-side, see <a href="/blog/youtube-summarizer-vs-youtube-built-in-ai">YT Summarizer vs YouTube's built-in AI</a>.</p>
     `,
   },
 
@@ -6665,7 +6657,7 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
       <h2>Why auto-captions come out in the wrong language</h2>
       <ul>
         <li><strong>The video language is set wrong.</strong> The most common cause, and often an accident: a channel's upload default carries the wrong language onto every new video.</li>
-        <li><strong>The video mixes languages.</strong> Automatic captions transcribe one language per video, so the parts in a second language come out garbled.</li>
+        <li><strong>The video mixes languages.</strong> Automatic captions are built around the video's main language, so parts in a second language often come out garbled or as the word "foreign" (<a href="/blog/youtube-captions-say-foreign">why that happens</a>).</li>
         <li><strong>Heavy accents or code-switching.</strong> Speakers moving between languages mid-sentence confuse speech recognition even when the setting is right.</li>
         <li><strong>The language isn't supported for automatic captions.</strong> Then YouTube either produces nothing or a poor track. See <a href="/blog/youtube-automatic-captions-not-available">automatic captions not available</a>.</li>
       </ul>
@@ -6775,11 +6767,14 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'youtube-recap-not-showing': {
-    title: "YouTube Recap Not Showing? Why It's Missing and How to Find It (2026)",
-    metaDescription: "Can't find your 2026 YouTube Recap? Where it lives, the rules that hide it — paused watch history, Brand accounts, region, app version — and what to do.",
+    title: "YouTube Recap Not Showing or \"No Recap Available\"? Why (2026)",
+    metaDescription: "No YouTube Recap this year? The message usually means not enough eligible watch history. Every reason you might not have one, what you can fix, and where to look.",
     date: '2026-12-14',
     content: `
       <p><strong>Quick answer:</strong> Your 2026 Recap lives on a <strong>"Your 2026 Recap is here!"</strong> banner when you tap your profile picture in the YouTube app, or at <strong>youtube.com/recap</strong>. It's available for about a month from 1 December 2026, and only while you're signed in to the account you actually watch on. If it isn't there, the usual reasons are not enough eligible watch history, watch history that was paused or set to auto-delete, an out-of-date app, or an account type that isn't eligible.</p>
+
+      <h2>"No Recap available": what the message means</h2>
+      <p>If YouTube tells you no Recap is available, the account you're using most likely didn't qualify, usually because it has too little eligible watch history from January to November 2026. Check first that you're signed in to the account you normally watch on. If you are, there's no way to generate one late. For next year, keep watch history switched on and make sure auto-delete isn't set to 3 months.</p>
 
       <h2>Where to find it</h2>
       <ol>
@@ -6818,41 +6813,107 @@ export const postOverrides: Record<string, { content?: string; metaDescription?:
   },
 
   'youtube-captions-say-foreign': {
-    title: "Why Do YouTube Captions Say \"[Foreign]\"? What It Means",
-    metaDescription: "Seeing \"[Foreign]\" in YouTube captions? It marks speech the automatic captions couldn't transcribe in the video's language. Why it happens and what creators and viewers can do.",
+    title: "Why Do YouTube Captions Say \"Foreign\" or \"Heat\"? What It Means",
+    metaDescription: "Random \"foreign\" or \"heat\" in YouTube captions? It's the automatic captions guessing at music, noise, silence or another language. Why it happens and how to fix it.",
     date: '2026-12-14',
     content: `
-      <p><strong>Quick answer:</strong> "[Foreign]" is a placeholder that YouTube's automatic captions insert when someone speaks in a language other than the one the captions are being generated in. Automatic captions transcribe one language per video, so speech in any other language gets the label instead of words. It's the same family as "[Music]" and "[Applause]": a description of sound, not a transcription of it.</p>
+      <p><strong>Quick answer:</strong> Nobody said it. "Foreign" and "heat" are mistakes YouTube's automatic captions make when they hear something they can't turn into words: music, background noise, near-silence, or sometimes speech in another language. The video isn't about heat and nothing is wrong with your settings. Only the creator can fix it, by correcting the captions.</p>
+      <p>YouTube hasn't published an explanation that we could find, so the reasons below come from user reports and from how speech recognition generally behaves.</p>
 
-      <h2>Why it happens</h2>
-      <ul>
-        <li><strong>The video mixes languages.</strong> A guest, a quoted clip or a song in another language gets marked "[Foreign]" while the main language transcribes normally.</li>
-        <li><strong>The video's language is set wrong.</strong> If a creator set the video to one language and speaks another, large stretches can come out as "[Foreign]" or as phonetic nonsense. See <a href="/blog/youtube-auto-captions-wrong-language">automatic captions in the wrong language</a>.</li>
-        <li><strong>Accents and code-switching.</strong> Speakers who switch languages mid-sentence confuse speech recognition even when the setting is right.</li>
-      </ul>
+      <h2>Why "foreign" appears</h2>
+      <p>Viewers have reported it for years, both over sound with no speech in it (machinery, instrumental music) and where someone speaks a different language from the rest of the video. It works like a shrug: the system heard something and had no words for it. Sometimes it's in brackets, sometimes it looks like an ordinary word.</p>
 
-      <h2>What creators can do</h2>
+      <h2>Why "heat" appears</h2>
+      <p>Reports of "heat", often repeated as "Heat. Heat.", became common in 2025, around the time viewers noticed a newer style of automatic captions with punctuation and capital letters. It turns up in the same places: music, applause, engine noise and quiet gaps. Speech recognition predicts the likeliest words from audio, so when there's no speech it can produce a word that was never spoken.</p>
+
+      <h2>How to tell what you're looking at</h2>
+      <table>
+        <tr><th>What you see</th><th>Likely cause</th></tr>
+        <tr><td>"Heat" or "foreign" over an intro, music or a silent stretch</td><td>The captions are guessing at non-speech sound. Ignore it.</td></tr>
+        <tr><td>"Foreign" while someone is speaking another language</td><td>The captions are set to the video's main language</td></tr>
+        <tr><td>Nonsense through the whole video</td><td>The video's language is probably set wrong. See <a href="/blog/youtube-auto-captions-wrong-language">auto-captions in the wrong language</a></td></tr>
+      </table>
+
+      <h2>If it's your video</h2>
       <ol>
-        <li>Check the video language in YouTube Studio (the video's details page) and set it to the main language actually spoken.</li>
-        <li>For videos that genuinely mix languages, upload your own caption file rather than relying on automatic captions, or edit the automatic track in Studio's Subtitles section to replace the "[Foreign]" lines.</li>
-        <li>If the upload fails, see <a href="/blog/youtube-caption-track-failed-to-update">"your caption track failed to update"</a>.</li>
+        <li>In YouTube Studio, open <strong>Subtitles</strong>, select the video and edit the automatic captions. Delete the stray words or replace them with a description such as [music].</li>
+        <li>Check that the video language matches what's spoken.</li>
+        <li>For videos that mix languages, upload your own caption file. If it won't save, see <a href="/blog/youtube-caption-track-failed-to-update">"your caption track failed to update"</a>.</li>
       </ol>
 
-      <h2>What viewers can do</h2>
+      <h2>If you're watching</h2>
       <ul>
-        <li><strong>Check for another track.</strong> Some videos carry a creator-uploaded track that includes the other language.</li>
-        <li><strong>Don't expect auto-translate to help.</strong> Auto-translate works from the caption text, and "[Foreign]" has no text behind it to translate. See <a href="/blog/youtube-auto-translate-captions-wrong">auto-translated captions wrong</a>.</li>
-        <li><strong>Tell the creator.</strong> A short comment pointing out the "[Foreign]" sections is often all it takes.</li>
+        <li>Check the subtitle menu for a track without "(auto-generated)" in its name. Those are supplied by the creator.</li>
+        <li>Auto-translate won't help: it translates the captions, mistakes included.</li>
+        <li>You can't correct another creator's captions, but a comment often gets them fixed.</li>
       </ul>
 
-      <h2>What it means for transcripts and summaries</h2>
-      <p>Transcript tools and AI summarizers read the same caption track, so they see "[Foreign]" where those words should be — the parts in the other language are simply missing from the transcript and from any summary built on it. For videos in a single language, <a href="${P}">YT Summarizer</a> turns the captions into an overview, key points and takeaways in about a minute — one free summary a day with no account needed, then $29 once for lifetime access.</p>
+      <h2>Does it affect transcripts and summaries?</h2>
+      <p>A little. Transcript tools copy the caption track, so stray words come along with it. A few don't matter to a summary, but if most of a video is music or another language, there's too little real text to summarize well. For ordinary spoken videos, <a href="${P}">YT Summarizer</a> turns the captions into an overview, key points and takeaways in about a minute: one free summary a day with no account, then $29 once for lifetime access.</p>
+    `,
+  },
+
+  // ===== Batch 12 (Dec 2026) =====
+  'how-to-summarize-video-with-ask-youtube': {
+    title: "How to Summarize a YouTube Video With Ask YouTube (Free, 2026)",
+    metaDescription: "YouTube can summarize a video for you: tap Ask below the player and choose the summarize prompt. Steps for phone, computer and TV, better prompts, and its limits.",
+    date: '2026-12-22',
+    content: `
+      <p><strong>Quick answer:</strong> Sign in to YouTube, open a video, and select the <strong>Ask</strong> button (sparkle icon) below the player. Choose the suggested prompt to summarize the video, or type "summarize this video". It's free and works on phones, computers and smart TVs, but only on videos YouTube has made eligible. If you don't see the button, that video or your account isn't covered.</p>
+      <p><em>Based on YouTube's help page, checked 22 December 2026.</em></p>
+
+      <h2>On a phone or computer</h2>
+      <ol>
+        <li>Sign in. The button isn't offered to signed-out viewers.</li>
+        <li>Open the video and select <strong>Ask</strong> below the player.</li>
+        <li>Pick the summarize prompt, or type your own.</li>
+        <li>Ask follow-up questions in the same panel.</li>
+      </ol>
+
+      <h2>On a smart TV or games console</h2>
+      <ol>
+        <li>While the video plays, press up or down on the remote to reveal its details.</li>
+        <li>Select the Ask button.</li>
+        <li>Choose a suggested prompt, or use the microphone to ask out loud. Some devices only support the suggested prompts.</li>
+      </ol>
+
+      <h2>Prompts that get a better summary</h2>
+      <p>"Summarize this video" tends to give a short, general answer. Being specific usually helps:</p>
+      <ul>
+        <li>"List the main points of this video in order, one line each."</li>
+        <li>"What does the speaker recommend, and what reasons do they give?"</li>
+        <li>"What are the steps in this tutorial? Include any settings or numbers mentioned."</li>
+        <li>"What would I miss if I only watched the first five minutes?"</li>
+      </ul>
+      <p>More ideas are in <a href="/blog/best-youtube-summary-prompt">the best prompts for summarizing a YouTube video</a>.</p>
+
+      <h2>What it can't do</h2>
+      <ul>
+        <li><strong>Work on every video.</strong> YouTube offers it on "select videos and live streams".</li>
+        <li><strong>Summarize a whole live stream.</strong> It covers roughly the ten minutes before and after the point you're watching.</li>
+        <li><strong>Keep your summaries.</strong> YouTube says conversations linked to your account are deleted automatically after 45 days, so copy anything you want to keep.</li>
+        <li><strong>Guarantee accuracy.</strong> Answers can draw on the web as well as the video. YouTube says quality may vary and not to rely on them for medical, legal or financial advice.</li>
+      </ul>
+      <p>On privacy, YouTube says human reviewers may read conversations after they're disconnected from your account, so don't type anything confidential.</p>
+
+      <h2>No Ask button?</h2>
+      <p>Check that you're signed in, then try a few popular videos. If it's missing on all of them, work through <a href="/blog/youtube-ai-summary-not-working">the six checks for a missing AI summary</a>. If it's only missing on some, see <a href="/blog/why-some-youtube-videos-have-no-ai-summary">why some videos don't have one</a>.</p>
+
+      <h2>When to use something else</h2>
+      <p>If the button is there and you want the gist, use it. It's free and you're already on the page. A separate tool makes sense when the button is missing or you want to find the summary again later. <a href="${P}">YT Summarizer</a> works from the link of any public video with captions and needs no sign-in for its free daily summary. Lifetime access is $29 once and saves every summary to a searchable library, with up to 20 a day. See <a href="/blog/youtube-summarizer-vs-youtube-built-in-ai">the full comparison</a>.</p>
     `,
   },
 
 }
 
 export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
+  // ===== Batch 12 (Dec 2026) =====
+  'how-to-summarize-video-with-ask-youtube': [
+    { q: `Can YouTube summarize a video for me?`, a: `Yes, on select videos. Sign in, select the Ask button below the player, and choose the prompt to summarize the video.` },
+    { q: `Is Ask YouTube free?`, a: `YouTube's help page doesn't list Premium or any payment as a requirement for using it while you watch. You need to be signed in, meet the minimum age, and be in a supported country and language.` },
+    { q: `Can Ask YouTube summarize a live stream?`, a: `Only part of it. YouTube says it can answer questions about roughly the ten minutes before and after the point you're watching.` },
+    { q: `Does YouTube save the summaries?`, a: `Not permanently. YouTube says conversations connected to your Google Account are deleted automatically after 45 days.` },
+  ],
   // ===== Batch 11 (Dec 2026) =====
   'why-is-my-youtube-recap-in-another-language': [
     { q: `Why is my YouTube Recap in Korean?`, a: `YouTube picks your Recap's language from signals such as your region, the videos you watch, your app language and the language you type in. A lot of Korean content — K-pop, K-dramas — can be enough to make it Korean, even if your app is in English.` },
@@ -6867,9 +6928,10 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Can I get my Recap back after deleting it?`, a: `Usually, while Recap is still available: in My Activity, open Other activity, view YouTube user feedback, and remove the "Deleted Recap" entry. It typically reappears within minutes to a few hours.` },
   ],
   'youtube-captions-say-foreign': [
-    { q: `Why do YouTube captions say [Foreign]?`, a: `Automatic captions transcribe one language per video. When someone speaks a different language, the captions insert "[Foreign]" instead of words.` },
-    { q: `Can I translate the [Foreign] parts of a YouTube video?`, a: `Not with auto-translate — there's no caption text behind "[Foreign]" to translate. Look for a creator-uploaded caption track, or ask the creator to add one.` },
-    { q: `How do I remove [Foreign] from my video's captions?`, a: `Check that the video language in YouTube Studio matches the main language spoken, then upload your own captions or edit the automatic track to replace the "[Foreign]" lines.` },
+    { q: `Why do YouTube captions say "foreign"?`, a: `The automatic captions heard something they couldn't turn into words, such as music, noise or speech in another language. It's a mistake, not something said in the video.` },
+    { q: `Why do YouTube captions say "heat" over and over?`, a: `It's a common error in automatic captions over music, noise or silence. Speech recognition predicts likely words, and with no real speech to work from it can produce one that was never spoken. YouTube hasn't published an explanation that we could find.` },
+    { q: `Can I turn it off as a viewer?`, a: `Not for one word. Look for a creator-supplied track without "(auto-generated)" in its name, or switch captions off for that section.` },
+    { q: `How do I remove "heat" or "foreign" from my own video?`, a: `Open Subtitles in YouTube Studio, select the video, and edit the automatic captions to delete the stray words, or upload your own caption file.` },
   ],
   // ===== Batch 10 (Dec 2026) =====
   'connect-youtube-to-chatgpt': [
@@ -7095,18 +7157,17 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
 
   // ===== Batch 5: YouTube-native failures + transcript problems =====
   'why-some-youtube-videos-have-no-ai-summary': [
-    { q: `Why do some YouTube videos not have an AI summary?`, a: `Five things decide it: whether the video has a usable caption track, how long it is, what language it is in, whether it is restricted, and whether the feature has rolled out to your account at all. Missing captions is by far the most common reason.` },
-    { q: `Is the AI summary missing because of something I did?`, a: `No. There is no setting that enables or disables it, and clearing your cache will not bring it back. Eligibility is decided by the video and by YouTube's rollout, neither of which you control.` },
-    { q: `How do I tell if it is the video or my account?`, a: `Open three or four unrelated videos that have captions. If the summary is missing on all of them, the rollout has not reached your account. If it appears on some but not others, the feature works and those specific videos are ineligible.` },
-    { q: `Do long videos get AI summaries?`, a: `Often not. A multi-hour video produces a transcript of 25,000 to 35,000 words, which exceeds what gets processed, so summaries are skipped or truncated. Very short clips fail for the opposite reason — not enough material.` },
-    { q: `What works on every video that has captions?`, a: `A dedicated summarizer, because it reads the caption track directly rather than waiting for a feature to be enabled for your account or region. YT Summarizer handles any public video with a transcript — Free summaries every day, then $29 once for lifetime access, with up to 20 summaries a day.` },
+    { q: `Why do some YouTube videos not have an AI summary?`, a: `YouTube only offers it on select videos and live streams and doesn't publish the full rules. Missing captions, language, restrictions and length are the likeliest reasons.` },
+    { q: `How do I tell if it is the video or my account?`, a: `While signed in, open three or four popular videos from different channels. If the Ask button is missing on all of them, it's your account, country or app. If it appears on some, the others aren't eligible.` },
+    { q: `Is the AI summary missing because of something I did?`, a: `Possibly, if you're signed out, on a supervised account or using a VPN. Otherwise the choice of videos is YouTube's, and we haven't found a setting that changes it.` },
+    { q: `What works on every video that has captions?`, a: `A dedicated summarizer, because it reads the caption track from the video link. YT Summarizer handles any public video with a transcript: one free summary a day, then $29 once for lifetime access, with up to 20 summaries a day.` },
   ],
   'did-youtube-remove-ai-summary': [
-    { q: `Did YouTube remove the AI summary feature?`, a: `There has been no announcement of removal. What people experience is a gradual rollout changing shape — accounts move in and out of the eligible group without notice, so a feature you had last month can genuinely be absent this month without anything being removed.` },
-    { q: `Why did my YouTube AI summary disappear?`, a: `Most likely your account is no longer in the rollout, or the specific videos you are testing are ineligible. Check by opening three or four unrelated videos with captions: gone on all of them points to the rollout, gone on some points to the videos.` },
-    { q: `Can I turn the AI summary back on?`, a: `No. There is no setting for it, no waitlist, and no way to request access. Clearing cache, reinstalling the app and signing out all have no effect, because eligibility is account-side rather than device-side.` },
-    { q: `Will YouTube's AI summary come back?`, a: `Possibly — rollouts expand again, and features move between subscription tiers. Nobody outside YouTube can say when, and you cannot influence it, which is the practical problem with relying on it for anything regular.` },
-    { q: `What can I use instead that will not disappear?`, a: `A dedicated summarizer works on any public video with a transcript, in any country, on any device, regardless of account. YT Summarizer also saves each summary to a searchable library, which YouTube's version does not do. free every day, then $29 once for lifetime access.` },
+    { q: `Did YouTube remove the AI summary feature?`, a: `We can't find any announcement that it did. YouTube's help pages describe an Ask YouTube button under select videos, where you can choose a prompt such as "summarize this video". It needs a signed-in account, and YouTube says availability may change.` },
+    { q: `Where is the AI summary on YouTube now?`, a: `Look below the video player for the Ask button with a sparkle icon, then choose the summarize prompt or type "summarize this video". On a TV, press up or down on the remote to reveal it.` },
+    { q: `Why did my YouTube AI summary disappear?`, a: `Check that you're signed in, then try several videos. If the button is missing on all of them, the cause is your account, country or app, or a change on YouTube's side. If it's on some, the others aren't eligible.` },
+    { q: `Do I need YouTube Premium for AI summaries?`, a: `YouTube's help page doesn't list Premium as a requirement for Ask YouTube on the watch page. It lists being signed in, meeting the minimum age, and being in a supported country and language.` },
+    { q: `What can I use if the button is missing?`, a: `A separate summarizer works from the video's link instead. YT Summarizer handles any public video with captions: one free summary a day with no account, then $29 once for lifetime access.` },
   ],
   'how-long-youtube-takes-to-transcribe-video': [
     { q: `How long does YouTube take to transcribe a video?`, a: `Usually minutes to a few hours for a typical upload, but there is no published guarantee and the range is wide. Length, queue load, language and audio quality all affect it, and very long uploads are the most likely to stall.` },
@@ -7312,10 +7373,11 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Is Sider worth it just for YouTube?`, a: `Rarely. It is an all-purpose AI sidebar where video summarization is one feature among many, so you pay for breadth and your summaries compete for shared credits. A dedicated tool is cheaper and does not share an allowance.` },
   ],
   'youtube-ai-summary-not-working': [
-    { q: `Why can't I see YouTube's AI summary feature?`, a: `Availability depends on your region, your account, whether you are on app or web, and the specific video. Google rolls these features out gradually, so the feature genuinely may not exist for you yet — there is no setting that enables it.` },
-    { q: `How do I turn on YouTube's AI summaries?`, a: `You cannot. It is a server-side rollout rather than a toggle. Update the app, restart it, sign in, and test on a popular long English-language video — availability skews toward those — but if it is not there, waiting is the only option.` },
-    { q: `Is YouTube's AI summary available on every video?`, a: `No. Even for accounts that have the feature, it appears on some videos and not others depending on captions, length and category. That inconsistency is its main practical weakness.` },
-    { q: `What can I use instead of YouTube's built-in AI summary?`, a: `Any dedicated summarizer works on every public captioned video regardless of region or account. YT Summarizer returns structured key points and saves them to a library — free daily summaries, then $29 once for lifetime access.` },
+    { q: `Why can't I see YouTube's AI summary?`, a: `Most often because you're signed out or the video isn't eligible. The Ask button also doesn't appear on supervised kid accounts, for viewers under the minimum age, or in unsupported countries.` },
+    { q: `How do I turn on YouTube's AI summaries?`, a: `We haven't found a setting for it. Sign in, update the app, and look for the Ask button below several popular videos. If it's missing on all of them, it isn't available to that account right now.` },
+    { q: `Is YouTube's AI summary available on every video?`, a: `No. YouTube says it appears on select videos and live streams, and that availability may change.` },
+    { q: `Does YouTube's AI summary work on a TV?`, a: `Yes, on smart TVs and game consoles. Press up or down on the remote while watching to reveal the video details, then select the Ask button.` },
+    { q: `What can I use instead?`, a: `A summarizer that works from the video link. YT Summarizer handles any public video with captions: one free summary a day with no account, then $29 once for lifetime access.` },
   ],
   'out-of-free-summaries-what-next': [
     { q: `What happens when I run out of free YouTube summaries?`, a: `Depends on the tool. Eightify resets weekly, Glasp daily, NoteGPT monthly. Summarize.tech and NotebookLM stay free with no meaningful cap. Paid options split into subscriptions and one-time prices, such as YT Summarizer's $29 lifetime access.` },
@@ -7781,9 +7843,9 @@ export const faqOverrides: Record<string, Array<{ q: string; a: string }>> = {
     { q: `Does Copilot's YouTube summary work without captions?`, a: `Not reliably. Copilot summarizes the transcript, not the video itself, so it depends on the caption track. Testing in 2026 found accuracy above 90% for subtitled videos but only 60–75% on details for videos without a clean transcript, so always verify important facts against the source.` },
   ],
   'youtube-summarizer-vs-youtube-built-in-ai': [
-    { q: `Does YouTube have a built-in AI summary feature?`, a: `Yes, as of 2026 — but in limited form. An Ask button appears under some English-language academic videos for Premium members, and Ask YouTube conversational search expanded on July 6, 2026 to all signed-in U.S. desktop users aged 13 and up. There is still no universal summarize button on every video.` },
-    { q: `Do I need YouTube Premium to use YouTube's AI summaries?`, a: `Not for all of them anymore. Ask YouTube dropped its Premium-only restriction on July 6, 2026 for signed-in U.S. desktop users. The on-video Ask tool and AI Overviews in search have been Premium early-access features. Premium itself is $15.99 a month for an individual U.S. plan.` },
-    { q: `Is a dedicated YouTube summarizer still worth it in 2026?`, a: `For most people, yes — because of coverage rather than quality. YouTube's AI is limited to certain videos, users, regions, and devices, and its answers are not saved anywhere. A dedicated tool works on any public video with a transcript, in any browser or country, and saves a structured summary you can search later. YT Summarizer has a free tier of 1 summary a day (no account needed), then pay-once lifetime access for $29.` },
+    { q: `Does YouTube have a built-in AI summary feature?`, a: `Yes. An Ask button appears under select videos and live streams for signed-in viewers in most countries, and one of its prompts summarizes the video. It isn't on every video.` },
+    { q: `Do I need YouTube Premium to use YouTube's AI summaries?`, a: `YouTube's help page doesn't list Premium as a requirement. You need to be signed in, meet the minimum age, and be in a supported country and language.` },
+    { q: `Is a dedicated YouTube summarizer still worth it in 2026?`, a: `If the Ask button appears on the videos you watch and you only need a quick gist, you may not need one. A dedicated tool is worth it when the button is often missing or you want to keep summaries. YT Summarizer works on any public video with a transcript: one free summary a day, then $29 once for lifetime access.` },
   ],
   'youtube-summarizer-vs-recall': [
     { q: "Is Recall better than YT Summarizer?", a: "It depends on what you need. Recall is better if you want a permanent, connected knowledge base with spaced-repetition quizzes and AI chat across everything you save. YT Summarizer is better if you want the key points of a specific video in seconds with no extension, no account to try, and no subscription. They solve different problems." },
